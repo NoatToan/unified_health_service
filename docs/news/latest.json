@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T01:47:01Z",
+  "generatedAt": "2026-12-01T09:13:06Z",
   "sources": [
     {
       "name": "vnexpress",
@@ -22,6 +22,36 @@
     }
   ],
   "items": [
+    {
+      "id": "tuoitre-nguyen-thi-oanh-ket-thuc-dai-hoi-the-thao-toan-quoc-2026-voi-3-huy-chuong-vang-100261201105538549",
+      "title": "Nguyễn Thị Oanh kết thúc Đại hội Thể thao toàn quốc 2026 với 3 huy chương vàng",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/nguyen-thi-oanh-ket-thuc-dai-hoi-the-thao-toan-quoc-2026-voi-3-huy-chuong-vang-100261201105538549.htm",
+      "publishedAt": "2026-12-01T04:01:00Z",
+      "summary": "Sáng 1-12, ngôi sao điền kinh Nguyễn Thị Oanh hoàn thành phần thi 10.000m nữ, qua đó khép lại hành trình tại Đại hội Thể thao toàn quốc 2026 với 3 HCV.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/1/nguyen-thi-oanh-dien-kinh-dai-hoi-the-thao-toan-quoc-2-1796097134819864253429-102-56-1067-1601-crop-17960980900811024864440.jpeg",
+      "category": "race-news"
+    },
+    {
+      "id": "tuoitre-vi-sao-cac-giai-chay-thuong-chon-trung-tam-thanh-pho-100261130112618941",
+      "title": "Vì sao các giải chạy thường chọn trung tâm thành phố?",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/vi-sao-cac-giai-chay-thuong-chon-trung-tam-thanh-pho-100261130112618941.htm",
+      "publishedAt": "2026-11-30T11:43:00Z",
+      "summary": "Những cung đường qua địa danh nổi tiếng giúp giải chạy tăng sức hút và quảng bá hình ảnh đô thị. Nhưng khi hàng nghìn vận động viên cùng xuất phát, việc phong tỏa đường phố cũng đặt ra bài toán về quyền đi lại của người dân.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/30/giai-chay-marathon-3-17960120925951253615581-0-30-593-979-crop-17960121776971211819006.jpg",
+      "category": "race-news"
+    },
+    {
+      "id": "tuoitre-bi-kip-duy-tri-su-ben-bi-cua-vua-marathon-hoang-nguyen-thanh-100261130130732841",
+      "title": "Bí kíp duy trì sự bền bỉ của 'vua marathon' Hoàng Nguyên Thanh",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/bi-kip-duy-tri-su-ben-bi-cua-vua-marathon-hoang-nguyen-thanh-100261130130732841.htm",
+      "publishedAt": "2026-11-30T06:25:00Z",
+      "summary": "Tham dự Đại hội Thể thao toàn quốc 2026 ở tuổi 31, VĐV Hoàng Nguyên Thanh vẫn chứng tỏ đẳng cấp bằng việc mang về tấm huy chương vàng tại nội dung quen thuộc ở môn điền kinh.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/30/hoang-nguyen-thanh-marathon-dai-hoi-the-thao-toan-quoc-1796018293395951406549-0-0-1600-2560-crop-17960184056121072728604.jpg",
+      "category": "race-news"
+    },
     {
       "id": "tuoitre-kham-pha-khong-gian-van-hoa-le-hoi-tai-lang-marathon-quoc-te-tphcm-techcombank-mua-9-100261128145141244",
       "title": "Khám phá không gian văn hóa, lễ hội tại Làng Marathon Quốc tế TP.HCM Techcombank mùa 9",
@@ -133,26 +163,6 @@
       "category": "race-news"
     },
     {
-      "id": "tuoitre-nu-vdv-khuc-con-cau-24-tuoi-tu-vong-trong-lan-dau-chay-marathon-100261104122237821",
-      "title": "Nữ VĐV khúc côn cầu 24 tuổi tử vong trong lần đầu chạy marathon",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/nu-vdv-khuc-con-cau-24-tuoi-tu-vong-trong-lan-dau-chay-marathon-100261104122237821.htm",
-      "publishedAt": "2026-11-04T05:49:00Z",
-      "summary": "Làng chạy bộ thế giới tiếp tục nhận tin sốc về một ca tử vong, lần này là trên đường chạy New York City Marathon (Mỹ).",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/4/rachel-apa-runner-marathon-1793769629016745210541-202-0-577-600-crop-17937696949261310530466.jpeg",
-      "category": "event-recap"
-    },
-    {
-      "id": "tuoitre-ngoi-sao-k-pop-bi-phat-hien-vua-chay-vua-co-nguoi-do-o-giai-marathon-100261104062334469",
-      "title": "Ngôi sao K-Pop bị phát hiện 'vừa chạy vừa có người đỡ' ở giải marathon",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/ngoi-sao-k-pop-bi-phat-hien-vua-chay-vua-co-nguoi-do-o-giai-marathon-100261104062334469.htm",
-      "publishedAt": "2026-11-04T02:18:00Z",
-      "summary": "Nam ca sĩ Choi Minho, thành viên nhóm nhạc nổi tiếng SHINee của Hàn Quốc, phải công khai xin lỗi sau khi đoạn video ghi lại cảnh anh được một người chạy đỡ, đẩy từ phía sau tại giải marathon ở Seoul, gây tranh cãi dữ dội.",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/3/edit-choi-minho-k-pop-marathon-1793747602231417144843-34-0-493-734-crop-17937476622092028624229.jpeg",
-      "category": "race-news"
-    },
-    {
       "id": "vnexpress-lan-song-marathoner-moi-thach-thuc-the-thong-tri-cua-kenya-ethiopia-5139705",
       "title": "Làn sóng marathoner mới thách thức thế thống trị của Kenya, Ethiopia",
       "sourceName": "vnexpress",
@@ -181,16 +191,6 @@
       "summary": "Thành viên nhóm SHINee, ca sĩ Minho bị đề nghị hủy thành tích vì được người chạy cùng đẩy lưng tại Seoul Marathon 2026, và phải lên tiếng xin lỗi hôm 3/11.",
       "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/03/vdv-1793694896-9406-1793694912.png?w=380&h=228&q=100&dpr=1&fit=crop&s=c-rgYiiKQ2pzDKpjfTifww",
       "category": "race-news"
-    },
-    {
-      "id": "tuoitre-hai-runner-trung-quoc-bi-cam-thi-dau-vi-gian-lan-trang-tron-tai-giai-marathon-danh-gia-10026110309543758",
-      "title": "Hai runner Trung Quốc bị cấm thi đấu vì gian lận trắng trợn tại giải marathon danh giá",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/hai-runner-trung-quoc-bi-cam-thi-dau-vi-gian-lan-trang-tron-tai-giai-marathon-danh-gia-10026110309543758.htm",
-      "publishedAt": "2026-11-03T03:09:00Z",
-      "summary": "Hai vận động viên chạy bộ Trung Quốc phải nhận án phạt nặng sau khi tự ý bỏ nhiệm vụ dẫn tốc để thay trang phục ngay giữa cuộc đua tại Thành Đô Marathon 2026.",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/3/runner-trung-quoc-2-edit-17936756519661466247083-0-0-1625-2600-crop-17936761148111568026813.jpeg",
-      "category": "gear"
     },
     {
       "id": "vnexpress-hon-loan-vi-tranh-gianh-hai-san-tai-giai-marathon-trung-quoc-5140149",
