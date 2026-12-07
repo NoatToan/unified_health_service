@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:26:31Z",
+  "generatedAt": "2026-12-07T01:42:21Z",
   "sources": [
     {
       "name": "vnexpress",
@@ -22,6 +22,16 @@
     }
   ],
   "items": [
+    {
+      "id": "tuoitre-hon-25000-van-dong-vien-tham-gia-giai-marathon-quoc-te-tphcm-techcombank-2026-100261206222402421",
+      "title": "Hơn 25.000 vận động viên tham gia Giải Marathon Quốc tế TP.HCM Techcombank 2026",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/hon-25000-van-dong-vien-tham-gia-giai-marathon-quoc-te-tphcm-techcombank-2026-100261206222402421.htm",
+      "publishedAt": "2026-12-06T15:53:00Z",
+      "summary": "Giải Marathon Quốc tế TP.HCM Techcombank lần thứ 9 khép lại vào ngày 6-12 với sự tham gia của hơn 25.000 VĐV đến từ 69 quốc gia và vùng lãnh thổ, tăng 9% so với mùa giải trước.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/6/giai-chay-marathon-techcombank-5-17965703469241190298764-71-386-833-1605-crop-17965962456012124903183.jpg",
+      "category": "race-news"
+    },
     {
       "id": "tuoitre-nguyen-thi-oanh-ket-thuc-dai-hoi-the-thao-toan-quoc-2026-voi-3-huy-chuong-vang-100261201105538549",
       "title": "Nguyễn Thị Oanh kết thúc Đại hội Thể thao toàn quốc 2026 với 3 huy chương vàng",
@@ -121,16 +131,6 @@
       "summary": "Sáng 8-11, VĐV Hoàng Nguyên Thanh (người tỉnh Đồng Nai) đã vượt qua các đối thủ sừng sỏ trong và ngoài nước để về đích đầu tiên cự ly marathon (42,195km) Giải Standard Chartered Marathon Di sản Hà Nội 2026.",
       "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/8/hoang-nguyen-thanh-3-1794109881676328314055-48-271-559-1088-crop-1794111279142696191415.jpg",
       "category": "event-recap"
-    },
-    {
-      "id": "tuoitre-sao-kpop-vuong-tranh-cai-vi-duoc-day-khi-chay-marathon-100261104125055621",
-      "title": "Sao Kpop vướng tranh cãi vì được đẩy khi chạy marathon",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/sao-kpop-vuong-tranh-cai-vi-duoc-day-khi-chay-marathon-100261104125055621.htm",
-      "publishedAt": "2026-11-05T02:59:00Z",
-      "summary": "Nam ca sĩ nổi tiếng Kpop - Choi Min Ho (nhóm SHINee) gây tranh cãi vì được người khác hỗ trợ bằng cách tạo lực đẩy từ phía sau khi tham dự giải Seoul Marathon 2026.",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/4/kpop-marathon-1793771338740518730200-126-0-1726-2560-crop-1793771361689971249598.jpg",
-      "category": "race-news"
     },
     {
       "id": "vnexpress-runner-thue-phu-thuy-cau-thoi-tiet-dep-tai-new-york-marathon-5140901",
