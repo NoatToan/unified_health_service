@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T06:39:55Z",
+  "generatedAt": "2026-12-09T04:32:03Z",
   "sources": [
     {
       "name": "vnexpress",
@@ -22,6 +22,16 @@
     }
   ],
   "items": [
+    {
+      "id": "tuoitre-nguoi-phu-nu-keo-o-to-chay-marathon-duoi-nang-38c-10026120819473272",
+      "title": "Người phụ nữ kéo ô tô chạy marathon dưới nắng 38°C",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/nguoi-phu-nu-keo-o-to-chay-marathon-duoi-nang-38c-10026120819473272.htm",
+      "publishedAt": "2026-12-09T02:10:00Z",
+      "summary": "42,195km, hơn 14 giờ thi đấu và một chiếc ô tô phía sau, nữ VĐV người Úc Jess Hill vừa hoàn thành thử thách marathon có một không hai.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/8/screenshot-2026-12-08-194218-1796733883828813451866-28-0-437-654-crop-17967339782831639435402.jpg",
+      "category": "race-news"
+    },
     {
       "id": "tuoitre-hon-25000-van-dong-vien-tham-gia-giai-marathon-quoc-te-tphcm-techcombank-2026-100261206222402421",
       "title": "Hơn 25.000 vận động viên tham gia Giải Marathon Quốc tế TP.HCM Techcombank 2026",
@@ -120,16 +130,6 @@
       "publishedAt": "2026-11-11T00:00:00Z",
       "summary": "Stephanie Case vượt qua gió mạnh và cái lạnh tới âm 35 độ C để trở thành người phụ nữ đầu tiên chạy 100 dặm (160,93 km) ở Nam Cực, với thành tích nhanh hơn kỷ lục cũ hơn 5 giờ.",
       "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/10/vdv-1794297436-7271-1794298028.png?w=900&h=540&q=100&dpr=1&fit=crop&s=6NnfxrNlvZOD7QAWmYKaRw",
-      "category": "event-recap"
-    },
-    {
-      "id": "tuoitre-hoang-nguyen-thanh-vo-dich-giai-marathon-di-san-ha-noi-2026-100261108105511592",
-      "title": "Hoàng Nguyên Thanh vô địch Giải marathon Di sản Hà Nội 2026",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-vo-dich-giai-marathon-di-san-ha-noi-2026-100261108105511592.htm",
-      "publishedAt": "2026-11-08T04:06:00Z",
-      "summary": "Sáng 8-11, VĐV Hoàng Nguyên Thanh (người tỉnh Đồng Nai) đã vượt qua các đối thủ sừng sỏ trong và ngoài nước để về đích đầu tiên cự ly marathon (42,195km) Giải Standard Chartered Marathon Di sản Hà Nội 2026.",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/8/hoang-nguyen-thanh-3-1794109881676328314055-48-271-559-1088-crop-1794111279142696191415.jpg",
       "category": "event-recap"
     },
     {
