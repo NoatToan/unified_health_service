@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:32:03Z",
+  "generatedAt": "2026-12-10T08:43:14Z",
   "sources": [
     {
       "name": "vnexpress",
@@ -22,6 +22,16 @@
     }
   ],
   "items": [
+    {
+      "id": "tuoitre-cameraman-mang-may-quay-van-chay-nhanh-hon-van-dong-vien-marathon-100261209221840227",
+      "title": "Cameraman mang máy quay vẫn chạy nhanh như vận động viên marathon",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/cameraman-mang-may-quay-van-chay-nhanh-hon-van-dong-vien-marathon-100261209221840227.htm",
+      "publishedAt": "2026-12-10T00:42:00Z",
+      "summary": "Một cameraman người Úc thu hút sự chú ý trên mạng xã hội khi vừa mang máy quay nặng 3,5kg vừa chạy ngang tốc độ với các vận động viên tại giải BYD Singapore International Marathon.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/9/cameraman-gay-sot-vi-chay-nhanh-hon-ca-van-dong-vien-marathon-17968291997861914578774.jpg",
+      "category": "race-news"
+    },
     {
       "id": "tuoitre-nguoi-phu-nu-keo-o-to-chay-marathon-duoi-nang-38c-10026120819473272",
       "title": "Người phụ nữ kéo ô tô chạy marathon dưới nắng 38°C",
@@ -111,16 +121,6 @@
       "summary": "Tưởng như đã có một cái kết đẹp khi được hai VĐV Brazil dìu về đích lúc kiệt sức, Naum Jepchirchir lại nhận “cú sốc” từ luật thi đấu marathon: bị hủy kết quả và mất luôn tiền thưởng.",
       "imageUrl": null,
       "category": "event-recap"
-    },
-    {
-      "id": "tuoitre-chay-bo-nhieu-khien-nam-gioi-giam-ham-muon-tinh-duc-100261115220916422",
-      "title": "Chạy bộ nhiều khiến nam giới giảm ham muốn tình dục?",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/chay-bo-nhieu-khien-nam-gioi-giam-ham-muon-tinh-duc-100261115220916422.htm",
-      "publishedAt": "2026-11-16T00:48:00Z",
-      "summary": "Chạy bộ giúp nâng cao thể lực, nhưng tập sức bền với cường độ cao, kéo dài lại dẫn đến nguy cơ gây giảm ham muốn tình dục ở nam giới?",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/15/loveproblemimg2-17947551899272110524308-16-0-384-588-crop-17947552629251497362009.jpg",
-      "category": "race-news"
     },
     {
       "id": "vnexpress-nguoi-phu-nu-dau-tien-chay-160-km-o-nam-cuc-5142970",
