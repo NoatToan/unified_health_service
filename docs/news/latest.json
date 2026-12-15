@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T08:53:28Z",
+  "generatedAt": "2026-12-15T14:54:46Z",
   "sources": [
     {
       "name": "vnexpress",
@@ -22,6 +22,16 @@
     }
   ],
   "items": [
+    {
+      "id": "tuoitre-doc-dao-duong-dua-marathon-trong-sieu-thi-100261214175818735",
+      "title": "Độc đáo đường đua marathon trong… siêu thị",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/doc-dao-duong-dua-marathon-trong-sieu-thi-100261214175818735.htm",
+      "publishedAt": "2026-12-14T23:58:00Z",
+      "summary": "Thay vì chạy trên đường phố, 120 người tham gia cuộc đua marathon bên trong siêu thị IKEA tại London, phải len lỏi qua các gian trưng bày để hoàn thành quãng đường 42,2 km.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/14/0a8c33030ab38aedd3a2-1797245763550187286650-0-0-1600-2560-crop-17972458022241984337395.jpg",
+      "category": "race-news"
+    },
     {
       "id": "tuoitre-cameraman-mang-may-quay-van-chay-nhanh-hon-van-dong-vien-marathon-100261209221840227",
       "title": "Cameraman mang máy quay vẫn chạy nhanh như vận động viên marathon",
@@ -111,16 +121,6 @@
       "summary": "Chị bầu Deirdre Keane vừa cán đích New York City Marathon khi mang thai ở tháng thứ tám. Đây là giải marathon thứ bảy cô hoàn thành trong năm 2026, cũng là chặng cuối để chinh phục cả 7 World Marathon Majors.",
       "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/23/ba-bau-1-1795412199646591226230-2-0-734-1171-crop-17954122115081726106617.jpg",
       "category": "race-news"
-    },
-    {
-      "id": "tuoitre-hanh-dong-dep-tren-duong-chay-marathon-nhung-cai-ket-van-dang-100261117145604481",
-      "title": "Hành động đẹp trên đường chạy marathon nhưng cái kết… vẫn đắng",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/hanh-dong-dep-tren-duong-chay-marathon-nhung-cai-ket-van-dang-100261117145604481.htm",
-      "publishedAt": "2026-11-17T22:59:00Z",
-      "summary": "Tưởng như đã có một cái kết đẹp khi được hai VĐV Brazil dìu về đích lúc kiệt sức, Naum Jepchirchir lại nhận “cú sốc” từ luật thi đấu marathon: bị hủy kết quả và mất luôn tiền thưởng.",
-      "imageUrl": null,
-      "category": "event-recap"
     },
     {
       "id": "vnexpress-nguoi-phu-nu-dau-tien-chay-160-km-o-nam-cuc-5142970",
