@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T14:54:46Z",
+  "generatedAt": "2026-12-16T09:05:55Z",
   "sources": [
     {
       "name": "vnexpress",
@@ -16,12 +16,22 @@
     },
     {
       "name": "vnrun",
-      "ok": true,
+      "ok": false,
       "count": 10,
-      "error": null
+      "error": "scraper returned zero items"
     }
   ],
   "items": [
+    {
+      "id": "tuoitre-ky-la-giai-marathon-khuyen-khich-runner-khong-chay-100261215171905513",
+      "title": "Kỳ lạ giải marathon khuyến khích runner không… chạy",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/ky-la-giai-marathon-khuyen-khich-runner-khong-chay-100261215171905513.htm",
+      "publishedAt": "2026-12-16T00:25:00Z",
+      "summary": "Thay vì chạy đua với thời gian để về đích, hơn 1.500 người tham gia giải Slowest Christmas Marathon tại thủ đô Vilnius (Litva) được khuyến khích đi bộ, ngắm cảnh và tận hưởng không khí Giáng sinh.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/15/f65e7d37ae852edb7794-17973298357561319716546-24-0-962-1500-crop-1797329841824234259920.jpg",
+      "category": "event-recap"
+    },
     {
       "id": "tuoitre-doc-dao-duong-dua-marathon-trong-sieu-thi-100261214175818735",
       "title": "Độc đáo đường đua marathon trong… siêu thị",
@@ -111,16 +121,6 @@
       "summary": "Ở mùa giải 2027, Giải Marathon TP.HCM Eximbank chứng kiến nhiều thay đổi lớn, trong đó tiền thưởng cho runner tăng đáng kể.",
       "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/26/edit-giai-chay-marathon-tphcm-eximbank-1-17956726249091990907060-0-0-1260-2016-crop-17956726343331395697268-115-141-1161-1815-crop-17956791594701319939524.jpeg",
       "category": "event-recap"
-    },
-    {
-      "id": "tuoitre-chi-bau-sap-be-chum-van-chay-mot-mach-42km-100261123124108633",
-      "title": "Chị bầu sắp 'bể chum' vẫn chạy một mạch 42km",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/chi-bau-sap-be-chum-van-chay-mot-mach-42km-100261123124108633.htm",
-      "publishedAt": "2026-11-25T11:12:00Z",
-      "summary": "Chị bầu Deirdre Keane vừa cán đích New York City Marathon khi mang thai ở tháng thứ tám. Đây là giải marathon thứ bảy cô hoàn thành trong năm 2026, cũng là chặng cuối để chinh phục cả 7 World Marathon Majors.",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/23/ba-bau-1-1795412199646591226230-2-0-734-1171-crop-17954122115081726106617.jpg",
-      "category": "race-news"
     },
     {
       "id": "vnexpress-nguoi-phu-nu-dau-tien-chay-160-km-o-nam-cuc-5142970",
