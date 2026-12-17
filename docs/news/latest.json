@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T09:05:55Z",
+  "generatedAt": "2026-12-17T01:16:41Z",
   "sources": [
     {
       "name": "vnexpress",
-      "ok": false,
+      "ok": true,
       "count": 15,
-      "error": "Client error '404 Not Found' for url 'https://vnexpress.net/the-thao/marathon/tin-tuc'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      "error": null
     },
     {
       "name": "tuoitre",
@@ -16,9 +16,9 @@
     },
     {
       "name": "vnrun",
-      "ok": false,
+      "ok": true,
       "count": 10,
-      "error": "scraper returned zero items"
+      "error": null
     }
   ],
   "items": [
@@ -33,6 +33,16 @@
       "category": "event-recap"
     },
     {
+      "id": "vnexpress-tranh-cai-runner-dat-chuan-boston-nho-duoc-diu-ve-dich-5156540",
+      "title": "Tranh cãi runner đạt chuẩn Boston nhờ được dìu về đích",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/tranh-cai-runner-dat-chuan-boston-nho-duoc-diu-ve-dich-5156540.html",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "Hai runner được ca ngợi vì dìu Connor Mackey về đích California International Marathon, nhưng hành động này làm dấy lên tranh cãi về tính hợp lệ của thành tích.",
+      "imageUrl": "https://i1-thethao.vnecdn.net/2026/12/15/vdv5-1797341899-7775-1797342060.jpg?w=900&h=540&q=100&dpr=1&fit=crop&s=6GkV4AtN72ieb4dTL_udKg",
+      "category": "event-recap"
+    },
+    {
       "id": "tuoitre-doc-dao-duong-dua-marathon-trong-sieu-thi-100261214175818735",
       "title": "Độc đáo đường đua marathon trong… siêu thị",
       "sourceName": "tuoitre",
@@ -40,6 +50,16 @@
       "publishedAt": "2026-12-14T23:58:00Z",
       "summary": "Thay vì chạy trên đường phố, 120 người tham gia cuộc đua marathon bên trong siêu thị IKEA tại London, phải len lỏi qua các gian trưng bày để hoàn thành quãng đường 42,2 km.",
       "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/14/0a8c33030ab38aedd3a2-1797245763550187286650-0-0-1600-2560-crop-17972458022241984337395.jpg",
+      "category": "race-news"
+    },
+    {
+      "id": "vnexpress-runner-trung-quoc-bi-to-chuyen-phun-nuoc-bot-tren-duong-chay-5155245",
+      "title": "Runner Trung Quốc bị tố chuyên phun nước bọt trên đường chạy",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/runner-trung-quoc-bi-to-chuyen-phun-nuoc-bot-tren-duong-chay-5155245.html",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "summary": "Một runner ở Nội Mông bị tố nhiều lần phun nước bọt vào tình nguyện viên và VĐV trên đường chạy marathon, làm dấy lên làn sóng đòi cấm thi đấu vĩnh viễn.",
+      "imageUrl": null,
       "category": "race-news"
     },
     {
@@ -53,6 +73,36 @@
       "category": "race-news"
     },
     {
+      "id": "vnexpress-kol-singapore-xin-loi-vi-dang-sai-thanh-tich-chay-half-marathon-5154434",
+      "title": "KOL Singapore xin lỗi vì đăng sai thành tích chạy half marathon",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/kol-singapore-xin-loi-vi-dang-sai-thanh-tich-chay-half-marathon-5154434.html",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "Novita Lam bị tố khoe thành tích ảo khi đăng kết quả Strava 1 giờ 58 phút 38 giây tại Singapore International Marathon, nhưng thời gian chính thức là 2 giờ 4 phút 14 giây.",
+      "imageUrl": "https://i1-thethao.vnecdn.net/2026/12/10/lam-1796862711-3335-1796863036.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=XWCGctXXbyl05DIbTLeaNg",
+      "category": "gear"
+    },
+    {
+      "id": "vnexpress-cup-sub3-vnexpress-marathon-hai-phong-khac-ten-runner-5154585",
+      "title": "VnExpress Marathon Hải Phòng trao Cup chạy marathon dưới 3 tiếng",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/cup-sub3-vnexpress-marathon-hai-phong-khac-ten-runner-5154585.html",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "VĐV hoàn thành marathon dưới 3 tiếng tại VnExpress Marathon Hải Phòng 2026 ngày 27/12 sẽ được nhận Cup vinh danh có khắc tên và thành tích cá nhân.",
+      "imageUrl": "https://i1-vnexpress.vnecdn.net/2026/12/10/932228321-n-1796883215-5478-1796891131.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=x7AMKSk6S4MCT1rAz8pcZw",
+      "category": "race-news"
+    },
+    {
+      "id": "vnexpress-noi-dung-dong-doi-42km-hai-phong-co-23-doi-tranh-43-trieu-5154503",
+      "title": "23 đội tranh tài full marathon tại VM Hải Phòng",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/noi-dung-dong-doi-42km-hai-phong-co-23-doi-tranh-43-trieu-5154503.html",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "Bắc Ninh, Thái Bình, Hà Tĩnh cùng nhiều CLB mạnh tranh tài nội dung đồng đội VnExpress Marathon Hải Phòng sáng 27/12.",
+      "imageUrl": "https://i1-vnexpress.vnecdn.net/2026/12/10/screenshot-at-1796881128-2439-1796881148.webp?w=380&h=228&q=100&dpr=1&fit=crop&s=1F4MCErq4wvPYYi58PAECQ",
+      "category": "race-news"
+    },
+    {
       "id": "tuoitre-nguoi-phu-nu-keo-o-to-chay-marathon-duoi-nang-38c-10026120819473272",
       "title": "Người phụ nữ kéo ô tô chạy marathon dưới nắng 38°C",
       "sourceName": "tuoitre",
@@ -60,6 +110,36 @@
       "publishedAt": "2026-12-09T02:10:00Z",
       "summary": "42,195km, hơn 14 giờ thi đấu và một chiếc ô tô phía sau, nữ VĐV người Úc Jess Hill vừa hoàn thành thử thách marathon có một không hai.",
       "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/8/screenshot-2026-12-08-194218-1796733883828813451866-28-0-437-654-crop-17967339782831639435402.jpg",
+      "category": "race-news"
+    },
+    {
+      "id": "vnexpress-nu-tien-si-keo-oto-het-cu-ly-marathon-5154005",
+      "title": "Nữ tiến sĩ kéo ôtô hết cự ly marathon",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/nu-tien-si-keo-oto-het-cu-ly-marathon-5154005.html",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "Tiến sĩ Jess Hill mất hơn 14 giờ để hoàn thành quãng đường 42,195 km trong khi kéo theo một chiếc ôtô hôm 3/12, nhằm gây quỹ hỗ trợ VĐV khuyết tật.",
+      "imageUrl": "https://i1-thethao.vnecdn.net/2026/12/09/jess-hill-maraton-araba-cekti-7980-4071-1796781927.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=HV7aPlASsh0f8LBVG_Dy-A",
+      "category": "race-news"
+    },
+    {
+      "id": "vnexpress-noi-dung-dong-doi-vnexpress-marathon-hai-phong-co-21-doi-5153425",
+      "title": "21 đội tranh tài 21km tại VnExpress Marathon Hải Phòng 2026",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/noi-dung-dong-doi-vnexpress-marathon-hai-phong-co-21-doi-5153425.html",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "Ban tổ chức VnExpress Marathon Hải Phòng 2026 công bố 21 đội tham gia nội dung đồng đội cự ly 21km, tranh tổng giải thưởng 29 triệu đồng ngày 27/12.",
+      "imageUrl": "https://i1-vnexpress.vnecdn.net/2026/12/08/x14-jpg-1796705038-3739-1796705061.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=XaculCW0-GekegqIRoZ0hQ",
+      "category": "race-news"
+    },
+    {
+      "id": "vnexpress-runner-phun-nuoc-vao-tinh-nguyen-vien-5153318",
+      "title": "Runner phun nước vào tình nguyện viên",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/runner-phun-nuoc-vao-tinh-nguyen-vien-5153318.html",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "Một runner bị tước tư cách thi đấu và cấm dự giải marathon quần đảo Chu Sơn trong hai năm, vì nhiều lần phun nước từ miệng vào các tình nguyện viên tại trạm tiếp nước.",
+      "imageUrl": null,
       "category": "race-news"
     },
     {
@@ -71,6 +151,56 @@
       "summary": "Giải Marathon Quốc tế TP.HCM Techcombank lần thứ 9 khép lại vào ngày 6-12 với sự tham gia của hơn 25.000 VĐV đến từ 69 quốc gia và vùng lãnh thổ, tăng 9% so với mùa giải trước.",
       "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/6/giai-chay-marathon-techcombank-5-17965703469241190298764-71-386-833-1605-crop-17965962456012124903183.jpg",
       "category": "race-news"
+    },
+    {
+      "id": "vnexpress-vdv-bi-tuoc-huy-chuong-vi-lay-nham-chai-nuoc-cua-doi-thu-5152964",
+      "title": "VĐV bị tước huy chương vì lấy nhầm chai nước của đối thủ",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/vdv-bi-tuoc-huy-chuong-vi-lay-nham-chai-nuoc-cua-doi-thu-5152964.html",
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "summary": "VĐV Cloey Wong bị tước HC đồng nội dung bán marathon tại giải vô địch Singapore, sau khi bị xác định lấy nhầm chai nước của người khác.",
+      "imageUrl": "https://i1-thethao.vnecdn.net/2026/12/06/marathon-1796541124-4172-1796541316.jpg?w=280&h=168&q=100&dpr=1&fit=crop&s=8iXCvDtE7ImGuJeR0dj0cQ",
+      "category": "event-recap"
+    },
+    {
+      "id": "vnexpress-seoul-siet-quan-ly-giai-chay-do-thi-kbs-hanoi-midnight-5152455",
+      "title": "Đài truyền hình Hàn Quốc giới thiệu giải chạy đêm Hà Nội",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/seoul-siet-quan-ly-giai-chay-do-thi-kbs-hanoi-midnight-5152455.html",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "summary": "Đài truyền hình quốc gia Hàn Quốc KBS giới thiệu VnExpress Marathon Hanoi Midnight 2026 trong bối cảnh Seoul phải siết quản lý các giải chạy do ảnh hưởng đến giao thông đô thị.",
+      "imageUrl": "https://i1-vnexpress.vnecdn.net/2026/12/04/nguyen-gia-bong-nguyen-xuan-hu-7396-5779-1796376690.jpg?w=280&h=168&q=100&dpr=1&fit=crop&s=WK-f3tR8PR2h2kKg8ONGvQ",
+      "category": "race-news"
+    },
+    {
+      "id": "vnexpress-ky-luc-gia-marathon-gay-xuong-chay-ca-hai-chan-5151680",
+      "title": "Kỷ lục gia marathon gãy xương chày cả hai chân",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/ky-luc-gia-marathon-gay-xuong-chay-ca-hai-chan-5151680.html",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "Sabastian Sawe, người giữ kỷ lục thế giới marathon với 1 giờ 59 phút 30 giây, chưa biết khi nào có thể thi đấu trở lại vì gãy xương do quá tải ở cả hai chân.",
+      "imageUrl": "https://i1-thethao.vnecdn.net/2026/12/03/a-nh-ma-n-hi-nh-lu-c-179625531-4866-9098-1796255331.png?w=280&h=168&q=100&dpr=1&fit=crop&s=pApkkDMd3M5awwwVMSTgqw",
+      "category": "gear"
+    },
+    {
+      "id": "vnexpress-gun-time-va-chip-time-vi-sao-runner-nhanh-hon-lai-ve-sau-5151431",
+      "title": "Runner mất ngôi nhì khi đang ăn mừng",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/gun-time-va-chip-time-vi-sao-runner-nhanh-hon-lai-ve-sau-5151431.html",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "Mải ăn mừng phá kỷ lục cá nhân 21km tại VnExpress Marathon Hanoi Midnight 2026, Lê Văn Đoàn bất ngờ bị Vũ Hải Toàn vượt trong tích tắc.",
+      "imageUrl": "https://i1-vnexpress.vnecdn.net/2026/12/03/57bbef59ba36448086d923382bbda2-7053-3176-1796292527.jpg?w=280&h=168&q=100&dpr=1&fit=crop&s=mWHoaQCY_MYA5xk32k1NRg",
+      "category": "event-recap"
+    },
+    {
+      "id": "vnexpress-nu-runner-cao-1-14-m-chay-marathon-sub3-45-5151296",
+      "title": "Nữ runner cao 1,14 m chạy marathon sub3:45",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/nu-runner-cao-1-14-m-chay-marathon-sub3-45-5151296.html",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "Sau hơn 10 năm nghỉ chạy để nuôi con, Juli Windsor rút ngắn kỷ lục cá nhân marathon hơn một giờ và chỉ còn cách chuẩn dự Boston Marathon nhóm tuổi 40-44 khoảng 7 phút.",
+      "imageUrl": "https://i1-thethao.vnecdn.net/2026/12/02/vdv-1796177755-3376-1796177766.png?w=280&h=168&q=100&dpr=1&fit=crop&s=ltz5PHW80cmfpeuVlp3zOQ",
+      "category": "event-recap"
     },
     {
       "id": "tuoitre-nguyen-thi-oanh-ket-thuc-dai-hoi-the-thao-toan-quoc-2026-voi-3-huy-chuong-vang-100261201105538549",
@@ -103,6 +233,26 @@
       "category": "race-news"
     },
     {
+      "id": "vnexpress-ben-trong-the-gioi-san-gian-lan-marathon-5138562",
+      "title": "Bên trong thế giới săn gian lận marathon",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/ben-trong-the-gioi-san-gian-lan-marathon-5138562.html",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "Những người chuyên soi thành tích marathon trên Strava và đồng hồ GPS để phát hiện gian lận gây tranh cãi khi công khai danh tính, khiến nhiều runner nghiệp dư bị công kích trên mạng.",
+      "imageUrl": "https://i1-thethao.vnecdn.net/2026/10/30/a-nh-ma-n-hi-nh-lu-c-179331278-1369-2683-1793312828.png?w=280&h=168&q=100&dpr=1&fit=crop&s=xWwbfnkzJ2MBYKKcBqllQA",
+      "category": "gear"
+    },
+    {
+      "id": "vnexpress-vo-dich-21km-hanoi-midnight-5150074",
+      "title": "Anh Khôi, Thu Hằng áp đảo đường đua 21km Hanoi Midnight",
+      "sourceName": "vnexpress",
+      "sourceUrl": "https://vnexpress.net/vo-dich-21km-hanoi-midnight-5150074.html",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "Huỳnh Anh Khôi và Đoàn Thu Hằng lần lượt vô địch 21km nam, nữ với cách biệt lớn so với nhóm phía sau tại VnExpress Marathon Hanoi Midnight, rạng sáng 29/11.",
+      "imageUrl": "https://i1-vnexpress.vnecdn.net/2026/11/30/img-1795971164-5309-1795971678.jpg?w=280&h=168&q=100&dpr=1&fit=crop&s=q6_zlj2VQKtU81CLtpih-A",
+      "category": "event-recap"
+    },
+    {
       "id": "tuoitre-kham-pha-khong-gian-van-hoa-le-hoi-tai-lang-marathon-quoc-te-tphcm-techcombank-mua-9-100261128145141244",
       "title": "Khám phá không gian văn hóa, lễ hội tại Làng Marathon Quốc tế TP.HCM Techcombank mùa 9",
       "sourceName": "tuoitre",
@@ -121,156 +271,6 @@
       "summary": "Ở mùa giải 2027, Giải Marathon TP.HCM Eximbank chứng kiến nhiều thay đổi lớn, trong đó tiền thưởng cho runner tăng đáng kể.",
       "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/26/edit-giai-chay-marathon-tphcm-eximbank-1-17956726249091990907060-0-0-1260-2016-crop-17956726343331395697268-115-141-1161-1815-crop-17956791594701319939524.jpeg",
       "category": "event-recap"
-    },
-    {
-      "id": "vnexpress-nguoi-phu-nu-dau-tien-chay-160-km-o-nam-cuc-5142970",
-      "title": "Người phụ nữ đầu tiên chạy 160 km ở Nam Cực",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/nguoi-phu-nu-dau-tien-chay-160-km-o-nam-cuc-5142970.html",
-      "publishedAt": "2026-11-11T00:00:00Z",
-      "summary": "Stephanie Case vượt qua gió mạnh và cái lạnh tới âm 35 độ C để trở thành người phụ nữ đầu tiên chạy 100 dặm (160,93 km) ở Nam Cực, với thành tích nhanh hơn kỷ lục cũ hơn 5 giờ.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/10/vdv-1794297436-7271-1794298028.png?w=900&h=540&q=100&dpr=1&fit=crop&s=6NnfxrNlvZOD7QAWmYKaRw",
-      "category": "event-recap"
-    },
-    {
-      "id": "vnexpress-runner-thue-phu-thuy-cau-thoi-tiet-dep-tai-new-york-marathon-5140901",
-      "title": "Runner thuê 'phù thủy' cầu thời tiết đẹp tại New York Marathon",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/runner-thue-phu-thuy-cau-thoi-tiet-dep-tai-new-york-marathon-5140901.html",
-      "publishedAt": "2026-11-05T00:00:00Z",
-      "summary": "Lo ngại trời ấm ảnh hưởng thành tích tại New York City Marathon 2026, hàng chục runner trả tiền cho những người tự xưng là \"phù thủy\" trên Etsy để cầu thời tiết mát mẻ.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/05/a-nh-ma-n-hi-nh-lu-1793832572-9572-1793832593.png?w=380&h=228&q=100&dpr=1&fit=crop&s=JMYXSff-BX6NJDmoOxiaLg",
-      "category": "race-news"
-    },
-    {
-      "id": "vnexpress-nhung-diem-moi-cua-galaxy-run-mua-hai-5141029",
-      "title": "Những điểm mới của Galaxy Run mùa hai",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/nhung-diem-moi-cua-galaxy-run-mua-hai-5141029.html",
-      "publishedAt": "2026-11-05T00:00:00Z",
-      "summary": "Galaxy Run 2026 bổ sung cự ly 21km, chuyển địa điểm tổ chức, nâng quy mô lên 8.000 runner và đưa thế hệ đồng hồ Galaxy Watch mới vào trải nghiệm chạy bộ.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/05/Image-160238076-ExtractWord-0-3280-9912-1793870334.png?w=380&h=228&q=100&dpr=1&fit=crop&s=NP2gza2Hrkmlca3BaV1D4g",
-      "category": "gear"
-    },
-    {
-      "id": "vnexpress-5km-hanoi-midnight-cho-nguoi-lan-dau-chay-dem-5140556",
-      "title": "5km Hanoi Midnight - lựa chọn cho người lần đầu chạy đêm",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/5km-hanoi-midnight-cho-nguoi-lan-dau-chay-dem-5140556.html",
-      "publishedAt": "2026-11-05T00:00:00Z",
-      "summary": "Quãng đường vừa sức, thời gian vận động ngắn và giờ xuất phát đặc trưng khiến 5km VnExpress Marathon Hanoi Midnight 2026 phù hợp với người mới.",
-      "imageUrl": "https://i1-vnexpress.vnecdn.net/2026/11/05/590980967-n-1793852676-4146-1793852691.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=FP2RjjIkmiLUQyZ9bLpTSg",
-      "category": "race-news"
-    },
-    {
-      "id": "vnexpress-lan-song-marathoner-moi-thach-thuc-the-thong-tri-cua-kenya-ethiopia-5139705",
-      "title": "Làn sóng marathoner mới thách thức thế thống trị của Kenya, Ethiopia",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/lan-song-marathoner-moi-thach-thuc-the-thong-tri-cua-kenya-ethiopia-5139705.html",
-      "publishedAt": "2026-11-04T00:00:00Z",
-      "summary": "Chiến thắng của Andreas Almgren tại New York City Marathon 2026, cùng sự xuất hiện của hàng loạt chân chạy châu Âu, Mỹ và các quốc gia ít tên tuổi trên podium, cho thấy cuộc đua marathon đỉnh cao đang vào giai đoạn cạnh tranh rộng mở hơn.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/02/ap26305693723542-1793597137-1178-1793597852.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=jUtRx5zrjGty9cfmE7sr_g",
-      "category": "race-news"
-    },
-    {
-      "id": "vnexpress-minh-tinh-hollywood-vuot-chuan-boston-khi-chay-marathon-gay-quy-5140500",
-      "title": "Minh tinh Hollywood vượt chuẩn Boston khi chạy marathon gây quỹ",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/minh-tinh-hollywood-vuot-chuan-boston-khi-chay-marathon-gay-quy-5140500.html",
-      "publishedAt": "2026-11-04T00:00:00Z",
-      "summary": "Ở tuổi 55, nữ diễn viên từng đoạt Oscar Jennifer Connelly chạy New York City Marathon 2026, góp phần gây quỹ nghiên cứu ung thư và đạt thành tích vượt xa chuẩn major Boston.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/04/conelly-1793756617-7320-1793756749.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=qkZx731OSfZ9lXooj-zXQg",
-      "category": "race-news"
-    },
-    {
-      "id": "vnexpress-ca-si-han-quoc-gay-tranh-cai-vi-duoc-day-lung-khi-chay-marathon-5140291",
-      "title": "Ca sĩ Hàn Quốc gây tranh cãi vì được đẩy lưng khi chạy marathon",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/ca-si-han-quoc-gay-tranh-cai-vi-duoc-day-lung-khi-chay-marathon-5140291.html",
-      "publishedAt": "2026-11-04T00:00:00Z",
-      "summary": "Thành viên nhóm SHINee, ca sĩ Minho bị đề nghị hủy thành tích vì được người chạy cùng đẩy lưng tại Seoul Marathon 2026, và phải lên tiếng xin lỗi hôm 3/11.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/03/vdv-1793694896-9406-1793694912.png?w=380&h=228&q=100&dpr=1&fit=crop&s=c-rgYiiKQ2pzDKpjfTifww",
-      "category": "race-news"
-    },
-    {
-      "id": "vnexpress-hon-loan-vi-tranh-gianh-hai-san-tai-giai-marathon-trung-quoc-5140149",
-      "title": "Hỗn loạn vì tranh giành hải sản tại giải marathon Trung Quốc",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/hon-loan-vi-tranh-gianh-hai-san-tai-giai-marathon-trung-quoc-5140149.html",
-      "publishedAt": "2026-11-03T00:00:00Z",
-      "summary": "Hàng nghìn runner đổ về khu phục vụ hải sản sau giải Yantai Marathon 2026, khiến đám đông chen lấn, tranh giành, làm đổ bàn thức ăn, buộc ban tổ chức phải lên tiếng xin lỗi.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/03/id104147238-fotojet-1793682387-9914-1793682541.jpg?w=280&h=168&q=100&dpr=1&fit=crop&s=nzyZtEGQRae_yTkIRk_EuA",
-      "category": "race-news"
-    },
-    {
-      "id": "vnexpress-vi-sao-nha-vo-dich-new-york-ra-mat-marathon-tren-duong-chay-kho-5139830",
-      "title": "Vì sao nhà vô địch New York ra mắt marathon trên đường chạy khó?",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/vi-sao-nha-vo-dich-new-york-ra-mat-marathon-tren-duong-chay-kho-5139830.html",
-      "publishedAt": "2026-11-03T00:00:00Z",
-      "summary": "Thay vì chọn một lộ trình bằng phẳng để săn thành tích, Andreas Almgren quyết định ra mắt marathon tại New York, nơi những cây cầu, đoạn dốc và cuộc đấu chiến thuật là thách thức cho mọi runner.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/02/ap26305632476004-1793615540-9688-1793615760.jpg?w=280&h=168&q=100&dpr=1&fit=crop&s=fNTSNI5Y42YPxz0oyt4PLA",
-      "category": "event-recap"
-    },
-    {
-      "id": "vnexpress-galaxy-run-2026-het-suat-5km-10km-5140201",
-      "title": "Galaxy Run hết suất 5km và 10km sau ba ngày mở cổng",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/galaxy-run-2026-het-suat-5km-10km-5140201.html",
-      "publishedAt": "2026-11-03T00:00:00Z",
-      "summary": "Hai cự ly 5km và 10km của Galaxy Run 2026 hết suất đăng ký, trong khi đường chạy 21km cũng đạt gần 60% chỉ tiêu sau ba ngày mở cổng.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/03/Screenshot-2026-11-03-141632-1-1837-2234-1793690648.png?w=280&h=168&q=100&dpr=1&fit=crop&s=wzJx1YcUtMDh3lCf7nPCWg",
-      "category": "race-news"
-    },
-    {
-      "id": "vnexpress-tu-benh-nhan-310-kg-den-chinh-phuc-van-ly-truong-thanh-5139318",
-      "title": "Từ bệnh nhân 310 kg đến chinh phục Vạn Lý Trường Thành",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/tu-benh-nhan-310-kg-den-chinh-phuc-van-ly-truong-thanh-5139318.html",
-      "publishedAt": "2026-11-02T00:00:00Z",
-      "summary": "Từng nặng hơn 310 kg, nằm liệt giường gần hai năm, Julio Mamute giảm hơn 120 kg nhờ bơi lội và tập luyện, trước khi hoàn thành cuộc đua 10 km trên Vạn Lý Trường Thành.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/01/mamute-1793506843-7013-1793507558.png?w=280&h=168&q=100&dpr=1&fit=crop&s=ULiOJLBukyUueS3-3gw3kQ",
-      "category": "race-news"
-    },
-    {
-      "id": "vnexpress-runner-chau-au-dau-tien-sau-30-nam-vo-dich-new-york-city-marathon-5139489",
-      "title": "Runner châu Âu đầu tiên sau 30 năm vô địch New York City Marathon",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/runner-chau-au-dau-tien-sau-30-nam-vo-dich-new-york-city-marathon-5139489.html",
-      "publishedAt": "2026-11-02T00:00:00Z",
-      "summary": "Andreas Almgren, 31 tuổi người Thụy Điển, về nhất New York City Marathon với thành tích 2 giờ 6 phút 1 giây ngay trong lần đầu thi đấu ở cự ly 42km.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/11/02/ap26305596566296-1793580082-6865-1793580219.jpg?w=280&h=168&q=100&dpr=1&fit=crop&s=urHrqt3_W-JqzJGepry0Bg",
-      "category": "gear"
-    },
-    {
-      "id": "vnexpress-hai-pacer-trung-quoc-bi-ky-luat-vi-thay-trang-phuc-tren-duong-dua-5139204",
-      "title": "Hai pacer Trung Quốc bị kỷ luật vì thay trang phục trên đường đua",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/hai-pacer-trung-quoc-bi-ky-luat-vi-thay-trang-phuc-tren-duong-dua-5139204.html",
-      "publishedAt": "2026-11-01T00:00:00Z",
-      "summary": "Hai pacer tại Chengdu Marathon 2026 bị hủy thành tích, cấm dự giải hai năm và tước tư cách dẫn tốc độ, sau khi tự ý thay giày, trang phục của nhà tài trợ ngay trong cuộc đua.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/10/31/e9995-1793448460-6140-1793448469.jpg?w=280&h=168&q=100&dpr=1&fit=crop&s=vsiff4SPK7VdlJ_8RGvDAg",
-      "category": "gear"
-    },
-    {
-      "id": "vnexpress-galaxy-run-tro-lai-tp-hcm-lan-dau-co-cu-ly-21km-5138831",
-      "title": "Galaxy Run trở lại TP HCM, lần đầu có cự ly 21km",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/galaxy-run-tro-lai-tp-hcm-lan-dau-co-cu-ly-21km-5138831.html",
-      "publishedAt": "2026-10-30T00:00:00Z",
-      "summary": "Trong lần thứ hai tổ chức, Galaxy Run dự kiến đón 8.000 VĐV ngày 22/11, mở rộng quy mô khi có thêm cự ly 21km và nhiều hoạt động bên lề, đưa công nghệ chăm sóc sức khỏe vào hành trình chạy bộ.",
-      "imageUrl": "https://i1-vnexpress.vnecdn.net/2026/10/30/Image-ExtractWord-0-Out-2051-1793349699.png?w=280&h=168&q=100&dpr=1&fit=crop&s=-ypn4HyfDj8Z42wxeM11Xg",
-      "category": "training-tips"
-    },
-    {
-      "id": "vnexpress-vnexpress-marathon-hai-phong-lan-dau-co-chay-dong-doi-5138554",
-      "title": "VnExpress Marathon Hải Phòng lần đầu có nội dung đồng đội",
-      "sourceName": "vnexpress",
-      "sourceUrl": "https://vnexpress.net/vnexpress-marathon-hai-phong-lan-dau-co-chay-dong-doi-5138554.html",
-      "publishedAt": "2026-10-30T00:00:00Z",
-      "summary": "Giải marathon ngày 27/12 tại thành phố Cảng bổ sung nội dung đồng đội 15 người ở hai cự ly 21km và 42km, tổng thưởng 72 triệu đồng.",
-      "imageUrl": "https://i1-thethao.vnecdn.net/2026/10/30/601033010-n-1793299372-7285-1793299993.jpg?w=280&h=168&q=100&dpr=1&fit=crop&s=C_tiwDFwzgIK97u7YsS3Ww",
-      "category": "race-news"
     },
     {
       "id": "vnrun-top-dong-ho-chay-bo-ngon-bo-re-danh-cho-runner-moi-bat-dau",

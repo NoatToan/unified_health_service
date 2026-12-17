@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T09:08:06Z",
+  "generatedAt": "2026-12-17T01:18:11Z",
   "sources": [
     {
       "name": "puma",
       "ok": true,
-      "count": 148,
+      "count": 147,
       "error": null
     },
     {
@@ -1284,104 +1284,6 @@
       "crawledAt": "2026-11-12T15:59:55Z"
     },
     {
-      "id": "puma-026168",
-      "name": "Essentials Running 5 Panel Cap",
-      "brand": "Puma",
-      "category": "accessories",
-      "sourceName": "puma",
-      "priceVnd": 440000,
-      "originalPriceVnd": 550000,
-      "description": "Stay active and stylish with PUMA's latest cap. Featuring a lightweight 6-panel shape, curved visor, and moisture-wicking sweatband, it's great for any activity.",
-      "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026168/12/fnd/VNM/fmt/png",
-      "images": [
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026168/12/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026168/12/mod01/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026168/12/mod02/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026168/12/bv/fnd/VNM/fmt/png"
-      ],
-      "productUrl": "https://vn.puma.com/vn/en/pd/essentials-running-5-panel-cap/026168.html?color=12",
-      "sizes": [
-        {
-          "label": "S",
-          "available": false
-        },
-        {
-          "label": "M",
-          "available": false
-        },
-        {
-          "label": "L",
-          "available": false
-        },
-        {
-          "label": "OSFA",
-          "available": true
-        }
-      ],
-      "inStock": true,
-      "gender": "unisex",
-      "sku": "026168",
-      "specs": {
-        "material": "Polyester",
-        "fabricType": "Woven",
-        "sportType": "Running",
-        "ageGroup": "Adults",
-        "articleType": "5 Panel Caps"
-      },
-      "features": [
-        "Made with at least 50% recycled materials",
-        "Lightweight 6 panel shape",
-        "Flat visor",
-        "Fabric closure with hair safe hook-and-loop",
-        "PUMA Cat Logo on front-right hand side",
-        "PUMA branding details"
-      ],
-      "variants": [
-        {
-          "color": "Light Lavender",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026168/13/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/essentials-running-5-panel-cap/026168.html?color=13",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Speed Blue",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026168/06/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/essentials-running-5-panel-cap/026168.html?color=06",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Mint Melt",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026168/05/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/essentials-running-5-panel-cap/026168.html?color=05",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "PUMA Black",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026168/01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/essentials-running-5-panel-cap/026168.html?color=01",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Ultra Red",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026168/12/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/essentials-running-5-panel-cap/026168.html?color=12",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        }
-      ],
-      "detailFetchedAt": "2026-12-15T14:56:38Z",
-      "crawledAt": "2026-12-16T09:06:57Z"
-    },
-    {
       "id": "puma-026998",
       "name": "Everyday Running Baseball Cap",
       "brand": "Puma",
@@ -1448,9 +1350,9 @@
           "sizes": []
         },
         {
-          "color": "Inky Depths",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/05/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/everyday-running-baseball-cap/026998.html?color=05",
+          "color": "PUMA White",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/02/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/everyday-running-baseball-cap/026998.html?color=02",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -1464,24 +1366,24 @@
           "sizes": []
         },
         {
-          "color": "PUMA White",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/02/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/everyday-running-baseball-cap/026998.html?color=02",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
           "color": "Sandstone",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/04/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/everyday-running-baseball-cap/026998.html?color=04",
           "priceVnd": null,
           "images": [],
           "sizes": []
+        },
+        {
+          "color": "Inky Depths",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/05/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/everyday-running-baseball-cap/026998.html?color=05",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-16T09:07:22Z",
-      "crawledAt": "2026-12-16T09:06:57Z"
+      "crawledAt": "2026-12-17T01:17:47Z"
     },
     {
       "id": "puma-092404",
@@ -1551,7 +1453,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-15T14:56:31Z",
-      "crawledAt": "2026-12-16T09:06:57Z"
+      "crawledAt": "2026-12-17T01:17:47Z"
     },
     {
       "id": "puma-091611",
@@ -1602,7 +1504,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:56:41Z",
-      "crawledAt": "2026-12-16T09:06:57Z"
+      "crawledAt": "2026-12-17T01:17:47Z"
     },
     {
       "id": "puma-027361",
@@ -1644,24 +1546,24 @@
       ],
       "variants": [
         {
-          "color": "Inky Depths",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/027361/01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/run-culture-collective-short-visor-cap/027361.html?color=01",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
           "color": "Chai Latte",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/027361/02/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/run-culture-collective-short-visor-cap/027361.html?color=02",
           "priceVnd": null,
           "images": [],
           "sizes": []
+        },
+        {
+          "color": "Inky Depths",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/027361/01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/run-culture-collective-short-visor-cap/027361.html?color=01",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-16T09:07:25Z",
-      "crawledAt": "2026-12-16T09:06:57Z"
+      "crawledAt": "2026-12-17T01:17:47Z"
     },
     {
       "id": "puma-938900",
@@ -1726,7 +1628,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-16T09:07:27Z",
-      "crawledAt": "2026-12-16T09:06:57Z"
+      "crawledAt": "2026-12-17T01:17:47Z"
     },
     {
       "id": "salomon-balo-hiking-salomon-cross-12-black-lc2185700",
@@ -1768,7 +1670,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:49Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-balo-hiking-salomon-cross-12-black-white-lc2185900",
@@ -1798,7 +1700,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:52Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-balo-hiking-salomon-xt-15-black-lc2857900",
@@ -1850,7 +1752,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:54Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-balo-leo-nui-salomon-aerotrek-30-black-lc2535500",
@@ -1901,7 +1803,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:56Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-binh-chua-nuoc-salomon-soft-reservoir-1-5l-lc1916200-clear-blue",
@@ -1937,7 +1839,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:59Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-binh-nuoc-cam-tay-salomon-active-handheld-500ml-lc1928600",
@@ -1974,7 +1876,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:02Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-binh-nuoc-da-ngoai-salomon-soft-flask-500ml-17oz-ult-clear-blue-lc2337700",
@@ -2009,7 +1911,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:05Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-binh-nuoc-mem-salomon-soft-flask-250ml-8oz-28-clear-blue-lc1986400",
@@ -2044,7 +1946,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:04Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-binh-nuoc-mem-salomon-soft-reservoir-2l-clear-blue-lc1916300",
@@ -2089,7 +1991,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:07Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-bo-co-giay-salomon-trail-gaiters-low-black-l32916600",
@@ -2134,7 +2036,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:09Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-bo-day-giay-salomon-quicklace-kit-l47379700",
@@ -2171,7 +2073,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:07Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-bo-day-giay-salomon-quicklace-kit-natural-black-l47379600",
@@ -2208,7 +2110,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:10Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-bo-day-giay-salomon-quicklace-kit-silver-black-l47379400",
@@ -2245,7 +2147,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:12Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-coc-nuoc-mem-salomon-soft-cup-speed-150ml-5oz-clear-blue-lc1917600",
@@ -2284,7 +2186,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:11Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-khan-da-nang-chong-thoi-tiet-salomon-all-weather-neck-gaiter-u20000013vn",
@@ -2312,7 +2214,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-14T08:55:21Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-mu-the-thao-unisex-salomon-logo-flat-cap-deep-black-lc2682900",
@@ -2354,7 +2256,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:24Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-mu-the-thao-unisex-salomon-logo-flat-cap-whisper-white-lc2836900",
@@ -2397,7 +2299,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:26Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-mu-the-thao-unisex-salomon-sense-aero-cap-clematis-blue-lc3057500",
@@ -2444,7 +2346,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:29Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-mu-the-thao-unisex-salomon-sense-aero-cap-coffee-bean-lc2631700",
@@ -2487,7 +2389,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:32Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-mu-the-thao-unisex-salomon-sense-aero-cap-icy-pink-lc3057800",
@@ -2533,7 +2435,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:34Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-mu-the-thao-unisex-salomon-sense-aero-cap-whisper-white-lc2764000",
@@ -2580,7 +2482,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:36Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-nap-mem-salomon-soft-valve-cover-lc2019900-clear-alloy",
@@ -2610,7 +2512,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:39Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-cao-co-salomon-everyday-crew-3-pack-unisex-lc2086200",
@@ -2663,7 +2565,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:44Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-cao-co-salomon-unisex-s-speedcross-crew-socks-black-magnet-lc2164800",
@@ -2711,7 +2613,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:46Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-salomon-x-ultra-access-quarter-2-pack-lc2082900",
@@ -2767,7 +2669,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:49Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-aero-ankle-black-castelrock-lc2624600",
@@ -2817,7 +2719,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:51Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-aero-ankle-white-lc2624900",
@@ -2866,7 +2768,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:15Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-evasion-ankle-2-pack-black-black-lc2087500",
@@ -2918,7 +2820,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:54Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-evasion-ankle-2-pack-light-grey-heather-medium-lc1983400",
@@ -2970,7 +2872,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:56Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-evasion-crew-2-pack-light-grey-heather-medium-lc2087400",
@@ -3025,7 +2927,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:59Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-everyday-ankle-3-pack-black-black-lc2086600",
@@ -3080,7 +2982,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:01Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-everyday-ankle-3-pack-white-white-lc2086500",
@@ -3139,7 +3041,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:04Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-everyday-low-3-pack-black-black-lc2087000",
@@ -3198,7 +3100,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:06Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-socks-x-ultra-crew-black-kelp-lc2166300",
@@ -3241,7 +3143,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:09Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-x-everyday-crew-3-pack-socks-black-black-black-lc2086100",
@@ -3296,7 +3198,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:12Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-x-ultra-access-crew-2-pack-lc2083200",
@@ -3348,7 +3250,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:14Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-the-thao-wilson-unisex-aero-ankle-2-pack-white-black-lc2627000",
@@ -3395,7 +3297,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:16Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-aero-crew-socks-black-castlerock-lc2626500",
@@ -3441,7 +3343,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:19Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-aero-crew-socks-dynasty-green-waterfall-lc2723800",
@@ -3487,7 +3389,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:21Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-aero-crew-socks-white-lc2626800",
@@ -3535,7 +3437,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:24Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-grvl-crew-deep-blue-haute-red-lc2723700",
@@ -3584,7 +3486,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:26Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-s-lab-glide-crew-vanilla-ice-sa-pompeian-red-lc2625400",
@@ -3639,7 +3541,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:29Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-speedcross-socks-ankle-black-magnet-lc2165100",
@@ -3694,7 +3596,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:31Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-speedcross-socks-ankle-poseidon-tourmaline-lc2626100",
@@ -3750,7 +3652,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:34Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-speedcross-socks-crew-poseidon-tourmaline-lc2626000",
@@ -3805,7 +3707,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:36Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-dai-chay-bo-salomon-active-belt-3d-bolt-lc2179000",
@@ -3843,7 +3745,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:14Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-dai-chay-bo-salomon-pulse-sling-belt-black-lc2710400",
@@ -3889,7 +3791,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:17Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-dai-chay-bo-salomon-pulse-sling-belt-lily-pad-laurel-wreath-lc2710900",
@@ -3925,7 +3827,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:19Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-dai-chay-bo-salomon-trail-blazer-belt-lc2856200",
@@ -3974,7 +3876,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:21Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "salomon-ong-uong-nuoc-salomon-soft-reservoir-tube-lc1917100-clear-blue",
@@ -4004,7 +3906,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:33:41Z",
-      "crawledAt": "2026-12-16T09:07:37Z"
+      "crawledAt": "2026-12-17T01:17:56Z"
     },
     {
       "id": "coolmate-6a9948e22b8a48197d1e0c83",
@@ -6921,7 +6823,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:35Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:35Z"
     },
     {
       "id": "puma-528988",
@@ -7026,7 +6928,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:45Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:35Z"
     },
     {
       "id": "puma-529019",
@@ -7109,7 +7011,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:25:13Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-528984",
@@ -7187,7 +7089,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:25:15Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-529005",
@@ -7266,7 +7168,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:25:00Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-529022",
@@ -7343,7 +7245,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:24:52Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-528551",
@@ -7421,7 +7323,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:25:21Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-528581",
@@ -7499,7 +7401,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:26:15Z",
-      "crawledAt": "2026-12-16T09:06:52Z"
+      "crawledAt": "2026-12-17T01:17:43Z"
     },
     {
       "id": "puma-528432",
@@ -7579,7 +7481,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:25:02Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-528431",
@@ -7661,7 +7563,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:25:28Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "puma-528425",
@@ -7756,7 +7658,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:26:01Z",
-      "crawledAt": "2026-12-16T09:06:52Z"
+      "crawledAt": "2026-12-17T01:17:43Z"
     },
     {
       "id": "puma-529132",
@@ -7845,7 +7747,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:25:41Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "puma-528424",
@@ -7915,24 +7817,24 @@
       ],
       "variants": [
         {
-          "color": "Inky Depths",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/528424/35/mod01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/lightspeed-running-8-tights-men/528424.html?color=35",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
           "color": "PUMA Black",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/528424/01/mod01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/lightspeed-running-8-tights-men/528424.html?color=01",
           "priceVnd": null,
           "images": [],
           "sizes": []
+        },
+        {
+          "color": "Inky Depths",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/528424/35/mod01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/lightspeed-running-8-tights-men/528424.html?color=35",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-13T08:26:09Z",
-      "crawledAt": "2026-12-16T09:06:52Z"
+      "crawledAt": "2026-12-17T01:17:43Z"
     },
     {
       "id": "puma-528428",
@@ -8026,7 +7928,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:25:17Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-528500",
@@ -8095,7 +7997,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-16T09:07:18Z",
-      "crawledAt": "2026-12-16T09:06:52Z"
+      "crawledAt": "2026-12-17T01:17:43Z"
     },
     {
       "id": "puma-529010",
@@ -8175,7 +8077,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:25:49Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "puma-528572",
@@ -8264,7 +8166,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:57Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-528419",
@@ -8339,7 +8241,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:25:26Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "puma-528779",
@@ -8426,7 +8328,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:25:57Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "puma-528782",
@@ -8514,7 +8416,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:25:51Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "puma-528564",
@@ -8614,7 +8516,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:40Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:35Z"
     },
     {
       "id": "puma-528563",
@@ -8699,7 +8601,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:26:03Z",
-      "crawledAt": "2026-12-16T09:06:52Z"
+      "crawledAt": "2026-12-17T01:17:43Z"
     },
     {
       "id": "puma-528436",
@@ -8793,7 +8695,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:55Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-528434",
@@ -8884,7 +8786,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:25:59Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "puma-525074",
@@ -8959,9 +8861,9 @@
       ],
       "variants": [
         {
-          "color": "Dark Indigo",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/525074/80/mod01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/pwrbreathe-run-sports-bra-women/525074.html?color=80",
+          "color": "Lemon Sherbert",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/525074/99/mod01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/pwrbreathe-run-sports-bra-women/525074.html?color=99",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -8975,9 +8877,9 @@
           "sizes": []
         },
         {
-          "color": "Lemon Sherbert",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/525074/99/mod01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/pwrbreathe-run-sports-bra-women/525074.html?color=99",
+          "color": "Ruby Shimmer",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/525074/96/mod01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/pwrbreathe-run-sports-bra-women/525074.html?color=96",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -8991,9 +8893,9 @@
           "sizes": []
         },
         {
-          "color": "Ruby Shimmer",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/525074/96/mod01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/pwrbreathe-run-sports-bra-women/525074.html?color=96",
+          "color": "Dark Indigo",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/525074/80/mod01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/pwrbreathe-run-sports-bra-women/525074.html?color=80",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -9008,7 +8910,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:25:22Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-524053",
@@ -9085,7 +8987,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:25Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:35Z"
     },
     {
       "id": "puma-526658",
@@ -9167,7 +9069,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:25:45Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "puma-526652",
@@ -9271,7 +9173,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:32Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:35Z"
     },
     {
       "id": "puma-528427",
@@ -9350,7 +9252,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:26:13Z",
-      "crawledAt": "2026-12-16T09:06:52Z"
+      "crawledAt": "2026-12-17T01:17:43Z"
     },
     {
       "id": "puma-526590",
@@ -9443,7 +9345,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:25:32Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "puma-526627",
@@ -9522,7 +9424,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:25:30Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "puma-526574",
@@ -9641,7 +9543,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-15T14:56:23Z",
-      "crawledAt": "2026-12-16T09:06:52Z"
+      "crawledAt": "2026-12-17T01:17:43Z"
     },
     {
       "id": "puma-526600",
@@ -9775,7 +9677,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:30Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:35Z"
     },
     {
       "id": "puma-526578",
@@ -9892,7 +9794,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-14T08:55:10Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:35Z"
     },
     {
       "id": "puma-526607",
@@ -9994,7 +9896,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-15T14:56:21Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-526584",
@@ -10090,7 +9992,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:25:05Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:38Z"
     },
     {
       "id": "puma-528421",
@@ -10181,7 +10083,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-16T09:07:20Z",
-      "crawledAt": "2026-12-16T09:06:52Z"
+      "crawledAt": "2026-12-17T01:17:43Z"
     },
     {
       "id": "puma-528430",
@@ -10243,7 +10145,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:26:10Z",
-      "crawledAt": "2026-12-16T09:06:52Z"
+      "crawledAt": "2026-12-17T01:17:43Z"
     },
     {
       "id": "puma-526610",
@@ -10355,7 +10257,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:27Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:35Z"
     },
     {
       "id": "puma-526587",
@@ -10457,7 +10359,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-15T14:56:28Z",
-      "crawledAt": "2026-12-16T09:06:52Z"
+      "crawledAt": "2026-12-17T01:17:43Z"
     },
     {
       "id": "puma-526608",
@@ -10562,7 +10464,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:37Z",
-      "crawledAt": "2026-12-16T09:06:43Z"
+      "crawledAt": "2026-12-17T01:17:35Z"
     },
     {
       "id": "puma-526603",
@@ -10655,7 +10557,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:25:41Z",
-      "crawledAt": "2026-12-16T09:06:48Z"
+      "crawledAt": "2026-12-17T01:17:41Z"
     },
     {
       "id": "salomon-quan-dai-the-thao-nu-salomon-wayfarer-2-0-deep-black-lc2750500",
@@ -10724,7 +10626,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:16Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-chay-bo-nam-salomon-sense-aero-stow-5-burnt-umber-lc2931600",
@@ -10780,7 +10682,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:19Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-shakeout-core-5-black-lc2450400",
@@ -10843,7 +10745,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:31Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nu-salomon-shakeout-core-4-deep-black-lc2451300",
@@ -10902,7 +10804,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:44Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-l-techy-classic-navy-lc2921000",
@@ -10951,7 +10853,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:22Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-l-techy-deep-black-lc2920400",
@@ -11006,7 +10908,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:24Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-salomon-sense-aero-5-lc2275000-cherry-tomato",
@@ -11060,7 +10962,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:26Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-wayfarer-ease-2-0-black-lc2746900",
@@ -11119,7 +11021,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:31Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-wayfarer-ease-2-0-deep-black-lc2747200",
@@ -11169,7 +11071,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:34Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-wayfarer-ease-2-0-grape-leaf-lc2869500",
@@ -11218,7 +11120,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:36Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-wayfarer-ease-2-0-iron-lc2747000",
@@ -11267,7 +11169,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:39Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nu-salomon-wayfarer-ease-2-0-deep-black-lc2749800",
@@ -11320,7 +11222,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:05Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nu-salomon-core-2in1-short-4-deep-black-lc2452300",
@@ -11381,7 +11283,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:41Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nu-salomon-wayfarer-ease-2-0-iron-lc2749900",
@@ -11433,7 +11335,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:46Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-khoac-chong-nang-nam-salomon-men-l-anti-uv-wind-jacket-deep-black-lc2888600",
@@ -11488,7 +11390,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:39Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-khoac-nam-the-thao-salomon-outquest-2-5l-castor-gray-lc2963000",
@@ -11542,7 +11444,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:41Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-khoac-nam-the-thao-salomon-outquest-2-5l-jacket-deep-black-lc2962800",
@@ -11596,7 +11498,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:44Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-khoac-nam-the-thao-salomon-outquest-2-5l-jacket-silver-cloud-lc2963100",
@@ -11647,7 +11549,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:46Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-khoac-nu-chong-tham-salomon-bonatti-pro-ice-pink-lc2933300",
@@ -11707,7 +11609,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:49Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-khoac-nu-the-thao-salomon-outquest-2-5l-jacket-deep-black-lc2963300",
@@ -11762,7 +11664,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:52Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-polo-the-thao-nam-salomon-l-woven-polo-dusty-blue-lc2885300",
@@ -11814,7 +11716,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:56:54Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-thun-nam-salomon-men-s-globe-graphic-ss-tee-white-lc2249100",
@@ -11872,7 +11774,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:09Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-thun-nam-salomon-shakeout-core-ss-tee-deep-black-lc2423700",
@@ -11932,7 +11834,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:56:59Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-thun-nu-the-thao-salomon-s-lab-speed-singlet-lilac-ash-lc2946900",
@@ -11984,7 +11886,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:11Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-thun-nu-the-thao-salomon-s-lab-speed-tee-lilac-ash-lc2946800",
@@ -12034,7 +11936,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:14Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-the-thao-nam-salomon-big-logo-tee-deep-black-lc2526600",
@@ -12091,7 +11993,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:11Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-the-thao-nam-salomon-men-s-short-sleeve-t-shirt-shakeout-core-lime-lc2778800",
@@ -12136,7 +12038,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:56:57Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-the-thao-nam-salomon-trackline-tee-wrought-iron-lc2954300",
@@ -12189,7 +12091,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:54Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-the-thao-nu-salomon-outline-ss-tee-w-lc2306500-rum-raisin",
@@ -12239,7 +12141,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:56Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-the-thao-nu-salomon-shakeout-core-graphic-whisper-white-pink-frosting-icy-pink-lc3040700",
@@ -12291,7 +12193,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:59Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-the-thao-nu-salomon-shakeout-core-short-sleeve-tee-women-s-butterfly-lc2840800",
@@ -12336,7 +12238,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:02Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-the-thao-nu-salomon-techy-ss-tee-dawn-pink-lc2919000",
@@ -12386,7 +12288,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:04Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "salomon-ao-the-thao-nu-salomon-trackline-tee-wrought-iron-lc302000",
@@ -12437,7 +12339,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:32:06Z",
-      "crawledAt": "2026-12-16T09:07:34Z"
+      "crawledAt": "2026-12-17T01:17:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw001-3v",
@@ -12505,7 +12407,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:26Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-be-gai-ykfw152-4v",
@@ -12571,7 +12473,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:27Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw008-22v",
@@ -12633,7 +12535,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:46Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw004-18v",
@@ -12678,7 +12580,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:51Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw004-5v",
@@ -12737,7 +12639,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:53Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv004-1v",
@@ -12798,7 +12700,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:58Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv004-5v",
@@ -12865,7 +12767,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:01Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv004-7v",
@@ -12930,7 +12832,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:05Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nu-arpv006-25v",
@@ -12993,7 +12895,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:11Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpv006-28v",
@@ -13061,7 +12963,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:13Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw001-28v",
@@ -13133,7 +13035,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:31Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw001-2v",
@@ -13201,7 +13103,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:28Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw021-9v",
@@ -13279,7 +13181,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-16T09:07:52Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw002-2v",
@@ -13339,7 +13241,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:37Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw007-10v",
@@ -13411,7 +13313,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:16Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw007-19v",
@@ -13487,7 +13389,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:21Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw007-40v",
@@ -13556,7 +13458,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:13Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw007-8v",
@@ -13623,7 +13525,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:08Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw007-9v",
@@ -13692,7 +13594,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:11Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw008-13v",
@@ -13755,7 +13657,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:41Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-chaoying-nu-arbw004-16v",
@@ -13816,7 +13718,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:13Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-chaoying-nu-arbw008-18v",
@@ -13889,7 +13791,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:08Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw008-1v",
@@ -13957,7 +13859,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:43Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw008-6v",
@@ -14025,7 +13927,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:48Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw003-15v",
@@ -14098,7 +14000,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:48Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-chaoying-nam-arbw003-7v",
@@ -14165,7 +14067,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:32Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nam-arpv001-22v",
@@ -14243,7 +14145,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:38Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nam-arpv013-1v",
@@ -14300,7 +14202,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:28Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nam-arpv013-3v",
@@ -14376,7 +14278,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:36Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nam-arpv013-6v",
@@ -14450,7 +14352,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:26Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv004-12v",
@@ -14516,7 +14418,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:56Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv014-1v",
@@ -14581,7 +14483,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:06Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv014-3v",
@@ -14646,7 +14548,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:08Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nam-arpv003-21v",
@@ -14720,7 +14622,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:33Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nam-arpv003-28v",
@@ -14794,7 +14696,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:57Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nu-arpv006-31v",
@@ -14858,7 +14760,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:16Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nu-arpv016-4v",
@@ -14925,7 +14827,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:18Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nu-arpv016-7v",
@@ -14992,7 +14894,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:21Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw003-11v",
@@ -15073,7 +14975,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:52Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw003-16v",
@@ -15147,7 +15049,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:49Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw003-19v",
@@ -15221,7 +15123,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:47Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw003-6v",
@@ -15301,7 +15203,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:18Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-9-nam-arpw003-8v",
@@ -15371,7 +15273,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:03Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw004-11v",
@@ -15433,7 +15335,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:02:00Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw004-15v",
@@ -15495,7 +15397,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:44Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw004-16v",
@@ -15557,7 +15459,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:42Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw004-4v",
@@ -15622,7 +15524,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:25Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw004-7v",
@@ -15687,7 +15589,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:26Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-nu-armv002-15v",
@@ -15749,7 +15651,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:28Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armv002-28v",
@@ -15815,7 +15717,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:32Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-1v",
@@ -15888,7 +15790,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:41Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-32v",
@@ -15959,7 +15861,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:38Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-35v",
@@ -16032,7 +15934,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:50Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-4v",
@@ -16109,7 +16011,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:37Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-7v",
@@ -16182,7 +16084,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:33Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-7v",
@@ -16243,7 +16145,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:16Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-unisex-armw005-1v",
@@ -16331,7 +16233,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:35Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-challenger-nam-armv001-19v",
@@ -16409,7 +16311,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:55Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-challenger-nam-armv001-23v",
@@ -16475,7 +16377,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:31Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-challenger-nu-armv002-27v",
@@ -16541,7 +16443,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:02:02Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-nu-armv002-16v",
@@ -16599,7 +16501,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:02:05Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-nu-armv002-1v",
@@ -16656,7 +16558,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:02:08Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-nu-armv002-3v",
@@ -16718,7 +16620,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:33Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-nu-armv002-7v",
@@ -16775,7 +16677,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:02:10Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-6-challenger-nam-armw003-13v",
@@ -16849,7 +16751,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:11Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-27v",
@@ -16924,7 +16826,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:53Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-48v",
@@ -16998,7 +16900,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-16T09:07:55Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-18v",
@@ -17059,7 +16961,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:47Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-1v",
@@ -17120,7 +17022,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:18Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-25v",
@@ -17182,7 +17084,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:45Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-2v",
@@ -17244,7 +17146,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:42Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-5v",
@@ -17305,7 +17207,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:40Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-inifinity-5-nam-arhv015-2v",
@@ -17387,7 +17289,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:56Z",
-      "crawledAt": "2026-12-16T09:07:46Z"
+      "crawledAt": "2026-12-17T01:18:05Z"
     },
     {
       "id": "lining-giay-chay-bo-inifinity-5-nam-arhv015-7v",
@@ -17468,7 +17370,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:02:12Z",
-      "crawledAt": "2026-12-16T09:07:46Z"
+      "crawledAt": "2026-12-17T01:18:05Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw003-10v",
@@ -17544,7 +17446,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:46Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw003-13v",
@@ -17616,7 +17518,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:43Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw003-16v",
@@ -17697,7 +17599,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:56Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw003-17v",
@@ -17775,7 +17677,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:53Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw003-1v",
@@ -17849,7 +17751,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:51Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-inifinity-5-nu-arhv016-14v",
@@ -17914,7 +17816,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:36Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-inifinity-5-nu-arhv016-1v",
@@ -17978,7 +17880,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:41Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-inifinity-5-nu-arhv016-3v",
@@ -18043,7 +17945,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:46Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw004-12v",
@@ -18108,7 +18010,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:23Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw004-13v",
@@ -18169,7 +18071,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:21Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw004-2v",
@@ -18234,7 +18136,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:48Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw004-6v",
@@ -18296,7 +18198,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:51Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw004-7v",
@@ -18361,7 +18263,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:53Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-5-nam-arhv015-18v",
@@ -18422,7 +18324,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:23Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-5-nu-arhv016-18v",
@@ -18483,7 +18385,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:38Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-5-nu-arhv016-20v",
@@ -18540,7 +18442,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:37:43Z",
-      "crawledAt": "2026-12-16T09:07:43Z"
+      "crawledAt": "2026-12-17T01:18:02Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw017-18v",
@@ -18621,7 +18523,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-16T09:07:57Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nam-arhw017-20v",
@@ -18699,7 +18601,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:06Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nam-arhw017-2v",
@@ -18773,7 +18675,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:03Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nam-arhw017-3v",
@@ -18846,7 +18748,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:01Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nam-arhw017-8v",
@@ -18924,7 +18826,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:58Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw018-10v",
@@ -18989,7 +18891,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-16T09:08:00Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nu-arhw018-11v",
@@ -19051,7 +18953,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:56Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw018-18v",
@@ -19117,7 +19019,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-16T09:07:52Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nu-arhw018-6v",
@@ -19179,7 +19081,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:53Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-pro-nam-arhw015-22v",
@@ -19225,7 +19127,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:30Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-super-light-23-nam-arbw017-15v",
@@ -19298,7 +19200,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:51Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-super-light-23-nam-arbw017-17v",
@@ -19371,7 +19273,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:34:48Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw017-18v",
@@ -19440,7 +19342,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:01Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw017-7v",
@@ -19518,7 +19420,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:35:58Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw018-10v",
@@ -19579,7 +19481,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:36:06Z",
-      "crawledAt": "2026-12-16T09:07:41Z"
+      "crawledAt": "2026-12-17T01:18:00Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw018-19v",
@@ -19640,7 +19542,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:27Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw018-4v",
@@ -19701,7 +19603,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-11T10:01:25Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nam-ykfw116-3v",
@@ -19773,7 +19675,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-10T08:45:22Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nam-ykfw128-5v",
@@ -19837,7 +19739,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:39Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nam-ykfw136-1v",
@@ -19889,7 +19791,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:37Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw116-2v",
@@ -19949,7 +19851,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-10T08:45:19Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw120-2v",
@@ -20009,7 +19911,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-10T08:45:17Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw120-4v",
@@ -20069,7 +19971,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-10T08:45:14Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw126-2v",
@@ -20129,7 +20031,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:34Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw126-4v",
@@ -20189,7 +20091,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:32Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw136-6v",
@@ -20241,7 +20143,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:57:29Z",
-      "crawledAt": "2026-12-16T09:07:39Z"
+      "crawledAt": "2026-12-17T01:17:58Z"
     },
     {
       "id": "puma-312587",
@@ -20445,7 +20347,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:47Z",
-      "crawledAt": "2026-12-16T09:06:09Z"
+      "crawledAt": "2026-12-17T01:16:58Z"
     },
     {
       "id": "puma-310152",
@@ -20573,7 +20475,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:56:18Z",
-      "crawledAt": "2026-12-16T09:06:40Z"
+      "crawledAt": "2026-12-17T01:17:34Z"
     },
     {
       "id": "puma-312339",
@@ -20714,7 +20616,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:30:43Z",
-      "crawledAt": "2026-12-16T09:06:33Z"
+      "crawledAt": "2026-12-17T01:17:30Z"
     },
     {
       "id": "puma-312586",
@@ -20856,7 +20758,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-13T08:24:01Z",
-      "crawledAt": "2026-12-16T09:06:21Z"
+      "crawledAt": "2026-12-17T01:17:13Z"
     },
     {
       "id": "puma-312963",
@@ -20997,7 +20899,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-10T08:44:31Z",
-      "crawledAt": "2026-12-16T09:06:11Z"
+      "crawledAt": "2026-12-17T01:17:00Z"
     },
     {
       "id": "puma-313422",
@@ -21092,7 +20994,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:56:08Z",
-      "crawledAt": "2026-12-16T09:06:26Z"
+      "crawledAt": "2026-12-17T01:17:18Z"
     },
     {
       "id": "puma-313423",
@@ -21175,7 +21077,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-15T14:56:06Z",
-      "crawledAt": "2026-12-16T09:06:26Z"
+      "crawledAt": "2026-12-17T01:17:18Z"
     },
     {
       "id": "puma-309707",
@@ -21280,14 +21182,6 @@
       ],
       "variants": [
         {
-          "color": "PUMA Black-PUMA White",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309707/01/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-3-running-shoes-men/309707.html?color=01",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
           "color": "PUMA Black-Sun Stream",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309707/02/sv01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-3-running-shoes-men/309707.html?color=02",
@@ -21296,9 +21190,17 @@
           "sizes": []
         },
         {
-          "color": "PUMA White-Feather Gray-PUMA Silver",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309707/10/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-3-running-shoes-men/309707.html?color=10",
+          "color": "PUMA Black-PUMA White",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309707/01/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-3-running-shoes-men/309707.html?color=01",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Speed Blue",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309707/27/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-3-running-shoes-men/309707.html?color=27",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -21320,14 +21222,6 @@
           "sizes": []
         },
         {
-          "color": "Mint Melt-Speed Blue",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309707/22/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-3-running-shoes-men/309707.html?color=22",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
           "color": "Green Terrain-Heat Fire",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309707/28/sv01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-3-running-shoes-men/309707.html?color=28",
@@ -21336,16 +21230,24 @@
           "sizes": []
         },
         {
-          "color": "Speed Blue",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309707/27/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-3-running-shoes-men/309707.html?color=27",
+          "color": "Mint Melt-Speed Blue",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309707/22/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-3-running-shoes-men/309707.html?color=22",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "PUMA White-Feather Gray-PUMA Silver",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309707/10/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-3-running-shoes-men/309707.html?color=10",
           "priceVnd": null,
           "images": [],
           "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-16T09:07:13Z",
-      "crawledAt": "2026-12-16T09:06:26Z"
+      "crawledAt": "2026-12-17T01:17:18Z"
     },
     {
       "id": "puma-310474",
@@ -21454,7 +21356,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:05Z",
-      "crawledAt": "2026-12-16T09:06:40Z"
+      "crawledAt": "2026-12-17T01:17:34Z"
     },
     {
       "id": "puma-309708",
@@ -21580,7 +21482,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:30:11Z",
-      "crawledAt": "2026-12-16T09:06:26Z"
+      "crawledAt": "2026-12-17T01:17:18Z"
     },
     {
       "id": "puma-310475",
@@ -21677,7 +21579,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:03Z",
-      "crawledAt": "2026-12-16T09:06:40Z"
+      "crawledAt": "2026-12-17T01:17:34Z"
     },
     {
       "id": "puma-310196",
@@ -21771,7 +21673,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:24:24Z",
-      "crawledAt": "2026-12-16T09:06:40Z"
+      "crawledAt": "2026-12-17T01:17:34Z"
     },
     {
       "id": "puma-378449",
@@ -21877,7 +21779,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:29:33Z",
-      "crawledAt": "2026-12-16T09:06:26Z"
+      "crawledAt": "2026-12-17T01:17:18Z"
     },
     {
       "id": "puma-312123",
@@ -22008,57 +21910,9 @@
           "sizes": []
         },
         {
-          "color": "Baltic Sea Blue-Fresh Water",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/08/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=08",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Vibrant Silver-Lux Lime",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/03/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=03",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Sunny Lime-PUMA Black",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/27/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=27",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Apple Spritz-Lux Lime",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/04/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=04",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
           "color": "Ultra Red-PUMA Silver",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/19/sv01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=19",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Alpine Snow-Slate Sky",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/22/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=22",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "PUMA White-Ultra Red",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/26/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=26",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -22072,9 +21926,9 @@
           "sizes": []
         },
         {
-          "color": "PUMA White-Fresh Water",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/09/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=09",
+          "color": "Alpine Snow-Slate Sky",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/22/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=22",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -22086,10 +21940,58 @@
           "priceVnd": null,
           "images": [],
           "sizes": []
+        },
+        {
+          "color": "PUMA White-Ultra Red",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/26/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=26",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "PUMA White-Fresh Water",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/09/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=09",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Vibrant Silver-Lux Lime",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/03/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=03",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Apple Spritz-Lux Lime",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/04/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=04",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Sunny Lime-PUMA Black",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/27/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=27",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Baltic Sea Blue-Fresh Water",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312123/08/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-4-running-shoes-men/312123.html?color=08",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:11Z",
-      "crawledAt": "2026-12-16T09:06:00Z"
+      "crawledAt": "2026-12-17T01:16:45Z"
     },
     {
       "id": "puma-312903",
@@ -22199,7 +22101,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:35Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-312124",
@@ -22387,7 +22289,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:09Z",
-      "crawledAt": "2026-12-16T09:06:00Z"
+      "crawledAt": "2026-12-17T01:16:45Z"
     },
     {
       "id": "puma-312904",
@@ -22485,7 +22387,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:37Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-312901",
@@ -22610,7 +22512,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:29:11Z",
-      "crawledAt": "2026-12-16T09:06:21Z"
+      "crawledAt": "2026-12-17T01:17:13Z"
     },
     {
       "id": "puma-312368",
@@ -22707,7 +22609,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:30:30Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "puma-311918",
@@ -22804,7 +22706,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:30:28Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "puma-313420",
@@ -22907,7 +22809,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:29:51Z",
-      "crawledAt": "2026-12-16T09:06:26Z"
+      "crawledAt": "2026-12-17T01:17:18Z"
     },
     {
       "id": "puma-313421",
@@ -23002,7 +22904,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:29:49Z",
-      "crawledAt": "2026-12-16T09:06:26Z"
+      "crawledAt": "2026-12-17T01:17:18Z"
     },
     {
       "id": "puma-309809",
@@ -23104,24 +23006,24 @@
       ],
       "variants": [
         {
-          "color": "Heat Fire-PUMA Black",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309809/09/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-elite-3-running-shoes-men/309809.html?color=09",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
           "color": "Mint Melt-Speed Blue",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309809/07/sv01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-elite-3-running-shoes-men/309809.html?color=07",
           "priceVnd": null,
           "images": [],
           "sizes": []
+        },
+        {
+          "color": "Heat Fire-PUMA Black",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/309809/09/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-elite-3-running-shoes-men/309809.html?color=09",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-12T10:30:13Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "puma-310554",
@@ -23226,7 +23128,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:24:20Z",
-      "crawledAt": "2026-12-16T09:06:40Z"
+      "crawledAt": "2026-12-17T01:17:34Z"
     },
     {
       "id": "puma-309810",
@@ -23337,7 +23239,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:30:16Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "puma-310198",
@@ -23431,7 +23333,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:00Z",
-      "crawledAt": "2026-12-16T09:06:40Z"
+      "crawledAt": "2026-12-17T01:17:34Z"
     },
     {
       "id": "puma-310555",
@@ -23528,7 +23430,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:08Z",
-      "crawledAt": "2026-12-16T09:06:40Z"
+      "crawledAt": "2026-12-17T01:17:34Z"
     },
     {
       "id": "puma-312907",
@@ -23633,7 +23535,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:32Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-312908",
@@ -23725,7 +23627,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:30Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-312127",
@@ -23834,30 +23736,6 @@
       ],
       "variants": [
         {
-          "color": "Fresh Water-Lemon Crush-PUMA Black-PUMA White",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312127/03/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-elite-4-running-shoes-men/312127.html?color=03",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Sunny Lime-PUMA Black",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312127/10/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-elite-4-running-shoes-men/312127.html?color=10",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Light Lavender-Ultra Red-Inky Depths",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312127/08/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-elite-4-running-shoes-men/312127.html?color=08",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
           "color": "Ultra Red-Inky Depths-PUMA White",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312127/07/sv01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-elite-4-running-shoes-men/312127.html?color=07",
@@ -23872,10 +23750,34 @@
           "priceVnd": null,
           "images": [],
           "sizes": []
+        },
+        {
+          "color": "Sunny Lime-PUMA Black",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312127/10/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-elite-4-running-shoes-men/312127.html?color=10",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Fresh Water-Lemon Crush-PUMA Black-PUMA White",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312127/03/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-elite-4-running-shoes-men/312127.html?color=03",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Light Lavender-Ultra Red-Inky Depths",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312127/08/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-nitrotm-elite-4-running-shoes-men/312127.html?color=08",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:28Z",
-      "crawledAt": "2026-12-16T09:06:03Z"
+      "crawledAt": "2026-12-17T01:16:49Z"
     },
     {
       "id": "puma-312128",
@@ -24018,7 +23920,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:31Z",
-      "crawledAt": "2026-12-16T09:06:03Z"
+      "crawledAt": "2026-12-17T01:16:49Z"
     },
     {
       "id": "puma-313298",
@@ -24123,7 +24025,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:27Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-313904",
@@ -24233,6 +24135,14 @@
       ],
       "variants": [
         {
+          "color": "PUMA Black-PUMA White",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/05/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=05",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
           "color": "PUMA Black-Flat Dark Gray",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/02/sv01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=02",
@@ -24249,9 +24159,33 @@
           "sizes": []
         },
         {
-          "color": "PUMA Black-PUMA White",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/05/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=05",
+          "color": "Ultra Red-Red Rhythm",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/10/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=10",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "PUMA White-Ultra Red-PUMA Silver",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/06/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=06",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Alpine Snow-Warm White",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/03/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=03",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "PUMA White-PUMA Black",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/31/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=31",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -24279,42 +24213,10 @@
           "priceVnd": null,
           "images": [],
           "sizes": []
-        },
-        {
-          "color": "Ultra Red-Red Rhythm",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/10/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=10",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Alpine Snow-Warm White",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/03/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=03",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "PUMA White-PUMA Black",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/31/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=31",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "PUMA White-Ultra Red-PUMA Silver",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313904/06/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-men/313904.html?color=06",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-16T09:06:58Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-313905",
@@ -24420,9 +24322,17 @@
           "sizes": []
         },
         {
-          "color": "Sunny Lime-Light Lime",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313905/11/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-women/313905.html?color=11",
+          "color": "PUMA White-Ultra Red",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313905/05/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-women/313905.html?color=05",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Alpine Snow-Warm White",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313905/03/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-women/313905.html?color=03",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -24431,6 +24341,14 @@
           "color": "Sage Glow-PUMA White",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313905/10/sv01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-women/313905.html?color=10",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Sunny Lime-Light Lime",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313905/11/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-women/313905.html?color=11",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -24458,26 +24376,10 @@
           "priceVnd": null,
           "images": [],
           "sizes": []
-        },
-        {
-          "color": "PUMA White-Ultra Red",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313905/05/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-women/313905.html?color=05",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Alpine Snow-Warm White",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313905/03/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/deviate-pure-nitrotm-running-shoes-women/313905.html?color=03",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-10T08:44:27Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-310789",
@@ -24611,7 +24513,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:28:51Z",
-      "crawledAt": "2026-12-16T09:06:18Z"
+      "crawledAt": "2026-12-17T01:17:11Z"
     },
     {
       "id": "puma-310788",
@@ -24722,7 +24624,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-11T10:00:37Z",
-      "crawledAt": "2026-12-16T09:06:24Z"
+      "crawledAt": "2026-12-17T01:17:15Z"
     },
     {
       "id": "puma-313488",
@@ -24839,7 +24741,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:16Z",
-      "crawledAt": "2026-12-16T09:06:00Z"
+      "crawledAt": "2026-12-17T01:16:45Z"
     },
     {
       "id": "puma-313701",
@@ -24935,7 +24837,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:27:42Z",
-      "crawledAt": "2026-12-16T09:06:09Z"
+      "crawledAt": "2026-12-17T01:16:58Z"
     },
     {
       "id": "puma-312060",
@@ -25107,7 +25009,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:20Z",
-      "crawledAt": "2026-12-16T09:06:03Z"
+      "crawledAt": "2026-12-17T01:16:49Z"
     },
     {
       "id": "puma-312061",
@@ -25286,7 +25188,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:27Z",
-      "crawledAt": "2026-12-16T09:06:03Z"
+      "crawledAt": "2026-12-17T01:16:49Z"
     },
     {
       "id": "puma-313616",
@@ -25383,7 +25285,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:27Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-313419",
@@ -25479,7 +25381,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:29:46Z",
-      "crawledAt": "2026-12-16T09:06:26Z"
+      "crawledAt": "2026-12-17T01:17:18Z"
     },
     {
       "id": "puma-314984",
@@ -25576,7 +25478,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:26:57Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-314985",
@@ -25665,7 +25567,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:26:56Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-314104",
@@ -25763,7 +25665,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:23:55Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-314105",
@@ -25857,7 +25759,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-13T08:23:56Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-379795",
@@ -25951,7 +25853,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:30:25Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "puma-311732",
@@ -26073,7 +25975,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:29:03Z",
-      "crawledAt": "2026-12-16T09:06:18Z"
+      "crawledAt": "2026-12-17T01:17:11Z"
     },
     {
       "id": "puma-310093",
@@ -26226,7 +26128,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-11T10:00:33Z",
-      "crawledAt": "2026-12-16T09:06:11Z"
+      "crawledAt": "2026-12-17T01:17:00Z"
     },
     {
       "id": "puma-313499",
@@ -26400,7 +26302,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:49Z",
-      "crawledAt": "2026-12-16T09:06:11Z"
+      "crawledAt": "2026-12-17T01:17:00Z"
     },
     {
       "id": "puma-310109",
@@ -26503,17 +26405,17 @@
       ],
       "variants": [
         {
-          "color": "PUMA Black-Speed Blue",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/310109/14/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/foreverrun-nitrotm-2-running-shoes-men/310109.html?color=14",
+          "color": "PUMA Black-PUMA White",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/310109/01/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/foreverrun-nitrotm-2-running-shoes-men/310109.html?color=01",
           "priceVnd": null,
           "images": [],
           "sizes": []
         },
         {
-          "color": "PUMA Black-PUMA White",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/310109/01/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/foreverrun-nitrotm-2-running-shoes-men/310109.html?color=01",
+          "color": "PUMA Black-Speed Blue",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/310109/14/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/foreverrun-nitrotm-2-running-shoes-men/310109.html?color=14",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -26527,17 +26429,17 @@
           "sizes": []
         },
         {
-          "color": "PUMA White-Glowing Red",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/310109/07/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/foreverrun-nitrotm-2-running-shoes-men/310109.html?color=07",
+          "color": "PUMA White-Speed Blue",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/310109/19/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/foreverrun-nitrotm-2-running-shoes-men/310109.html?color=19",
           "priceVnd": null,
           "images": [],
           "sizes": []
         },
         {
-          "color": "PUMA White-Speed Blue",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/310109/19/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/foreverrun-nitrotm-2-running-shoes-men/310109.html?color=19",
+          "color": "PUMA White-Glowing Red",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/310109/07/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/foreverrun-nitrotm-2-running-shoes-men/310109.html?color=07",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -26576,7 +26478,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-16T09:07:10Z",
-      "crawledAt": "2026-12-16T09:06:24Z"
+      "crawledAt": "2026-12-17T01:17:15Z"
     },
     {
       "id": "puma-310471",
@@ -26737,7 +26639,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:29:00Z",
-      "crawledAt": "2026-12-16T09:06:18Z"
+      "crawledAt": "2026-12-17T01:17:11Z"
     },
     {
       "id": "puma-311050",
@@ -26838,7 +26740,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:30:55Z",
-      "crawledAt": "2026-12-16T09:06:40Z"
+      "crawledAt": "2026-12-17T01:17:34Z"
     },
     {
       "id": "puma-312942",
@@ -26976,7 +26878,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:15Z",
-      "crawledAt": "2026-12-16T09:06:00Z"
+      "crawledAt": "2026-12-17T01:16:45Z"
     },
     {
       "id": "puma-312943",
@@ -27108,7 +27010,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:36Z",
-      "crawledAt": "2026-12-16T09:06:03Z"
+      "crawledAt": "2026-12-17T01:16:49Z"
     },
     {
       "id": "puma-312125",
@@ -27222,17 +27124,17 @@
           "sizes": []
         },
         {
-          "color": "Chocolate Fondue-PUMA Black",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312125/25/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/magmax-nitrotm-2-running-shoes-men/312125.html?color=25",
+          "color": "Warm White-PUMA Black",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312125/07/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/magmax-nitrotm-2-running-shoes-men/312125.html?color=07",
           "priceVnd": null,
           "images": [],
           "sizes": []
         },
         {
-          "color": "Vibrant Silver-Lux Lime",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312125/04/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/magmax-nitrotm-2-running-shoes-men/312125.html?color=04",
+          "color": "PUMA White-Silver Mist",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312125/02/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/magmax-nitrotm-2-running-shoes-men/312125.html?color=02",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -27241,6 +27143,14 @@
           "color": "Inky Depths-Ultra Red",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312125/17/sv01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/magmax-nitrotm-2-running-shoes-men/312125.html?color=17",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
+        },
+        {
+          "color": "Vibrant Silver-Lux Lime",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312125/04/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/magmax-nitrotm-2-running-shoes-men/312125.html?color=04",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -27262,24 +27172,16 @@
           "sizes": []
         },
         {
-          "color": "PUMA White-Silver Mist",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312125/02/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/magmax-nitrotm-2-running-shoes-men/312125.html?color=02",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
-          "color": "Warm White-PUMA Black",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312125/07/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/magmax-nitrotm-2-running-shoes-men/312125.html?color=07",
+          "color": "Chocolate Fondue-PUMA Black",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312125/25/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/magmax-nitrotm-2-running-shoes-men/312125.html?color=25",
           "priceVnd": null,
           "images": [],
           "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:07Z",
-      "crawledAt": "2026-12-16T09:06:00Z"
+      "crawledAt": "2026-12-17T01:16:45Z"
     },
     {
       "id": "puma-312909",
@@ -27384,7 +27286,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:43Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-312126",
@@ -27539,7 +27441,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:05Z",
-      "crawledAt": "2026-12-16T09:06:00Z"
+      "crawledAt": "2026-12-17T01:16:45Z"
     },
     {
       "id": "puma-312910",
@@ -27636,7 +27538,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:45Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-310088",
@@ -27771,7 +27673,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:29:24Z",
-      "crawledAt": "2026-12-16T09:06:24Z"
+      "crawledAt": "2026-12-17T01:17:15Z"
     },
     {
       "id": "puma-310089",
@@ -27890,7 +27792,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:29:29Z",
-      "crawledAt": "2026-12-16T09:06:24Z"
+      "crawledAt": "2026-12-17T01:17:15Z"
     },
     {
       "id": "puma-311046",
@@ -28025,7 +27927,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:29:13Z",
-      "crawledAt": "2026-12-16T09:06:21Z"
+      "crawledAt": "2026-12-17T01:17:13Z"
     },
     {
       "id": "puma-314049",
@@ -28168,7 +28070,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-16T09:07:03Z",
-      "crawledAt": "2026-12-16T09:06:03Z"
+      "crawledAt": "2026-12-17T01:16:49Z"
     },
     {
       "id": "puma-313497",
@@ -28326,7 +28228,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:01Z",
-      "crawledAt": "2026-12-16T09:06:00Z"
+      "crawledAt": "2026-12-17T01:16:45Z"
     },
     {
       "id": "puma-313313",
@@ -28482,7 +28384,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:28:07Z",
-      "crawledAt": "2026-12-16T09:06:11Z"
+      "crawledAt": "2026-12-17T01:17:03Z"
     },
     {
       "id": "puma-310040",
@@ -28626,7 +28528,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-15T14:56:11Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "puma-315048",
@@ -28736,7 +28638,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:26:46Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-315046",
@@ -28846,7 +28748,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:26:49Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-312293",
@@ -28955,7 +28857,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:30:45Z",
-      "crawledAt": "2026-12-16T09:06:33Z"
+      "crawledAt": "2026-12-17T01:17:30Z"
     },
     {
       "id": "puma-312959",
@@ -29062,7 +28964,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:27:39Z",
-      "crawledAt": "2026-12-16T09:06:09Z"
+      "crawledAt": "2026-12-17T01:16:58Z"
     },
     {
       "id": "puma-312960",
@@ -29160,7 +29062,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:29:05Z",
-      "crawledAt": "2026-12-16T09:06:18Z"
+      "crawledAt": "2026-12-17T01:17:11Z"
     },
     {
       "id": "puma-408494",
@@ -29253,7 +29155,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:29:45Z",
-      "crawledAt": "2026-12-16T09:06:26Z"
+      "crawledAt": "2026-12-17T01:17:18Z"
     },
     {
       "id": "puma-314306",
@@ -29409,7 +29311,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:38Z",
-      "crawledAt": "2026-12-16T09:06:03Z"
+      "crawledAt": "2026-12-17T01:16:49Z"
     },
     {
       "id": "puma-313496",
@@ -29531,7 +29433,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:09Z",
-      "crawledAt": "2026-12-16T09:06:11Z"
+      "crawledAt": "2026-12-17T01:17:03Z"
     },
     {
       "id": "puma-313736",
@@ -29671,7 +29573,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-16T09:07:09Z",
-      "crawledAt": "2026-12-16T09:06:11Z"
+      "crawledAt": "2026-12-17T01:17:00Z"
     },
     {
       "id": "puma-310778",
@@ -29837,7 +29739,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-15T14:55:58Z",
-      "crawledAt": "2026-12-16T09:06:18Z"
+      "crawledAt": "2026-12-17T01:17:11Z"
     },
     {
       "id": "puma-379442",
@@ -29957,7 +29859,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:30:58Z",
-      "crawledAt": "2026-12-16T09:06:40Z"
+      "crawledAt": "2026-12-17T01:17:34Z"
     },
     {
       "id": "puma-379478",
@@ -30080,14 +29982,6 @@
       ],
       "variants": [
         {
-          "color": "PUMA Olive-PUMA Black",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/379478/16/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/retaliate-3-running-shoes-unisex/379478.html?color=16",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
           "color": "PUMA Black-Sun Struck-PUMA White",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/379478/28/sv01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/retaliate-3-running-shoes-unisex/379478.html?color=28",
@@ -30096,9 +29990,9 @@
           "sizes": []
         },
         {
-          "color": "PUMA Black-PUMA White-PUMA Gold",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/379478/30/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/retaliate-3-running-shoes-unisex/379478.html?color=30",
+          "color": "PUMA Olive-PUMA Black",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/379478/16/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/retaliate-3-running-shoes-unisex/379478.html?color=16",
           "priceVnd": null,
           "images": [],
           "sizes": []
@@ -30110,10 +30004,18 @@
           "priceVnd": null,
           "images": [],
           "sizes": []
+        },
+        {
+          "color": "PUMA Black-PUMA White-PUMA Gold",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/379478/30/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/retaliate-3-running-shoes-unisex/379478.html?color=30",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-16T09:07:15Z",
-      "crawledAt": "2026-12-16T09:06:33Z"
+      "crawledAt": "2026-12-17T01:17:30Z"
     },
     {
       "id": "puma-310496",
@@ -30250,7 +30152,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:28:22Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-311723",
@@ -30421,7 +30323,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-15T14:56:16Z",
-      "crawledAt": "2026-12-16T09:06:33Z"
+      "crawledAt": "2026-12-17T01:17:30Z"
     },
     {
       "id": "puma-311471",
@@ -30529,7 +30431,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:29:21Z",
-      "crawledAt": "2026-12-16T09:06:24Z"
+      "crawledAt": "2026-12-17T01:17:15Z"
     },
     {
       "id": "puma-313498",
@@ -30711,7 +30613,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-16T09:07:00Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-311730",
@@ -30866,7 +30768,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:23Z",
-      "crawledAt": "2026-12-16T09:06:03Z"
+      "crawledAt": "2026-12-17T01:16:49Z"
     },
     {
       "id": "puma-311731",
@@ -30989,7 +30891,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:15Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-310473",
@@ -31097,7 +30999,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:30:41Z",
-      "crawledAt": "2026-12-16T09:06:33Z"
+      "crawledAt": "2026-12-17T01:17:30Z"
     },
     {
       "id": "puma-311722",
@@ -31245,7 +31147,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:00Z",
-      "crawledAt": "2026-12-16T09:06:00Z"
+      "crawledAt": "2026-12-17T01:16:45Z"
     },
     {
       "id": "puma-309834",
@@ -31362,7 +31264,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-14T08:54:45Z",
-      "crawledAt": "2026-12-16T09:06:00Z"
+      "crawledAt": "2026-12-17T01:16:45Z"
     },
     {
       "id": "puma-311208",
@@ -31458,7 +31360,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:29:19Z",
-      "crawledAt": "2026-12-16T09:06:24Z"
+      "crawledAt": "2026-12-17T01:17:15Z"
     },
     {
       "id": "puma-377028",
@@ -31594,7 +31496,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:28:00Z",
-      "crawledAt": "2026-12-16T09:06:11Z"
+      "crawledAt": "2026-12-17T01:17:00Z"
     },
     {
       "id": "puma-312913",
@@ -31705,7 +31607,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:49Z",
-      "crawledAt": "2026-12-16T09:06:15Z"
+      "crawledAt": "2026-12-17T01:17:08Z"
     },
     {
       "id": "puma-311140",
@@ -31883,7 +31785,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:29:00Z",
-      "crawledAt": "2026-12-16T09:06:18Z"
+      "crawledAt": "2026-12-17T01:17:11Z"
     },
     {
       "id": "puma-311141",
@@ -32013,24 +31915,24 @@
           "sizes": []
         },
         {
-          "color": "Fresh Water-PUMA White",
-          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/311141/16/sv01/fnd/VNM/fmt/png",
-          "productUrl": "https://vn.puma.com/vn/en/pd/velocity-nitrotm-4-running-shoes-women/311141.html?color=16",
-          "priceVnd": null,
-          "images": [],
-          "sizes": []
-        },
-        {
           "color": "Sea Glass-Gold Moon",
           "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/311141/07/sv01/fnd/VNM/fmt/png",
           "productUrl": "https://vn.puma.com/vn/en/pd/velocity-nitrotm-4-running-shoes-women/311141.html?color=07",
           "priceVnd": null,
           "images": [],
           "sizes": []
+        },
+        {
+          "color": "Fresh Water-PUMA White",
+          "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/311141/16/sv01/fnd/VNM/fmt/png",
+          "productUrl": "https://vn.puma.com/vn/en/pd/velocity-nitrotm-4-running-shoes-women/311141.html?color=16",
+          "priceVnd": null,
+          "images": [],
+          "sizes": []
         }
       ],
       "detailFetchedAt": "2026-12-12T10:27:45Z",
-      "crawledAt": "2026-12-16T09:06:09Z"
+      "crawledAt": "2026-12-17T01:16:58Z"
     },
     {
       "id": "puma-312914",
@@ -32125,7 +32027,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:28:50Z",
-      "crawledAt": "2026-12-16T09:06:18Z"
+      "crawledAt": "2026-12-17T01:17:11Z"
     },
     {
       "id": "puma-312944",
@@ -32318,7 +32220,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-11T10:00:25Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-312945",
@@ -32479,7 +32381,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-11T10:00:28Z",
-      "crawledAt": "2026-12-16T09:05:56Z"
+      "crawledAt": "2026-12-17T01:16:42Z"
     },
     {
       "id": "puma-311043",
@@ -32581,7 +32483,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:30:23Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "puma-311044",
@@ -32675,7 +32577,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:30:21Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "puma-379495",
@@ -32797,7 +32699,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:30:35Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "puma-309769",
@@ -32916,7 +32818,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:30:33Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "puma-310306",
@@ -33024,7 +32926,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-12T10:30:38Z",
-      "crawledAt": "2026-12-16T09:06:29Z"
+      "crawledAt": "2026-12-17T01:17:23Z"
     },
     {
       "id": "salomon-giay-road-running-salomon-nu-aero-glide-2-l47426800",
@@ -33097,7 +32999,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:25Z",
-      "crawledAt": "2026-12-16T09:07:29Z"
+      "crawledAt": "2026-12-17T01:17:48Z"
     },
     {
       "id": "salomon-giay-the-thao-chay-bo-salomon-s-lab-spectur-l47376000-white-fiery-red-black",
@@ -33173,7 +33075,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:26Z",
-      "crawledAt": "2026-12-16T09:07:29Z"
+      "crawledAt": "2026-12-17T01:17:48Z"
     },
     {
       "id": "salomon-giay-the-thao-nu-salomon-ultra-glide-2-l47600400-white-sonic-green-tomato-red",
@@ -33246,7 +33148,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:29Z",
-      "crawledAt": "2026-12-16T09:07:29Z"
+      "crawledAt": "2026-12-17T01:17:48Z"
     },
     {
       "id": "salomon-giay-the-thao-trail-running-salomon-nam-genesis-3-l47762800",
@@ -33312,7 +33214,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:31Z",
-      "crawledAt": "2026-12-16T09:07:31Z"
+      "crawledAt": "2026-12-17T01:17:50Z"
     },
     {
       "id": "salomon-giay-the-thao-trail-running-salomon-nam-xa-pro-3d-v9-wide-l47273100",
@@ -33383,7 +33285,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:34Z",
-      "crawledAt": "2026-12-16T09:07:31Z"
+      "crawledAt": "2026-12-17T01:17:50Z"
     },
     {
       "id": "salomon-giay-the-thao-trail-running-salomon-nu-ultra-glides-3-l47744000",
@@ -33451,7 +33353,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-12T10:31:37Z",
-      "crawledAt": "2026-12-16T09:07:31Z"
+      "crawledAt": "2026-12-17T01:17:50Z"
     }
   ]
 }
