@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T01:16:37Z",
+  "generatedAt": "2026-12-17T23:19:56Z",
   "sources": [
     {
       "name": "vnexpress",
-      "ok": true,
+      "ok": false,
       "count": 1,
-      "error": null
+      "error": "Client error '404 Not Found' for url 'https://vnexpress.net/the-thao/marathon/lich-giai-chay'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
     },
     {
       "name": "irace",
@@ -68,11 +68,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc-2026/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-05T02:12:09Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "can-tho-heritage-marathon-2026-12-20",
@@ -120,16 +120,62 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/can-tho-heritage-marathon-2026/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         },
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/can-tho-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
       "lastUpdatedAt": "2026-11-08T15:49:55Z"
+    },
+    {
+      "id": "giai-viet-da-leo-nui-chua-chan-2026-12-20",
+      "name": "Giải Việt Dã - Leo Núi Chứa Chan",
+      "startDate": "2026-12-20",
+      "endDate": null,
+      "province": "Quảng trường 09-4, phường Xuân Lộc, ĐỒNG NAI",
+      "location": "Quảng trường 09-4, phường Xuân Lộc, ĐỒNG NAI",
+      "terrain": "trail",
+      "distances": [
+        {
+          "label": "4km",
+          "km": 4.0,
+          "priceVnd": null,
+          "status": "unknown"
+        },
+        {
+          "label": "8km",
+          "km": 8.0,
+          "priceVnd": null,
+          "status": "unknown"
+        },
+        {
+          "label": "14km",
+          "km": 14.0,
+          "priceVnd": null,
+          "status": "unknown"
+        }
+      ],
+      "priceFromVnd": null,
+      "registrationStatus": "unknown",
+      "organizer": "sở vhttdl đồng nai + báo và pt-th đồng nai + ubnd phường xuân lộc",
+      "registrationUrl": "https://bestmarathon.vn/race-info/giai-viet-da-leo-nui-chua-chan-2026/",
+      "imageUrl": "https://anh.bestmarathon.vn/raceLogo/VDLNCC20.12.26.jpg?v=1797529382",
+      "description": "Thông tin chi tiết giải chạy GIẢI VIỆT DÃ - LEO NÚI CHỨA CHAN, ngày 20/12/2026, Quảng trường 09-4, phường Xuân Lộc, ĐỒNG NAI, cự ly 4KM, 8KM, 14KM. Đăng ký, k",
+      "raceStatus": "upcoming",
+      "results": null,
+      "sources": [
+        {
+          "name": "vbm",
+          "url": "https://bestmarathon.vn/race-info/giai-viet-da-leo-nui-chua-chan-2026/",
+          "lastSeenAt": "2026-12-17T23:18:49Z"
+        }
+      ],
+      "firstSeenAt": "2026-12-17T23:18:49Z",
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "cuc-phuong-jungle-paths-2026-12-27",
@@ -183,11 +229,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/cuc-phuong-jungle-paths-2026/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "cau-dat-hybrid-run-2026-12-27",
@@ -229,11 +275,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/cau-dat-hybrid-run-2026/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-05T02:12:09Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "dinh-harvest-final-2026-12-27",
@@ -287,11 +333,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/dinh-harvest-final-2026/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-05T02:12:09Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "eco-trail-dinh-lap-2026-12-27",
@@ -333,11 +379,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/dinh-lap-eco-trail",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "sa-dec-flower-half-marathon-2026-12-27",
@@ -391,11 +437,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/sa-dec-flower-half-marathon-2026/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-05T02:12:09Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "son-tra-city-trail-2026-12-27",
@@ -443,7 +489,7 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/son-tra-city-trail-2026/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:16Z",
@@ -500,17 +546,17 @@
         {
           "name": "irace",
           "url": "https://ticket.irace.vn/vnexpress-marathon-hai-phong-2026",
-          "lastSeenAt": "2026-12-17T01:15:04Z"
+          "lastSeenAt": "2026-12-17T23:18:23Z"
         },
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/vnexpress-marathon-hai-phong-2026/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         },
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/vnexpress-marathon-hai-phong",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:16Z",
@@ -562,11 +608,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/tien-phong-marathon-dien-bien-discovery-2026-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-05T02:12:09Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "anker-half-marathon-khoi-song-binh-minh-2027-01-03",
@@ -608,11 +654,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/anker-half-marathon-khoi-song-binh-minh-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-05T02:12:09Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "vietnam-highlands-trail-by-utmb-r-2027-01-09",
@@ -660,11 +706,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/vietnam-highlands-trail-by-utmb-r",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-15T14:53:27Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "bac-ninh-legacy-marathon-2027-01-10",
@@ -700,7 +746,7 @@
           "status": "unknown"
         }
       ],
-      "priceFromVnd": 500000,
+      "priceFromVnd": 489000,
       "registrationStatus": "open",
       "organizer": "legacy marathon (zaha vietnam)",
       "registrationUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2027",
@@ -712,16 +758,16 @@
         {
           "name": "irace",
           "url": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2027",
-          "lastSeenAt": "2026-12-17T01:15:04Z"
+          "lastSeenAt": "2026-12-17T23:18:23Z"
         },
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/bac-ninh-legacy-marathon-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:16Z",
-      "lastUpdatedAt": "2026-12-16T09:04:39Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "vietnam-highlands-trail-by-utmb-2027-01-10",
@@ -775,7 +821,7 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/vietnam-highlands-trail-by-utmb-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
@@ -833,7 +879,7 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/vietnam-trail-marathon-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
@@ -891,7 +937,7 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/hcmc-marathon-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
@@ -937,11 +983,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/ho-chi-minh-city-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-21T01:01:38Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "mang-den-ultra-trail-2027-01-17",
@@ -995,11 +1041,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/mang-den-ultra-trail-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-05T02:12:09Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "tet-run-mien-bac-2027-01-24",
@@ -1029,11 +1075,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/tet-run-mien-bac-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-05T02:12:09Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "tet-run-mien-nam-2027-01-24",
@@ -1063,11 +1109,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/tet-run-mien-nam-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-05T02:12:09Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "dat-thep-city-trail-2027-01-24",
@@ -1115,7 +1161,7 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/dat-thep-city-trail-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
@@ -1173,11 +1219,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/vietnam-trail-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "bac-son-marathon-na-nhem-festival-2027-02-21",
@@ -1225,7 +1271,7 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/bac-son-marathon-na-nhem-festival-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
@@ -1277,11 +1323,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/dinh-harvest-spring-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-05T02:12:09Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "mang-den-lala-trail-2027-03-07",
@@ -1329,16 +1375,16 @@
         {
           "name": "irace",
           "url": "https://ticket.irace.vn/mang-den-lala-trail-2027",
-          "lastSeenAt": "2026-12-17T01:15:04Z"
+          "lastSeenAt": "2026-12-17T23:18:23Z"
         },
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/mang-den-lala-trail-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:16Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "den-hung-marathon-ve-nguon-2027-03-07",
@@ -1392,11 +1438,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/den-hung-marathon-2027-ve-nguon/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-06T01:24:49Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "ultra-asia-race-2027-03-11",
@@ -1426,11 +1472,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/ultra-asia-race-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-06T01:24:49Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "vietnam-ultra-marathon-2027-03-13",
@@ -1484,11 +1530,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/vietnam-ultra-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "ultra-trail-ha-giang-2027-03-14",
@@ -1548,7 +1594,7 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/ultra-trail-ha-giang-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-06T01:24:49Z",
@@ -1618,16 +1664,16 @@
         {
           "name": "irace",
           "url": "https://ticket.irace.vn/dalat-ultra-trail-2027",
-          "lastSeenAt": "2026-12-17T01:15:04Z"
+          "lastSeenAt": "2026-12-17T23:18:23Z"
         },
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/dalat-ultra-trail-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-12T10:23:32Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "danang-international-marathon-2027-03-21",
@@ -1675,16 +1721,16 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/danang-international-marathon-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         },
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/da-nang-international-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-06T01:24:49Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong-2027-03-21",
@@ -1707,11 +1753,11 @@
         {
           "name": "irace",
           "url": "https://ticket.irace.vn/giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong",
-          "lastSeenAt": "2026-12-17T01:15:04Z"
+          "lastSeenAt": "2026-12-17T23:18:23Z"
         }
       ],
       "firstSeenAt": "2026-11-30T01:45:19Z",
-      "lastUpdatedAt": "2026-12-17T01:15:04Z"
+      "lastUpdatedAt": "2026-12-17T23:18:23Z"
     },
     {
       "id": "ironman-70-3-ha-long-bay-2027-03-21",
@@ -1741,7 +1787,7 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/ironman-70-3-ha-long-bay-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-13T08:21:22Z",
@@ -1793,7 +1839,7 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/tien-phong-marathon-national-championship-lan-thu-68-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-13T08:21:22Z",
@@ -1839,57 +1885,11 @@
         {
           "name": "vbm",
           "url": "https://bestmarathon.vn/race-info/vietnam-festrival-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-12-13T08:21:22Z",
       "lastUpdatedAt": "2026-12-13T08:21:22Z"
-    },
-    {
-      "id": "unique-vietnam-sea-sportival-sunset-bling-bling-run-2027-04-10",
-      "name": "Unique Vietnam Sea Sportival - Sunset Bling Bling Run",
-      "startDate": "2027-04-10",
-      "endDate": null,
-      "province": "CaraWorld Cam Ranh, KHÁNH HÒA",
-      "location": "CaraWorld Cam Ranh, KHÁNH HÒA",
-      "terrain": "road",
-      "distances": [
-        {
-          "label": "5km",
-          "km": 5.0,
-          "priceVnd": null,
-          "status": "unknown"
-        },
-        {
-          "label": "10km",
-          "km": 10.0,
-          "priceVnd": null,
-          "status": "unknown"
-        },
-        {
-          "label": "21km",
-          "km": 21.0975,
-          "priceVnd": null,
-          "status": "unknown"
-        }
-      ],
-      "priceFromVnd": null,
-      "registrationStatus": "unknown",
-      "organizer": "unique events & media (unique race series)",
-      "registrationUrl": "https://bestmarathon.vn/race-info/unique-vietnam-sea-sportival-sunset-bling-bling-run-2027/",
-      "imageUrl": "https://anh.bestmarathon.vn/raceLogo/USSR10.4.27.jpg?v=1796882631",
-      "description": "Thông tin chi tiết giải chạy UNIQUE VIETNAM SEA SPORTIVAL - SUNSET BLING BLING RUN, ngày 10/04/2027, CaraWorld Cam Ranh, KHÁNH HÒA, cự ly 5KM, 10KM, 21KM. Đăn",
-      "raceStatus": "upcoming",
-      "results": null,
-      "sources": [
-        {
-          "name": "vbm",
-          "url": "https://bestmarathon.vn/race-info/unique-vietnam-sea-sportival-sunset-bling-bling-run-2027/",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
-        }
-      ],
-      "firstSeenAt": "2026-12-13T08:21:22Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
     },
     {
       "id": "raid-vietnam-2027-04-18",
@@ -1919,11 +1919,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/raid-vietnam",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "vnexpress-marathon-quy-nhon-2027-04-18",
@@ -1971,11 +1971,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/vnexpress-marathon-quy-nhon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "ironman-70-3-vietnam-2027-05-09",
@@ -2005,11 +2005,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/ironman-70-3-vietnam",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027-05-16",
@@ -2032,30 +2032,24 @@
         {
           "name": "irace",
           "url": "https://ticket.irace.vn/hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027",
-          "lastSeenAt": "2026-12-17T01:15:04Z"
+          "lastSeenAt": "2026-12-17T23:18:23Z"
         }
       ],
       "firstSeenAt": "2026-11-24T04:33:12Z",
-      "lastUpdatedAt": "2026-12-17T01:15:04Z"
+      "lastUpdatedAt": "2026-12-17T23:18:23Z"
     },
     {
-      "id": "vietnam-mountain-marathon-2027-09-17",
+      "id": "vietnam-mountain-marathon-2027-09-24",
       "name": "Vietnam Mountain Marathon",
-      "startDate": "2027-09-17",
+      "startDate": "2027-09-24",
       "endDate": null,
       "province": "Sa Pả",
       "location": "Sa Pả",
       "terrain": "trail",
       "distances": [
         {
-          "label": "161km",
-          "km": 161.0,
-          "priceVnd": null,
-          "status": "unknown"
-        },
-        {
-          "label": "100.9km",
-          "km": 100.9,
+          "label": "101km",
+          "km": 101.0,
           "priceVnd": null,
           "status": "unknown"
         },
@@ -2082,13 +2076,19 @@
           "km": 10.4,
           "priceVnd": null,
           "status": "unknown"
+        },
+        {
+          "label": "161km",
+          "km": 161.0,
+          "priceVnd": null,
+          "status": "unknown"
         }
       ],
       "priceFromVnd": null,
       "registrationStatus": "unknown",
       "organizer": null,
       "registrationUrl": "https://www.finishers.com/event/vietnam-mountain-marathon",
-      "imageUrl": "https://www.finishers.com/og/v4/events/474f531a-fcf8-404d-9478-932277f9f529/fr/ffb4eef166",
+      "imageUrl": "https://www.finishers.com/og/v4/events/474f531a-fcf8-404d-9478-932277f9f529/fr/8ecfec9e0f",
       "description": "Vietnam Mountain Marathon 2027 : retrouve ici toutes les informations pratiques de la course : histoire, parcours, inscription, dossards, résultats !",
       "raceStatus": "upcoming",
       "results": null,
@@ -2096,11 +2096,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/vietnam-mountain-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
-      "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "firstSeenAt": "2026-12-17T23:18:49Z",
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "techcombank-hanoi-international-marathon-2027-10-03",
@@ -2148,11 +2148,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/techcombank-hanoi-international-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "vietnam-airlines-run-for-love-2027-10-09",
@@ -2194,11 +2194,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/run-for-love",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "dat-sen-hong-marathon-2027-10-11",
@@ -2246,11 +2246,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/dat-sen-hong-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "vietnam-jungle-marathon-2027-10-16",
@@ -2298,11 +2298,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/vietnam-jungle-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-08T14:32:40Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "standard-chartered-hanoi-marathon-heritage-race-2027-11-06",
@@ -2350,11 +2350,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/hanoi-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-10T02:29:49Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "lam-dong-trail-2027-11-07",
@@ -2408,11 +2408,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/lam-dong-trail",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-10T02:29:49Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "ironman-70-3-phu-quoc-2027-11-14",
@@ -2442,11 +2442,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/ironman-70-3-phu-quoc",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-17T02:44:12Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     },
     {
       "id": "halong-bay-heritage-marathon-2027-11-21",
@@ -2494,11 +2494,11 @@
         {
           "name": "finishers",
           "url": "https://www.finishers.com/event/halong-bay-heritage-marathon",
-          "lastSeenAt": "2026-12-17T01:15:30Z"
+          "lastSeenAt": "2026-12-17T23:18:49Z"
         }
       ],
       "firstSeenAt": "2026-11-24T04:33:39Z",
-      "lastUpdatedAt": "2026-12-17T01:15:30Z"
+      "lastUpdatedAt": "2026-12-17T23:18:49Z"
     }
   ]
 }
