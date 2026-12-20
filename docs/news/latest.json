@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T22:44:16Z",
+  "generatedAt": "2026-12-20T23:01:48Z",
   "sources": [
     {
       "name": "vnexpress",
@@ -16,12 +16,22 @@
     },
     {
       "name": "vnrun",
-      "ok": true,
+      "ok": false,
       "count": 10,
-      "error": null
+      "error": "scraper returned zero items"
     }
   ],
   "items": [
+    {
+      "id": "tuoitre-doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743",
+      "title": "Đoàn Thu Hằng về nhất cự ly 21km giải marathon di sản quốc tế Cần Thơ",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743.htm",
+      "publishedAt": "2026-12-20T06:04:00Z",
+      "summary": "Sáng 20-12, giải marathon di sản quốc tế Cần Thơ 2026 đã khai mạc tại công viên Sông Hậu, thu hút khoảng 9.000 vận động viên tham gia.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/20/marathon-btc-17977410720671722767487-197-229-919-1385-crop-17977411552941137741270.jpg",
+      "category": "race-news"
+    },
     {
       "id": "tuoitre-ky-la-giai-marathon-khuyen-khich-runner-khong-chay-100261215171905513",
       "title": "Kỳ lạ giải marathon khuyến khích runner không… chạy",
@@ -261,16 +271,6 @@
       "summary": "Với quy mô dự kiến lên đến 25.000 vận động viên, sự kiện năm nay hứa hẹn mang đến không khí lễ hội sôi động kéo dài nhiều ngày, biến trung tâm thành phố mang tên Bác thành điểm đến của những bước chạy, trải nghiệm và kết nối đáng nhớ.",
       "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/28/9dji202512070601430152d-17958500378091759268482-0-0-1280-2048-crop-1795851804950177844078.jpg",
       "category": "race-news"
-    },
-    {
-      "id": "tuoitre-tien-thuong-khung-cho-vdv-pha-ky-luc-quoc-gia-tai-giai-marathon-tphcm-100261126125817813",
-      "title": "Tiền thưởng 'khủng' cho VĐV phá kỷ lục quốc gia tại Giải Marathon TP.HCM",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/tien-thuong-khung-cho-vdv-pha-ky-luc-quoc-gia-tai-giai-marathon-tphcm-100261126125817813.htm",
-      "publishedAt": "2026-11-26T07:41:00Z",
-      "summary": "Ở mùa giải 2027, Giải Marathon TP.HCM Eximbank chứng kiến nhiều thay đổi lớn, trong đó tiền thưởng cho runner tăng đáng kể.",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/26/edit-giai-chay-marathon-tphcm-eximbank-1-17956726249091990907060-0-0-1260-2016-crop-17956726343331395697268-115-141-1161-1815-crop-17956791594701319939524.jpeg",
-      "category": "event-recap"
     },
     {
       "id": "vnrun-top-dong-ho-chay-bo-ngon-bo-re-danh-cho-runner-moi-bat-dau",
