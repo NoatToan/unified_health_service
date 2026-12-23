@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T00:08:38Z",
+  "generatedAt": "2026-12-23T23:57:26Z",
   "sources": [
     {
       "name": "vnexpress",
@@ -22,6 +22,16 @@
     }
   ],
   "items": [
+    {
+      "id": "tuoitre-techcom-insurance-tiep-suc-giai-chay-lan-toa-tinh-than-hien-mau-cuu-nguoi-100261223135520355",
+      "title": "Techcom Insurance tiếp sức giải chạy, lan tỏa tinh thần hiến máu cứu người",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/techcom-insurance-tiep-suc-giai-chay-lan-toa-tinh-than-hien-mau-cuu-nguoi-100261223135520355.htm",
+      "publishedAt": "2026-12-23T07:00:00Z",
+      "summary": "Hơn 300 vận động viên tham gia giải chạy \"Bước chân yêu thương\" không chỉ để thử sức, chinh phục những cung đường mà còn góp những bước chạy ý nghĩa vào hành trình lan tỏa phong trào hiến máu tình nguyện.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/23/giai-chay-cv-an-hoa-202611-17980083541781534007793-0-0-1200-1920-crop-17980085631831040397395.jpg",
+      "category": "race-news"
+    },
     {
       "id": "tuoitre-doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743",
       "title": "Đoàn Thu Hằng về nhất cự ly 21km giải marathon di sản quốc tế Cần Thơ",
@@ -261,16 +271,6 @@
       "summary": "Huỳnh Anh Khôi và Đoàn Thu Hằng lần lượt vô địch 21km nam, nữ với cách biệt lớn so với nhóm phía sau tại VnExpress Marathon Hanoi Midnight, rạng sáng 29/11.",
       "imageUrl": "https://i1-vnexpress.vnecdn.net/2026/11/30/img-1795971164-5309-1795971678.jpg?w=280&h=168&q=100&dpr=1&fit=crop&s=q6_zlj2VQKtU81CLtpih-A",
       "category": "event-recap"
-    },
-    {
-      "id": "tuoitre-kham-pha-khong-gian-van-hoa-le-hoi-tai-lang-marathon-quoc-te-tphcm-techcombank-mua-9-100261128145141244",
-      "title": "Khám phá không gian văn hóa, lễ hội tại Làng Marathon Quốc tế TP.HCM Techcombank mùa 9",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/kham-pha-khong-gian-van-hoa-le-hoi-tai-lang-marathon-quoc-te-tphcm-techcombank-mua-9-100261128145141244.htm",
-      "publishedAt": "2026-11-28T08:00:00Z",
-      "summary": "Với quy mô dự kiến lên đến 25.000 vận động viên, sự kiện năm nay hứa hẹn mang đến không khí lễ hội sôi động kéo dài nhiều ngày, biến trung tâm thành phố mang tên Bác thành điểm đến của những bước chạy, trải nghiệm và kết nối đáng nhớ.",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/28/9dji202512070601430152d-17958500378091759268482-0-0-1280-2048-crop-1795851804950177844078.jpg",
-      "category": "race-news"
     },
     {
       "id": "vnrun-top-dong-ho-chay-bo-ngon-bo-re-danh-cho-runner-moi-bat-dau",
