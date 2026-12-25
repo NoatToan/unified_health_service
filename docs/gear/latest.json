@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T23:55:55Z",
+  "generatedAt": "2026-12-25T23:43:50Z",
   "sources": [
     {
       "name": "puma",
       "ok": true,
-      "count": 146,
+      "count": 145,
       "error": null
     },
     {
@@ -1292,14 +1292,12 @@
       "priceVnd": 520000,
       "originalPriceVnd": 650000,
       "description": "Stay focused on your run on sunny days. This casual baseball cap has a pre-curved visor and bungee cord closure for a secure, laid-back fit. Our dryCELL technology helps keep you comfortable when you're pushing the pace. Reflective design details finish the look.",
-      "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/05/fnd/VNM/fmt/png",
+      "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/06/fnd/VNM/fmt/png",
       "images": [
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/05/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/05/mod01/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/05/mod02/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/05/bv/fnd/VNM/fmt/png"
+        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/06/fnd/VNM/fmt/png",
+        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/026998/06/bv/fnd/VNM/fmt/png"
       ],
-      "productUrl": "https://vn.puma.com/vn/en/pd/everyday-running-baseball-cap/026998.html?color=05",
+      "productUrl": "https://vn.puma.com/vn/en/pd/everyday-running-baseball-cap/026998.html?color=06",
       "sizes": [
         {
           "label": "S",
@@ -1382,8 +1380,8 @@
           "sizes": []
         }
       ],
-      "detailFetchedAt": "2026-12-24T23:55:07Z",
-      "crawledAt": "2026-12-24T23:54:40Z"
+      "detailFetchedAt": "2026-12-25T23:42:31Z",
+      "crawledAt": "2026-12-25T23:42:16Z"
     },
     {
       "id": "puma-092404",
@@ -1453,7 +1451,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T00:10:20Z",
-      "crawledAt": "2026-12-24T23:54:40Z"
+      "crawledAt": "2026-12-25T23:42:16Z"
     },
     {
       "id": "puma-091611",
@@ -1504,7 +1502,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:25Z",
-      "crawledAt": "2026-12-24T23:54:40Z"
+      "crawledAt": "2026-12-25T23:42:16Z"
     },
     {
       "id": "puma-027361",
@@ -1563,7 +1561,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-24T23:55:09Z",
-      "crawledAt": "2026-12-24T23:54:40Z"
+      "crawledAt": "2026-12-25T23:42:16Z"
     },
     {
       "id": "puma-026169",
@@ -1662,7 +1660,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-24T23:55:15Z",
-      "crawledAt": "2026-12-24T23:54:40Z"
+      "crawledAt": "2026-12-25T23:42:16Z"
     },
     {
       "id": "puma-938900",
@@ -1726,7 +1724,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-24T23:55:12Z",
-      "crawledAt": "2026-12-24T23:54:40Z"
+      "crawledAt": "2026-12-25T23:42:16Z"
     },
     {
       "id": "salomon-balo-hiking-salomon-cross-12-black-lc2185700",
@@ -1768,7 +1766,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:13Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-balo-hiking-salomon-cross-12-black-white-lc2185900",
@@ -1798,7 +1796,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:15Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-balo-hiking-salomon-xt-15-black-lc2857900",
@@ -1850,7 +1848,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:18Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-balo-leo-nui-salomon-aerotrek-30-black-lc2535500",
@@ -1901,7 +1899,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:20Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-binh-chua-nuoc-salomon-soft-reservoir-1-5l-lc1916200-clear-blue",
@@ -1937,7 +1935,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:23Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-binh-nuoc-cam-tay-salomon-active-handheld-500ml-lc1928600",
@@ -1974,7 +1972,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:25Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-binh-nuoc-da-ngoai-salomon-soft-flask-500ml-17oz-ult-clear-blue-lc2337700",
@@ -2009,7 +2007,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:47Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-binh-nuoc-mem-salomon-soft-flask-250ml-8oz-28-clear-blue-lc1986400",
@@ -2044,7 +2042,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:28Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-binh-nuoc-mem-salomon-soft-reservoir-2l-clear-blue-lc1916300",
@@ -2089,7 +2087,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:30Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-bo-co-giay-salomon-trail-gaiters-low-black-l32916600",
@@ -2134,7 +2132,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:33Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-bo-day-giay-salomon-quicklace-kit-l47379700",
@@ -2171,7 +2169,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:49Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-bo-day-giay-salomon-quicklace-kit-natural-black-l47379600",
@@ -2208,7 +2206,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:52Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-bo-day-giay-salomon-quicklace-kit-silver-black-l47379400",
@@ -2245,7 +2243,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:54Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-coc-nuoc-mem-salomon-soft-cup-speed-150ml-5oz-clear-blue-lc1917600",
@@ -2284,7 +2282,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:35Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-khan-da-nang-chong-thoi-tiet-salomon-all-weather-neck-gaiter-u20000013vn",
@@ -2312,49 +2310,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-22T01:59:54Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
-    },
-    {
-      "id": "salomon-mu-the-thao-unisex-salomon-logo-flat-cap-deep-black-lc2682900",
-      "name": "Mũ Thể Thao Unisex Salomon Logo Flat Cap Deep Black LC2682900",
-      "brand": "Salomon",
-      "category": "accessories",
-      "sourceName": "salomon",
-      "priceVnd": 1199000,
-      "originalPriceVnd": null,
-      "description": "Mũ Salomon Logo Flat Cap nổi bật với thiết kế hiện đại cùng logo Salomon đặc trưng, mang đến diện mạo linh hoạt, dễ dàng kết hợp với nhiều phong cách trang phục. Chất liệu cotton mềm mại tạo cảm giác thoải mái, dễ chịu suốt cả ngày. Mã sản phẩm: LC2682900 Hoạt động: Sử dụng hằng ngày Trọng lượng: 74 g ĐẶC ĐIỂM NỔI BẬT LOGO SALOMON ĐẶC TRƯNG Điểm nhấn với logo Salomon tối giản nhưng dễ nhận diện, tạo nên phong cách hiện đại và đặc trưng của thương hiệu.",
-      "imageUrl": "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-logo-flat-cap-deep-black-lc2682900__2__3c6ade46d5ff423c8ce588e9294f6553.png",
-      "images": [
-        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-logo-flat-cap-deep-black-lc2682900__2__3c6ade46d5ff423c8ce588e9294f6553.png",
-        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-logo-flat-cap-deep-black-lc2682900__1__23adf37e9ce94a79857c0dfd2e59f815.png",
-        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-logo-flat-cap-deep-black-lc2682900__3__5810384cda444eed857ed50c00cc19a1.png",
-        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-logo-flat-cap-deep-black-lc2682900__4__c80d09e04337472eb41f6c4375ca16cc.png"
-      ],
-      "productUrl": "https://vn.salomon.com/products/mu-the-thao-unisex-salomon-logo-flat-cap-deep-black-lc2682900",
-      "sizes": [
-        {
-          "label": "S/M",
-          "available": false
-        },
-        {
-          "label": "L/XL",
-          "available": false
-        }
-      ],
-      "inStock": false,
-      "gender": "men",
-      "sku": "LC2682900",
-      "specs": {
-        "Thân mũ": "100% Cotton",
-        "Lớp lót": "100% Polyester",
-        "Mã sản phẩm": "LC2682900",
-        "Hoạt động": "Sử dụng hằng ngày",
-        "Trọng lượng": "74 g"
-      },
-      "features": [],
-      "variants": [],
-      "detailFetchedAt": "2026-12-19T22:50:48Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-mu-the-thao-unisex-salomon-logo-flat-cap-whisper-white-lc2836900",
@@ -2397,7 +2353,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:50Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-mu-the-thao-unisex-salomon-sense-aero-cap-clematis-blue-lc3057500",
@@ -2444,50 +2400,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:53Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
-    },
-    {
-      "id": "salomon-mu-the-thao-unisex-salomon-sense-aero-cap-coffee-bean-lc2631700",
-      "name": "Mũ Thể Thao Unisex Salomon Sense Aero Cap Coffee Bean LC2631700",
-      "brand": "Salomon",
-      "category": "accessories",
-      "sourceName": "salomon",
-      "priceVnd": 879000,
-      "originalPriceVnd": 1599000,
-      "description": "mũ unisex SENSE AERO được thiết kế từ vải dệt nhẹ, co giãn kết hợp các mảng lưới Aerotech co giãn 4 chiều , mang lại khả năng thoáng khí vượt trội . Thiết kế nổi bật với khối màu táo bạo và logo Salomon đặc trưng . Thông số kỹ thuật Trọng lượng: 60 g Chất liệu Thân mũ: 76% Polyamide, 24% Elastane Phần thân phụ: 73% Polyamide, 27% Elastane Lớp lót: 100% Polyester Tính năng Khóa dây điều chỉnh & cố định: Nút nhựa giúp điều chỉnh kích cỡ mũ và cố định vị trí.",
-      "imageUrl": "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-sense-aero-cap-coffee-bean-lc2631700__1__5f0c6003aba54481b7712ffd85c433a9.png",
-      "images": [
-        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-sense-aero-cap-coffee-bean-lc2631700__1__5f0c6003aba54481b7712ffd85c433a9.png",
-        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-sense-aero-cap-coffee-bean-lc2631700__2__679d05e9cb27408c8f133bb905976c42.png",
-        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-sense-aero-cap-coffee-bean-lc2631700__3__31fe9c674bbc45c584a4723596f563bb.png"
-      ],
-      "productUrl": "https://vn.salomon.com/products/mu-the-thao-unisex-salomon-sense-aero-cap-coffee-bean-lc2631700",
-      "sizes": [],
-      "inStock": false,
-      "gender": "unisex",
-      "sku": "LC2631700",
-      "specs": {
-        "Tên sản phẩm": "Mũ Thể Thao Unisex Salomon Sense Aero Cap Coffee Bean LC2631700",
-        "Thương hiệu": "Salomon",
-        "Thể loại": "Outdoor",
-        "Giới tính": "Unisex",
-        "Màu sắc": "Coffee Bean",
-        "Chất liệu": "100% Polyester",
-        "Trọng lượng": "47g",
-        "Mã SKU": "LC2631700",
-        "Thân mũ": "76% Polyamide, 24% Elastane",
-        "Phần thân phụ": "73% Polyamide, 27% Elastane",
-        "Lớp lót": "100% Polyester",
-        "Thêu logo": "Chi tiết thêu hoặc logo tạo điểm nhấn sang trọng.",
-        "Co giãn 4 chiều": "Chất liệu co giãn theo cả chiều dọc và ngang, giúp ôm vừa vặn và thoải mái khi vận động.",
-        "Dây đàn hồi điều chỉnh": "Dây đàn hồi giúp mũ ôm sát đầu mà không gây khó chịu.",
-        "Logo phản quang": "Tăng khả năng nhận diện trong điều kiện thiếu sáng.",
-        "Lưỡi trai mềm": "Mang lại cảm giác thoải mái, linh hoạt khi đội."
-      },
-      "features": [],
-      "variants": [],
-      "detailFetchedAt": "2026-12-19T22:50:55Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-mu-the-thao-unisex-salomon-sense-aero-cap-icy-pink-lc3057800",
@@ -2533,7 +2446,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:58Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-mu-the-thao-unisex-salomon-sense-aero-cap-whisper-white-lc2764000",
@@ -2580,7 +2493,46 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:00Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
+    },
+    {
+      "id": "salomon-mu-the-thao-unisex-salomon-shake-out-cap-lc2723100",
+      "name": "Mũ Thể Thao Unisex Salomon Shake Out Cap LC2723100",
+      "brand": "Salomon",
+      "category": "accessories",
+      "sourceName": "salomon",
+      "priceVnd": 1199000,
+      "originalPriceVnd": null,
+      "description": "Với chất liệu nhanh khô và thoáng khí, mũ SHKout Cap dễ dàng đồng hành cùng bạn từ những buổi chạy đầy năng lượng đến nhiều hoạt động aerobic khác. Sẵn sàng kết nối với thiên nhiên và tận hưởng niềm vui khi được vận động – bất cứ lúc nào trong ngày Một chiếc mũ được thiết kế để đồng hành cùng bạn khi bạn nỗ lực bứt phá và tăng tốc. Đạt đến mục tiêu tiếp theo. Giành thêm vài giây quý giá. Giữ vững tốc độ.",
+      "imageUrl": "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-shake-out-cap-lc2723100__1__5d0fa696e8d34431a29a1edf5d4867fc.png",
+      "images": [
+        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-shake-out-cap-lc2723100__1__5d0fa696e8d34431a29a1edf5d4867fc.png",
+        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-shake-out-cap-lc2723100__2__4b06fd45da734ba38faddfdf850abead.png",
+        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-shake-out-cap-lc2723100__3__b7349424dd0a454c8d598dd863141dc8.png",
+        "https://cdn.hstatic.net/products/200000931659/mu-the-thao-unisex-salomon-shake-out-cap-lc2723100__4__22086b628a9146b7b4fed264dfe529ea.png"
+      ],
+      "productUrl": "https://vn.salomon.com/products/mu-the-thao-unisex-salomon-shake-out-cap-lc2723100",
+      "sizes": [],
+      "inStock": true,
+      "gender": "unisex",
+      "sku": "LC2723100",
+      "specs": {
+        "Tên sản phẩm": "Mũ Thể Thao Unisex Salomon Shake Out Cap LC2723100",
+        "Thương hiệu": "Salomon",
+        "Thể loại": "Outdoor",
+        "Giới tính": "Unisex",
+        "Màu sắc": "Whisper White",
+        "Chất liệu": "100% Polyester",
+        "Trọng lượng": "47g",
+        "Mã SKU": "LC2723100",
+        "Độ thoáng khí": "Cao",
+        "Thời gian khô": "Nhanh",
+        "Trình độ sử dụng": "Người mới bắt đầu / Trung cấp"
+      },
+      "features": [],
+      "variants": [],
+      "detailFetchedAt": "2026-12-25T23:42:45Z",
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-nap-mem-salomon-soft-valve-cover-lc2019900-clear-alloy",
@@ -2610,7 +2562,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:03Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-cao-co-salomon-everyday-crew-3-pack-unisex-lc2086200",
@@ -2663,7 +2615,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:08Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-cao-co-salomon-unisex-s-speedcross-crew-socks-black-magnet-lc2164800",
@@ -2711,7 +2663,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:14Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-salomon-x-ultra-access-quarter-2-pack-lc2082900",
@@ -2767,7 +2719,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:14Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-aero-ankle-black-castelrock-lc2624600",
@@ -2817,7 +2769,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:17Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-aero-ankle-white-lc2624900",
@@ -2866,7 +2818,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:57Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-evasion-ankle-2-pack-black-black-lc2087500",
@@ -2918,7 +2870,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:19Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-evasion-ankle-2-pack-light-grey-heather-medium-lc1983400",
@@ -2970,7 +2922,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:22Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-evasion-crew-2-pack-light-grey-heather-medium-lc2087400",
@@ -3025,7 +2977,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:24Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-everyday-ankle-3-pack-black-black-lc2086600",
@@ -3080,7 +3032,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:28Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-everyday-ankle-3-pack-white-white-lc2086500",
@@ -3139,7 +3091,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:29Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-everyday-low-3-pack-black-black-lc2087000",
@@ -3198,7 +3150,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:32Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-socks-x-ultra-crew-black-kelp-lc2166300",
@@ -3241,7 +3193,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:34Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-x-everyday-crew-3-pack-socks-black-black-black-lc2086100",
@@ -3296,7 +3248,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:37Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-salomon-x-ultra-access-crew-2-pack-lc2083200",
@@ -3348,7 +3300,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:39Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-the-thao-wilson-unisex-aero-ankle-2-pack-white-black-lc2627000",
@@ -3395,7 +3347,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:45Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-aero-crew-socks-black-castlerock-lc2626500",
@@ -3441,7 +3393,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:45Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-aero-crew-socks-dynasty-green-waterfall-lc2723800",
@@ -3487,7 +3439,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:48Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-aero-crew-socks-white-lc2626800",
@@ -3535,7 +3487,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:50Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-grvl-crew-deep-blue-haute-red-lc2723700",
@@ -3584,7 +3536,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:53Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-s-lab-glide-crew-vanilla-ice-sa-pompeian-red-lc2625400",
@@ -3639,7 +3591,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:55Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-speedcross-socks-ankle-black-magnet-lc2165100",
@@ -3694,7 +3646,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:58Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-speedcross-socks-ankle-poseidon-tourmaline-lc2626100",
@@ -3750,7 +3702,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:00Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-speedcross-socks-crew-poseidon-tourmaline-lc2626000",
@@ -3805,7 +3757,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:03Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-tat-unisex-salomon-x-ultra-access-crew-2-pack-bleached-lc2256800",
@@ -3868,7 +3820,70 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-22T01:59:57Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
+    },
+    {
+      "id": "salomon-tat-unisex-salomon-x-ultra-access-quarter-2-pack-lc2257000",
+      "name": "Tất Unisex Salomon X Ultra Access Quarter 2-Pack LC2257000",
+      "brand": "Salomon",
+      "category": "accessories",
+      "sourceName": "salomon",
+      "priceVnd": 799000,
+      "originalPriceVnd": null,
+      "description": "Được làm từ hỗn hợp sợi len Merino điều hòa nhiệt độ, sợi acrylic mềm mại và polypropylene nhanh khô, thấm hút ẩm, X ULTRA ACCESS được phát triển kỹ lưỡng để đồng hành cùng bạn trên những chuyến đi bộ đường dài và hành trình khám phá thiên nhiên. Tất mang đến độ ổn định, thoải mái và điều tiết nhiệt hiệu quả, cùng vùng co giãn đặc biệt ở cổ chân và vòm bàn chân giúp ôm khít hơn.",
+      "imageUrl": "https://cdn.hstatic.net/products/200000931659/tat-unisex-salomon-x-ultra-access-quarter-2-pack-lc2257000__1__4e7201bc00e54dd5ade0c787e8c48332.png",
+      "images": [
+        "https://cdn.hstatic.net/products/200000931659/tat-unisex-salomon-x-ultra-access-quarter-2-pack-lc2257000__1__4e7201bc00e54dd5ade0c787e8c48332.png",
+        "https://cdn.hstatic.net/products/200000931659/tat-unisex-salomon-x-ultra-access-quarter-2-pack-lc2257000__2__f20449ad8d3d4ed79bf94b520c2fe1ab.png",
+        "https://cdn.hstatic.net/products/200000931659/tat-unisex-salomon-x-ultra-access-quarter-2-pack-lc2257000__3__29e1b1f0415f4ca8b8e8f08cce9b3267.png"
+      ],
+      "productUrl": "https://vn.salomon.com/products/tat-unisex-salomon-x-ultra-access-quarter-2-pack-lc2257000",
+      "sizes": [
+        {
+          "label": "S",
+          "available": true
+        },
+        {
+          "label": "M",
+          "available": true
+        },
+        {
+          "label": "L",
+          "available": true
+        },
+        {
+          "label": "XL",
+          "available": true
+        }
+      ],
+      "inStock": true,
+      "gender": "women",
+      "sku": "LC2257000",
+      "specs": {
+        "Len Merino": "Loại len cao cấp và mịn nhất, không gây ngứa, đã qua xử lý chống co rút, giúp giữ nguyên kích cỡ và hình dáng sau nhiều lần giặt.",
+        "Polypropylene": "Vải siêu nhẹ, thấm hút mồ hôi cực tốt và khô nhanh, giúp bàn chân luôn khô thoáng và dễ chịu.",
+        "Đóng gói": "2 đôi / set",
+        "Chiều cao tất": "Cổ thấp",
+        "Thành phần": "34% Polyamide, 24% Polypropylene, 20% Acrylic, 20% Len Merino, 2% Elastane",
+        "Giữ ấm": "Trung bình – Cao",
+        "Độ thoáng khí": "Trung bình",
+        "Độ dày": "Trung bình",
+        "Độ nâng đỡ": "Trung bình",
+        "Trọng lượng": "21g (mỗi đôi)"
+      },
+      "features": [
+        "Chạy bộ đường dài",
+        "Leo núi, dã ngoại",
+        "Đệm dày dạng khăn (Full Terry Cushioning): Tăng thêm lớp lót êm ái, giúp hấp thụ lực và mang lại cảm giác thoải mái hơn trong mỗi bước di chuyển.",
+        "Hỗ trợ vòm & cổ chân đàn hồi (Elastic Arch & Ankle Support): Co giãn linh hoạt, giữ tất cố định và tăng sự ổn định khi vận động.",
+        "Thoát mồ hôi hiệu quả (Evacuate Sweat): Giúp chân luôn khô ráo trong suốt quá trình hoạt động.",
+        "Đường may phẳng ở đầu ngón chân (Flat Toe Seam): Giảm ma sát, tăng cảm giác êm ái.",
+        "Gia cố gót & đầu ngón chân (Reinforced Heel & Toe): Tăng độ bền, hấp thụ sốc và mang lại sự thoải mái lâu dài.",
+        "Phần cổ tất ôm nhẹ (Comfort Top): Độ đàn hồi vừa phải, giữ tất cố định mà không gây bó hoặc khó chịu."
+      ],
+      "variants": [],
+      "detailFetchedAt": "2026-12-25T23:42:47Z",
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-dai-chay-bo-salomon-pulse-sling-belt-black-lc2710400",
@@ -3914,7 +3929,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:41Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-dai-chay-bo-salomon-pulse-sling-belt-lily-pad-laurel-wreath-lc2710900",
@@ -3950,7 +3965,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:43Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-dai-chay-bo-salomon-trail-blazer-belt-lc2856200",
@@ -3999,7 +4014,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:45Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "salomon-ong-uong-nuoc-salomon-soft-reservoir-tube-lc1917100-clear-blue",
@@ -4029,7 +4044,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:51:05Z",
-      "crawledAt": "2026-12-24T23:55:24Z"
+      "crawledAt": "2026-12-25T23:42:40Z"
     },
     {
       "id": "coolmate-6a9948e22b8a48197d1e0c83",
@@ -6946,7 +6961,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:40Z",
-      "crawledAt": "2026-12-24T23:54:28Z"
+      "crawledAt": "2026-12-25T23:42:04Z"
     },
     {
       "id": "puma-528988",
@@ -7051,7 +7066,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:48Z",
-      "crawledAt": "2026-12-24T23:54:28Z"
+      "crawledAt": "2026-12-25T23:42:04Z"
     },
     {
       "id": "puma-529019",
@@ -7134,7 +7149,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:04:09Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-528984",
@@ -7212,7 +7227,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:04:11Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-529005",
@@ -7291,7 +7306,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:04:02Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-529022",
@@ -7368,7 +7383,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:03:54Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-528551",
@@ -7446,7 +7461,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:04:16Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-528581",
@@ -7524,7 +7539,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:05:04Z",
-      "crawledAt": "2026-12-24T23:54:35Z"
+      "crawledAt": "2026-12-25T23:42:11Z"
     },
     {
       "id": "puma-528432",
@@ -7604,7 +7619,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:04:04Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-528431",
@@ -7686,7 +7701,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:04:24Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "puma-528425",
@@ -7781,7 +7796,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:53Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "puma-529132",
@@ -7870,7 +7885,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:36Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "puma-528424",
@@ -7957,7 +7972,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:58Z",
-      "crawledAt": "2026-12-24T23:54:35Z"
+      "crawledAt": "2026-12-25T23:42:11Z"
     },
     {
       "id": "puma-528428",
@@ -8051,7 +8066,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:14Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-528500",
@@ -8120,7 +8135,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-23T23:58:37Z",
-      "crawledAt": "2026-12-24T23:54:35Z"
+      "crawledAt": "2026-12-25T23:42:11Z"
     },
     {
       "id": "puma-529010",
@@ -8200,7 +8215,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:04:42Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "puma-528572",
@@ -8289,7 +8304,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:59Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-528419",
@@ -8364,7 +8379,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:04:26Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "puma-528779",
@@ -8451,7 +8466,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:48Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "puma-528782",
@@ -8539,7 +8554,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:44Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "puma-528564",
@@ -8639,7 +8654,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:45Z",
-      "crawledAt": "2026-12-24T23:54:28Z"
+      "crawledAt": "2026-12-25T23:42:04Z"
     },
     {
       "id": "puma-528563",
@@ -8724,7 +8739,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:55Z",
-      "crawledAt": "2026-12-24T23:54:35Z"
+      "crawledAt": "2026-12-25T23:42:11Z"
     },
     {
       "id": "puma-528436",
@@ -8818,7 +8833,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:57Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-528434",
@@ -8909,7 +8924,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:50Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "puma-525074",
@@ -9033,7 +9048,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:22Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-524053",
@@ -9110,7 +9125,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:28Z",
-      "crawledAt": "2026-12-24T23:54:28Z"
+      "crawledAt": "2026-12-25T23:42:04Z"
     },
     {
       "id": "puma-526843",
@@ -9186,7 +9201,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-24T23:55:05Z",
-      "crawledAt": "2026-12-24T23:54:37Z"
+      "crawledAt": "2026-12-25T23:42:13Z"
     },
     {
       "id": "puma-526658",
@@ -9268,7 +9283,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:04:39Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "puma-526652",
@@ -9372,7 +9387,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:38Z",
-      "crawledAt": "2026-12-24T23:54:28Z"
+      "crawledAt": "2026-12-25T23:42:04Z"
     },
     {
       "id": "puma-528427",
@@ -9451,7 +9466,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:05:03Z",
-      "crawledAt": "2026-12-24T23:54:35Z"
+      "crawledAt": "2026-12-25T23:42:11Z"
     },
     {
       "id": "puma-526590",
@@ -9544,7 +9559,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:30Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "puma-526574",
@@ -9663,7 +9678,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T00:10:20Z",
-      "crawledAt": "2026-12-24T23:54:35Z"
+      "crawledAt": "2026-12-25T23:42:11Z"
     },
     {
       "id": "puma-526600",
@@ -9797,7 +9812,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:35Z",
-      "crawledAt": "2026-12-24T23:54:28Z"
+      "crawledAt": "2026-12-25T23:42:04Z"
     },
     {
       "id": "puma-526578",
@@ -9914,7 +9929,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-24T23:54:56Z",
-      "crawledAt": "2026-12-24T23:54:28Z"
+      "crawledAt": "2026-12-25T23:42:04Z"
     },
     {
       "id": "puma-526607",
@@ -10016,7 +10031,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-24T23:54:59Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-526584",
@@ -10112,7 +10127,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:06Z",
-      "crawledAt": "2026-12-24T23:54:30Z"
+      "crawledAt": "2026-12-25T23:42:06Z"
     },
     {
       "id": "puma-528421",
@@ -10203,7 +10218,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-24T23:55:02Z",
-      "crawledAt": "2026-12-24T23:54:35Z"
+      "crawledAt": "2026-12-25T23:42:11Z"
     },
     {
       "id": "puma-528430",
@@ -10265,7 +10280,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:05:00Z",
-      "crawledAt": "2026-12-24T23:54:35Z"
+      "crawledAt": "2026-12-25T23:42:11Z"
     },
     {
       "id": "puma-526610",
@@ -10377,7 +10392,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:34Z",
-      "crawledAt": "2026-12-24T23:54:28Z"
+      "crawledAt": "2026-12-25T23:42:04Z"
     },
     {
       "id": "puma-526608",
@@ -10482,7 +10497,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:43Z",
-      "crawledAt": "2026-12-24T23:54:28Z"
+      "crawledAt": "2026-12-25T23:42:04Z"
     },
     {
       "id": "puma-526603",
@@ -10575,7 +10590,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:04:38Z",
-      "crawledAt": "2026-12-24T23:54:32Z"
+      "crawledAt": "2026-12-25T23:42:09Z"
     },
     {
       "id": "salomon-quan-dai-the-thao-nu-salomon-wayfarer-2-0-deep-black-lc2750500",
@@ -10644,7 +10659,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:41Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-chay-bo-nam-salomon-sense-aero-stow-5-burnt-umber-lc2931600",
@@ -10700,7 +10715,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:43Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-shakeout-core-5-black-lc2450400",
@@ -10763,7 +10778,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:53Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nu-salomon-shakeout-core-4-deep-black-lc2451300",
@@ -10822,7 +10837,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:08Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-l-techy-classic-navy-lc2921000",
@@ -10871,7 +10886,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:45Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-l-techy-deep-black-lc2920400",
@@ -10926,7 +10941,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:48Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-salomon-sense-aero-5-lc2275000-cherry-tomato",
@@ -10980,7 +10995,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:50Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-wayfarer-ease-2-0-black-lc2746900",
@@ -11039,7 +11054,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:55Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-wayfarer-ease-2-0-deep-black-lc2747200",
@@ -11089,7 +11104,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:58Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-wayfarer-ease-2-0-grape-leaf-lc2869500",
@@ -11138,7 +11153,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:00Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nam-salomon-wayfarer-ease-2-0-iron-lc2747000",
@@ -11187,7 +11202,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:03Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nu-salomon-wayfarer-ease-2-0-deep-black-lc2749800",
@@ -11240,7 +11255,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:44Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nu-salomon-core-2in1-short-4-deep-black-lc2452300",
@@ -11301,7 +11316,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:05Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-quan-short-the-thao-nu-salomon-wayfarer-ease-2-0-iron-lc2749900",
@@ -11353,7 +11368,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:50:10Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-khoac-chong-nang-nam-salomon-men-l-anti-uv-wind-jacket-deep-black-lc2888600",
@@ -11408,7 +11423,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:03Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-khoac-nam-the-thao-salomon-outquest-2-5l-castor-gray-lc2963000",
@@ -11462,7 +11477,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:06Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-khoac-nam-the-thao-salomon-outquest-2-5l-jacket-deep-black-lc2962800",
@@ -11516,7 +11531,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:08Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-khoac-nam-the-thao-salomon-outquest-2-5l-jacket-silver-cloud-lc2963100",
@@ -11567,7 +11582,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:10Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-khoac-nu-chong-tham-salomon-bonatti-pro-ice-pink-lc2933300",
@@ -11627,7 +11642,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:13Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-khoac-nu-the-thao-salomon-outquest-2-5l-jacket-deep-black-lc2963300",
@@ -11682,7 +11697,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:16Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-polo-the-thao-nam-salomon-l-woven-polo-dusty-blue-lc2885300",
@@ -11734,7 +11749,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:37Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-thun-nam-salomon-men-s-globe-graphic-ss-tee-white-lc2249100",
@@ -11792,7 +11807,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:33Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-thun-nam-salomon-shakeout-core-ss-tee-deep-black-lc2423700",
@@ -11852,7 +11867,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:42Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-thun-nu-the-thao-salomon-s-lab-speed-singlet-lilac-ash-lc2946900",
@@ -11904,7 +11919,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:35Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-thun-nu-the-thao-salomon-s-lab-speed-tee-lilac-ash-lc2946800",
@@ -11954,7 +11969,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:38Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-the-thao-nam-salomon-big-logo-tee-deep-black-lc2526600",
@@ -12010,8 +12025,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:20:29Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "detailFetchedAt": "2026-12-25T23:42:42Z",
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-the-thao-nam-salomon-men-s-short-sleeve-t-shirt-shakeout-core-lime-lc2778800",
@@ -12056,7 +12071,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:39Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-the-thao-nam-salomon-trackline-tee-wrought-iron-lc2954300",
@@ -12109,7 +12124,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:19Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-the-thao-nu-salomon-outline-ss-tee-w-lc2306500-rum-raisin",
@@ -12159,7 +12174,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:20Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-the-thao-nu-salomon-shakeout-core-graphic-whisper-white-pink-frosting-icy-pink-lc3040700",
@@ -12211,7 +12226,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:23Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-the-thao-nu-salomon-shakeout-core-short-sleeve-tee-women-s-butterfly-lc2840800",
@@ -12256,7 +12271,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:25Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-the-thao-nu-salomon-techy-ss-tee-dawn-pink-lc2919000",
@@ -12306,7 +12321,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:28Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "salomon-ao-the-thao-nu-salomon-trackline-tee-wrought-iron-lc302000",
@@ -12357,7 +12372,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:30Z",
-      "crawledAt": "2026-12-24T23:55:21Z"
+      "crawledAt": "2026-12-25T23:42:39Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw001-3v",
@@ -12425,7 +12440,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:52Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-be-gai-ykfw152-4v",
@@ -12491,7 +12506,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:08Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw008-22v",
@@ -12553,7 +12568,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:12Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw004-18v",
@@ -12598,7 +12613,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:17Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw004-5v",
@@ -12657,7 +12672,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:19Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv004-1v",
@@ -12718,7 +12733,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:24Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv004-5v",
@@ -12785,7 +12800,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:27Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpv003-26v",
@@ -12862,8 +12877,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:21:14Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "detailFetchedAt": "2026-12-25T23:43:33Z",
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nu-arpv006-25v",
@@ -12926,7 +12941,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:34Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpv006-28v",
@@ -12994,7 +13009,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:37Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw001-28v",
@@ -13066,7 +13081,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:57Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw001-2v",
@@ -13134,7 +13149,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:54Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw021-9v",
@@ -13212,7 +13227,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T23:59:03Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw002-2v",
@@ -13221,7 +13236,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 1955782,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 2444727,
       "description": "Là mẫu giày chạy bộ hiệu năng cao được thiết kế dành cho những runner theo đuổi tốc độ và thành tích. Trang bị công nghệ BOOM hai lớp kết hợp Boom Fiber, giày mang đến khả năng hoàn trả năng lượng vượt trội, giúp mỗi sải chân trở nên nhẹ nhàng và bứt phá hơn. Cấu trúc PROBAR LOC tăng cường độ ổn định, hỗ trợ chống xoắn hiệu quả trong quá trình vận động, trong khi phần upper lưới thoáng khí giúp duy trì cảm giác thoải mái suốt quãng đường chạy.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/arpw002-2-mxk-white-1_6e1f3fc7b14048f4b82a590ec5955a76.jpg",
       "images": [
@@ -13253,7 +13268,7 @@
         },
         {
           "label": "8",
-          "available": false
+          "available": true
         },
         {
           "label": "9",
@@ -13271,8 +13286,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:20:54Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:43:11Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw007-10v",
@@ -13344,7 +13359,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:42Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw007-19v",
@@ -13420,7 +13435,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:47Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw007-40v",
@@ -13489,7 +13504,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:39Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw007-8v",
@@ -13556,7 +13571,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:34Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw007-9v",
@@ -13625,7 +13640,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:37Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw008-13v",
@@ -13688,7 +13703,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:08Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-chaoying-nu-arbw008-18v",
@@ -13761,7 +13776,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:34Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw008-1v",
@@ -13829,7 +13844,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:09Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw008-6v",
@@ -13897,7 +13912,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:14Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw003-15v",
@@ -13970,7 +13985,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:14Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-chaoying-nam-arbw003-7v",
@@ -13979,7 +13994,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 2348509,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 2935636,
       "description": "Chao Ying PRO : Công nghệ đúc một khuôn hai mật độ. Sự kết hợp hoàn hảo giữa hai vật liệu có hiệu năng cao Phần lõi được sản xuất bằng công nghệ tạo bọt siêu tới hạn, hình thành lõi siêu nhẹ đàn hồi “Super BOOM” với cấu trúc ô kín đồng nhất. Cấu trúc này mang lại khả năng hoàn trả năng lượng vượt trội, đáp ứng nhu cầu độ bền bỉ khi chạy đường dài.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/arbw003-7v9__4__8c0d1a5ba60e4704b85ec3c0cb82dbc8_67216a82afde4753ab281a9962758afc.jpg",
       "images": [
@@ -14036,8 +14051,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:20:49Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:43:06Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-chaoying-nu-arbw004-16v",
@@ -14098,85 +14113,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:39Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
-    },
-    {
-      "id": "lining-giay-chay-bo-chitu-8-nam-arpv001-22v",
-      "name": "Giày chạy bộ Chitu 8 Nam ARPV001-22V",
-      "brand": "Li-Ning",
-      "category": "shoes",
-      "sourceName": "lining",
-      "priceVnd": 1054473,
-      "originalPriceVnd": 1757455,
-      "description": "Giày chạy bộ Chitu 8 Nam ARPV001-22V được thiết kế dành cho các runner luyện tập mỗi ngày. Upper làm từ vải jacquard nhẹ và thoáng khí, mang lại cảm giác dễ chịu khi mang. Đế giữa ứng dụng công nghệ LIGHT FOAM ULTRA , mềm mại và đàn hồi, hỗ trợ chuyển động linh hoạt. Đế ngoài sử dụng cao su TUFF RB chống mài mòn cao, tăng độ bền cho giày khi tập luyện cường độ cao.",
-      "imageUrl": "https://cdn.hstatic.net/products/1000312752/e556ba9b9dfc7fe0f69103ae3e6612667912dd272f43c25b8553b2b38624078f777ed3_51747d99bf1e4d16b2ceed43503bbef5.jpg",
-      "images": [
-        "https://cdn.hstatic.net/products/1000312752/e556ba9b9dfc7fe0f69103ae3e6612667912dd272f43c25b8553b2b38624078f777ed3_51747d99bf1e4d16b2ceed43503bbef5.jpg",
-        "https://cdn.hstatic.net/products/1000312752/4e9ffb6a80e4e2d7e7fd779b1f8084a09019db72f95c444e2c8043b38624078f777ed3_0e16c0aaf1834653a3d4ee83ab486a2f.jpg",
-        "https://cdn.hstatic.net/products/1000312752/3868314ee7a78791f7b0ada76e152cfe234176e2a7ecb8eb509792b38624078f777ed3_edeab10702b844ed9dc34ff0e7cdbf48.jpg",
-        "https://cdn.hstatic.net/products/1000312752/485b751e3bfac320994ccafd452f9344f1c69777d01089ab0cfd3eb38624078f777ed3_17475c5429e14322b18491702d486896.jpg",
-        "https://cdn.hstatic.net/products/1000312752/592a4f32c8b6eae6fd8e8617773e067fec41287ea322e18fd37f2cb38624078f777ed3_f0a34253493e42b0a18beb5b629a3f28.jpg",
-        "https://cdn.hstatic.net/products/1000312752/7e28afc76a5f44a920cb56b13955a2f633815ac6f01a03f6aadbeeb38624078f777ed3_1fe0b020821b4521ae469b85cfd7871b.jpg",
-        "https://cdn.hstatic.net/products/1000312752/474b09fa358aa0507830820be0922bfe136f58854fa66ae3ba7d29b38624078f777ed3_cae590dc9bd54e418fc41918d867a996.jpg",
-        "https://cdn.hstatic.net/products/1000312752/9ceb5f1d7b89a7ff5ba3e5f2afbb31cb52a861bdb91ed56e1ebcf8b38624078f777ed3_4f6e486657a84b3a8f4bc1269d261711.jpg",
-        "https://cdn.hstatic.net/products/1000312752/3d54086d973db1167fb3d580261d63fd6f4ce58e9bfed20c8b25fdb38624078f777ed3_7fe8c8405c8943408a8ab3449293acd5.jpg"
-      ],
-      "productUrl": "https://lining.com.vn/products/giay-chay-bo-chitu-8-nam-arpv001-22v",
-      "sizes": [
-        {
-          "label": "6.5",
-          "available": false
-        },
-        {
-          "label": "7",
-          "available": false
-        },
-        {
-          "label": "7.5",
-          "available": false
-        },
-        {
-          "label": "8",
-          "available": false
-        },
-        {
-          "label": "8.5",
-          "available": true
-        },
-        {
-          "label": "9",
-          "available": true
-        },
-        {
-          "label": "9.5",
-          "available": false
-        },
-        {
-          "label": "10",
-          "available": false
-        },
-        {
-          "label": "10.5",
-          "available": false
-        },
-        {
-          "label": "11",
-          "available": false
-        }
-      ],
-      "inStock": true,
-      "gender": "men",
-      "sku": "ARPV001-22V",
-      "specs": {
-        "Chất liệu": "Vải/ Đế cao su",
-        "Dòng sản phẩm": "Chạy bộ/Running",
-        "Công nghệ": "LIGHT FOAM ULTRA, TUFF RB",
-        "Xuất xứ": "Trung Quốc"
-      },
-      "features": [],
-      "variants": [],
-      "detailFetchedAt": "2026-12-19T22:54:04Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nam-arpv013-1v",
@@ -14233,7 +14170,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:54Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nam-arpv013-3v",
@@ -14309,7 +14246,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:02Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nam-arpv013-6v",
@@ -14383,7 +14320,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:52Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv004-12v",
@@ -14449,7 +14386,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:22Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv014-1v",
@@ -14514,7 +14451,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:29Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-nu-arpv014-3v",
@@ -14579,7 +14516,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:32Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nam-arpv003-21v",
@@ -14653,7 +14590,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:59Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nam-arpv003-28v",
@@ -14726,8 +14663,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:21:12Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "detailFetchedAt": "2026-12-25T23:43:29Z",
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nu-arpv006-31v",
@@ -14791,7 +14728,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:39Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nu-arpv016-4v",
@@ -14858,7 +14795,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:42Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-8-pro-nu-arpv016-7v",
@@ -14925,7 +14862,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:44Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw003-11v",
@@ -14934,7 +14871,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 1405964,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 1757455,
       "description": "LIGHT FOAM ULTRA thông qua việc bổ sung nhiều loại chất đàn hồi nhiệt dẻo có đặc tính ưu việt và kết hợp chúng với kỹ thuật biến tính chất liệu đặc biệt khiến chất liệu đế giữa được trộn đều hơn, cấu trúc tế bào chặt chẽ hơn. Đế giữa được làm bằng phương pháp này nhẹ hơn, có độ đàn hồi tốt hơn và đế ít bị biến dạng hơn, cung cấp đủ động năng lưu trữ cho vận động thể thao.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/5753fde6d1e45618aa3266fa418c415698ef897e77645c59b2bedfb38624078f777ed3_d31e77d2b8754c60aa25f420f9965519.jpg",
       "images": [
@@ -14959,7 +14896,7 @@
         },
         {
           "label": "8.5",
-          "available": true
+          "available": false
         },
         {
           "label": "9",
@@ -15005,8 +14942,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:21:11Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "detailFetchedAt": "2026-12-25T23:43:26Z",
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw003-16v",
@@ -15080,7 +15017,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:31Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw003-19v",
@@ -15154,7 +15091,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:28Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arpw003-6v",
@@ -15234,7 +15171,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:44Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-chitu-9-nam-arpw003-8v",
@@ -15304,7 +15241,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:29Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw004-11v",
@@ -15313,7 +15250,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 1405964,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 1757455,
       "description": "Sản phẩm thiết kế ôm chân vừa vặn, thoải mái: Phần upper được làm từ chất liệu vải Jacquard tinh xảo, kết hợp cấu trúc inner boot, tạo thiết kế ôm chân mà thoải mái, tăng cảm giác vừa vặn và nâng cao trải nghiệm khi sử dụng. Nhẹ và đàn hồi: Đế giữa sử dụng chất liệu LIGHT FOAM ULTRA, liên tục tăng cường khả năng đàn hồi và chống shock.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/dsc05478_9e469edc0d2a4a7fa068afd3c26bc7f3.jpg",
       "images": [
@@ -15365,8 +15302,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:21:17Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "detailFetchedAt": "2026-12-25T23:43:36Z",
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw004-15v",
@@ -15428,7 +15365,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:26Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw004-16v",
@@ -15490,7 +15427,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:23Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw004-4v",
@@ -15555,7 +15492,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:47Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arpw004-7v",
@@ -15620,7 +15557,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:49Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-1v",
@@ -15693,7 +15630,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:07Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-32v",
@@ -15764,7 +15701,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:04Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-35v",
@@ -15773,7 +15710,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 2348509,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 2935636,
       "description": "Là mẫu giày chạy bộ được phát triển dành cho những runner muốn nâng cao hiệu suất tập luyện và chinh phục các cột mốc mới. Với thiết kế nhẹ, đệm êm và khả năng hoàn trả năng lượng tốt, Feidian 6 Challenger mang đến cảm giác linh hoạt, hỗ trợ duy trì nhịp chạy ổn định trên nhiều cự ly. Phần thân giày thoáng khí kết hợp cấu trúc ôm chân chắc chắn giúp tăng sự thoải mái và tự tin trong từng bước chạy.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/armw003-35-mxk-white-1_d496477952274b1198d7a29f520115f1.jpg",
       "images": [
@@ -15836,8 +15773,8 @@
         "Công nghệ:"
       ],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:21:06Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:43:23Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-4v",
@@ -15914,7 +15851,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:02Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-7v",
@@ -15987,7 +15924,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:59Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-7v",
@@ -16048,7 +15985,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:42Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-unisex-armw001-6v",
@@ -16134,7 +16071,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-24T23:55:46Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-unisex-armw005-1v",
@@ -16143,7 +16080,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 5490327,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 6862909,
       "description": "Là mẫu giày chạy bộ hiệu năng cao được phát triển dành cho các vận động viên và người yêu thích tốc độ. Sở hữu công nghệ đệm tiên tiến giúp tối ưu độ đàn hồi và hoàn trả năng lượng, Feidian 6 Ultra mang lại cảm giác nhẹ nhàng, êm ái nhưng vẫn bứt phá mạnh mẽ trong từng sải chân.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/armw005-1-mxk-white-1_74ca0b038503424991e5e4dd80872ed7.jpg",
       "images": [
@@ -16221,8 +16158,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:20:52Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:43:08Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-challenger-nam-armv001-23v",
@@ -16288,7 +16225,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:57Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-nu-armv002-15v",
@@ -16350,7 +16287,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:52Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-nu-armv002-1v",
@@ -16360,7 +16297,7 @@
       "sourceName": "lining",
       "priceVnd": 1761382,
       "originalPriceVnd": 2935636,
-      "description": "Giày chạy bộ Feidian 5 Nữ ARMV002-1V có trọng lượng nhẹ và khả năng đàn hồi đột phá nhờ công nghệ đế giữa được nâng cấp Li-ning Super Boom, toàn bộ giày được cải tiến về trọng lượng nhẹ hơn nữa, mỗi chiếc giày (size 8.5 US) nặng chưa tới 200g, kết hợp với thiết kế hỗ trợ ổn định ày size US8.5 nặng chưa tới 200g, kết hợp với thiết kế hỗ trợ ổn định Li-ning Boom ở lớp dưới, giúp duy trì cảm giác ổn định của bàn chân.",
+      "description": "Giày chạy bộ Feidian 5 Nữ ARMV002-1V Giày chạy bộ Feidian 5 Nữ ARMV002-1V có trọng lượng nhẹ và khả năng đàn hồi đột phá nhờ công nghệ đế giữa được nâng cấp Li-ning Super Boom, toàn bộ giày được cải tiến về trọng lượng nhẹ hơn nữa, mỗi chiếc giày (size 8.5 US) nặng chưa tới 200g, kết hợp với thiết kế hỗ trợ ổn định ày size US8.5 nặng chưa tới 200g, kết hợp với thiết kế hỗ trợ ổn định Li-ning Boom ở lớp dưới, giúp duy trì cảm giác ổn định của bàn chân.",
       "imageUrl": "https://product.hstatic.net/1000312752/product/armv002-1_2dce7aaf666549d7b5f4d56306d9f1c5.jpg",
       "images": [
         "https://product.hstatic.net/1000312752/product/armv002-1_2dce7aaf666549d7b5f4d56306d9f1c5.jpg",
@@ -16406,8 +16343,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:21:24Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "detailFetchedAt": "2026-12-25T23:43:38Z",
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-challenger-nu-armv002-27v",
@@ -16442,7 +16379,7 @@
         },
         {
           "label": "6.5",
-          "available": true
+          "available": false
         },
         {
           "label": "7",
@@ -16472,8 +16409,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:21:19Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "detailFetchedAt": "2026-12-25T23:43:41Z",
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armv002-28v",
@@ -16539,7 +16476,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:54Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-5-nu-armv002-3v",
@@ -16601,7 +16538,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:54:57Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-feidian-6-challenger-nam-armw003-13v",
@@ -16675,7 +16612,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:37Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-27v",
@@ -16750,7 +16687,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:33Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-armw003-48v",
@@ -16824,7 +16761,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T23:59:05Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-18v",
@@ -16833,7 +16770,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 2348509,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 2935636,
       "description": "Là mẫu giày chạy bộ được phát triển dành cho những runner muốn nâng cao hiệu suất tập luyện và chinh phục các cột mốc mới. Với thiết kế nhẹ, đệm êm và khả năng hoàn trả năng lượng tốt, Feidian 6 Challenger mang đến cảm giác linh hoạt, hỗ trợ duy trì nhịp chạy ổn định trên nhiều cự ly. Phần thân giày thoáng khí kết hợp cấu trúc ôm chân chắc chắn giúp tăng sự thoải mái và tự tin trong từng bước chạy.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/armw004-18-mxk-white-1_2f7e26e3be0f4240ae29378b2bea4aa8.jpg",
       "images": [
@@ -16884,8 +16821,8 @@
         "Công nghệ:"
       ],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:21:04Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:43:21Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-1v",
@@ -16946,7 +16883,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:44Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-25v",
@@ -16955,7 +16892,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 2348509,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 2935636,
       "description": "Là mẫu giày chạy bộ được phát triển dành cho những runner muốn nâng cao hiệu suất tập luyện và chinh phục các cột mốc mới. Với thiết kế nhẹ, đệm êm và khả năng hoàn trả năng lượng tốt, Feidian 6 Challenger mang đến cảm giác linh hoạt, hỗ trợ duy trì nhịp chạy ổn định trên nhiều cự ly. Phần thân giày thoáng khí kết hợp cấu trúc ôm chân chắc chắn giúp tăng sự thoải mái và tự tin trong từng bước chạy.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/2f18d723c3e10becd8c101cd829d155a1f3a1f4b34a81fcb0fd7a0b38624078f777ed3_8103df3afa004d789e58efd8df727600.jpg",
       "images": [
@@ -17007,8 +16944,8 @@
         "Công nghệ:"
       ],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:21:01Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:43:18Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-2v",
@@ -17017,7 +16954,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 2348509,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 2935636,
       "description": "Là mẫu giày chạy bộ được phát triển dành cho những runner muốn nâng cao hiệu suất tập luyện và chinh phục các cột mốc mới. Với thiết kế nhẹ, đệm êm và khả năng hoàn trả năng lượng tốt, Feidian 6 Challenger mang đến cảm giác linh hoạt, hỗ trợ duy trì nhịp chạy ổn định trên nhiều cự ly. Phần thân giày thoáng khí kết hợp cấu trúc ôm chân chắc chắn giúp tăng sự thoải mái và tự tin trong từng bước chạy.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/5292596f6bead833874e7adc3c568f906fd34ccbc39979e2882bf6b38624078f777ed3_0911d953efac4dac8175425e2bb2f4db.jpg",
       "images": [
@@ -17069,8 +17006,8 @@
         "Công nghệ:"
       ],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:20:59Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:43:16Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-armw004-5v",
@@ -17079,7 +17016,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 2348509,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 2935636,
       "description": "Là mẫu giày chạy bộ được phát triển dành cho những runner muốn nâng cao hiệu suất tập luyện và chinh phục các cột mốc mới. Với thiết kế nhẹ, đệm êm và khả năng hoàn trả năng lượng tốt, Feidian 6 Challenger mang đến cảm giác linh hoạt, hỗ trợ duy trì nhịp chạy ổn định trên nhiều cự ly. Phần thân giày thoáng khí kết hợp cấu trúc ôm chân chắc chắn giúp tăng sự thoải mái và tự tin trong từng bước chạy.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/armw004-5-mxk-white-1_20fcc386297e4954ad7bf0c6fdb97b40.jpg",
       "images": [
@@ -17130,8 +17067,8 @@
         "Công nghệ:"
       ],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:20:56Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:43:14Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-inifinity-5-nam-arhv015-2v",
@@ -17213,7 +17150,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:55:24Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:56Z"
     },
     {
       "id": "lining-giay-chay-bo-inifinity-5-nam-arhv015-7v",
@@ -17252,15 +17189,15 @@
         },
         {
           "label": "8",
-          "available": true
+          "available": false
         },
         {
           "label": "8.5",
-          "available": true
+          "available": false
         },
         {
           "label": "9",
-          "available": true
+          "available": false
         },
         {
           "label": "9.5",
@@ -17293,8 +17230,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:21:29Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "detailFetchedAt": "2026-12-25T23:43:43Z",
+      "crawledAt": "2026-12-25T23:42:56Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw003-10v",
@@ -17370,7 +17307,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:12Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw003-13v",
@@ -17442,7 +17379,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:10Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw003-16v",
@@ -17523,7 +17460,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:22Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw003-17v",
@@ -17601,7 +17538,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:19Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw003-1v",
@@ -17675,7 +17612,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:17Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-inifinity-5-nu-arhv016-1v",
@@ -17739,7 +17676,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:55:04Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-inifinity-5-nu-arhv016-3v",
@@ -17804,7 +17741,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:55:09Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw004-12v",
@@ -17869,7 +17806,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:49Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw004-13v",
@@ -17930,7 +17867,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:49Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw004-2v",
@@ -17995,7 +17932,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:55:12Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw004-6v",
@@ -18057,7 +17994,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:55:16Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw004-7v",
@@ -18122,7 +18059,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:55:17Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-5-nam-arhv015-18v",
@@ -18183,7 +18120,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:49Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-5-nu-arhv016-20v",
@@ -18240,7 +18177,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:55:07Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arhw017-18v",
@@ -18321,7 +18258,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T23:59:08Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nam-arhw017-20v",
@@ -18399,7 +18336,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:32Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nam-arhw017-2v",
@@ -18473,7 +18410,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:29Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nam-arhw017-3v",
@@ -18546,7 +18483,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:27Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nam-arhw017-8v",
@@ -18624,7 +18561,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:24Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw018-10v",
@@ -18689,7 +18626,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T23:59:10Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nu-arhw018-11v",
@@ -18751,7 +18688,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:22Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw018-18v",
@@ -18817,7 +18754,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T23:59:00Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-nu-arhw018-6v",
@@ -18879,7 +18816,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:19Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-infinity-6-pro-nam-arhw015-22v",
@@ -18888,7 +18825,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 2191418,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 2739273,
       "description": "Công nghệ đế giữa: sử dụng công nghệ hoàn toàn mới với các tinh chỉnh chuyên biệt, nâng cấp tối đa khả năng giảm chấn và trọng lượng siêu nhẹ. Đồng thời công nghệ này mang lại đặc tính êm mềm đàn hồi nhưng vẫn không làm tiêu hao lực dậm nhảy, phá vỡ rào cản công nghệ về việc đánh đổi giữa tính mềm mại và khả năng hoàn trả lực thường thấy.Tối ưu cho bàn chân người châu Á: dựa trên nghiên cứu chuyên sâu về đặc điểm bàn chân người châu Á điều chỉnh các thông số về khuôn giày giúp sản phẩm ôm sát…",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/dsc_2900_64abe03679d9436682801417b4c28acc.jpg",
       "images": [
@@ -18924,8 +18861,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:20:47Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:43:03Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw020-1v",
@@ -18989,7 +18926,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:55:19Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhw020-4v",
@@ -19052,7 +18989,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:55:22Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-jinghong-comfy-nu-arhv024-19v",
@@ -19116,7 +19053,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T23:59:13Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arhv024-5v",
@@ -19166,7 +19103,81 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-24T23:55:49Z",
-      "crawledAt": "2026-12-24T23:55:34Z"
+      "crawledAt": "2026-12-25T23:42:54Z"
+    },
+    {
+      "id": "lining-giay-chay-bo-superlight-22-nam-arvv001-53v",
+      "name": "Giày chạy bộ SUPERLIGHT 22 Nam ARVV001-53V",
+      "brand": "Li-Ning",
+      "category": "shoes",
+      "sourceName": "lining",
+      "priceVnd": 1711309,
+      "originalPriceVnd": 2444727,
+      "description": "Phiên bản này tập trung vào việc cải tiến nâng cấp lần nữa những ưu điểm nổi bật như: trọng lượng nhẹ, khả năng đàn hồi và độ thoáng khí, đem lại cảm giác thoải mái dễ chịu khi sử dụng. Cảm giác đàn hồi mềm mại một lần nữa phá kỷ lục, dày hơn đàn hồi hơn nữa: đế giữa sử dụng công nghệ Li-ning Boom, so sánh với thế hệ trước thì phiên bản này vật liệu Boom được làm dày hơn, cảm giác bàn chân càng mạnh mẽ hơn, khả năng giảm chấn (hiệu suất đệm) tăng 7%, độ đàn hồi (khả năng bật lại) tăng…",
+      "imageUrl": "https://cdn.hstatic.net/products/1000312752/2f51dbb8ae050bc739e780a88518b1ec3fcae36c08b6498b7a92eeb38624078f777ed3_b2a56eb810c54ceabd0a31916bd1c58f.jpg",
+      "images": [
+        "https://cdn.hstatic.net/products/1000312752/2f51dbb8ae050bc739e780a88518b1ec3fcae36c08b6498b7a92eeb38624078f777ed3_b2a56eb810c54ceabd0a31916bd1c58f.jpg",
+        "https://cdn.hstatic.net/products/1000312752/6c461cf470c64adc57b9f458c772e77a2b13d3a56ce5b58b426244b38624078f777ed3_1a808dac54854d4bac6573a287a0621c.jpg",
+        "https://cdn.hstatic.net/products/1000312752/fdeb846a1669457d8284b6c48785929791bff6dd169a6d0df95de2b38624078f777ed3_eedb636da98b48d28c35410b972d7d24.jpg",
+        "https://cdn.hstatic.net/products/1000312752/002363265766cdc2ffd524ae3ccd1f5c791088905900cda709efe4b38624078f777ed3_4b9fd5028e2042b1b1cb0754f680b09a.jpg",
+        "https://cdn.hstatic.net/products/1000312752/5819c095f1fadfa47eb776d40085be6c77338d6d759e9aa12332a8b38624078f777ed3_f306a123d5eb45b2b7395c671ce5e0eb.jpg",
+        "https://cdn.hstatic.net/products/1000312752/e008ac7f6381f66d1a64bd29caa66484cf15f89f97f71493806c4bb38624078f777ed3_a6cee06e23f447b5b94761d3cb57b481.jpg",
+        "https://cdn.hstatic.net/products/1000312752/b631adcc08cd3b793b0956c00646d3a8e0687f842fedce1eabb117b38624078f777ed3_1de6f3999dd84829a769ca4d0b6ba47d.jpg",
+        "https://cdn.hstatic.net/products/1000312752/9ffbacb3ff9e05ea73a905b0320382c645c340f139f07cd7ae8768b38624078f777ed3_ad29e055f25a4df8ae124dbbbcd221ed.jpg",
+        "https://cdn.hstatic.net/products/1000312752/c21eb2c5379259e6a52a3b83de967d6af63499c75c1921df0cdba6b38624078f777ed3_eee20d5c93cf455bae18c012dbb88216.jpg"
+      ],
+      "productUrl": "https://lining.com.vn/products/giay-chay-bo-superlight-22-nam-arvv001-53v",
+      "sizes": [
+        {
+          "label": "6.5",
+          "available": true
+        },
+        {
+          "label": "7",
+          "available": false
+        },
+        {
+          "label": "7.5",
+          "available": true
+        },
+        {
+          "label": "8",
+          "available": true
+        },
+        {
+          "label": "8.5",
+          "available": true
+        },
+        {
+          "label": "9",
+          "available": true
+        },
+        {
+          "label": "9.5",
+          "available": false
+        },
+        {
+          "label": "10",
+          "available": false
+        },
+        {
+          "label": "10.5",
+          "available": false
+        }
+      ],
+      "inStock": true,
+      "gender": "men",
+      "sku": "ARVV001-53V",
+      "specs": {
+        "Chất liệu": "TEXTILE",
+        "Dòng sản phẩm": "Chạy bộ/Running",
+        "Công nghệ": "LI-NING BOOM, BOOM FIBER",
+        "Xuất xứ": "Trung Quốc"
+      },
+      "features": [],
+      "variants": [],
+      "detailFetchedAt": "2026-12-25T23:43:33Z",
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-super-light-23-nam-arbw017-15v",
@@ -19239,7 +19250,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:17Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-super-light-23-nam-arbw017-17v",
@@ -19312,7 +19323,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:52:14Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw017-18v",
@@ -19381,7 +19392,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:27Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw017-7v",
@@ -19459,7 +19470,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:24Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nam-arbw018-10v",
@@ -19520,7 +19531,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:53:32Z",
-      "crawledAt": "2026-12-24T23:55:28Z"
+      "crawledAt": "2026-12-25T23:42:51Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw018-19v",
@@ -19529,7 +19540,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 1955782,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 2444727,
       "description": "Đế giữa sử dụng công nghệ LI-NING BOOM là loại chất liệu đế giữa mang tính cách mạng được chính Li-Ning nghiên cứu và phát triển. Được tạo thành thông qua quy trình tạo bọt chất lỏng siêu giới hạn, so với chất liệu truyền thống nó nhẹ hơn, giúp giảm đáng kể trong lượng đế giữa, độ đàn hồi tốt hơn, tuổi thọ cao hơn, giúp nâng cao tính năng sản phẩm.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/dsc_2955_29edd50ed26f4cdfa808e9114350fb08.jpg",
       "images": [
@@ -19580,8 +19591,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:20:44Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:43:01Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-nu-arbw018-4v",
@@ -19590,7 +19601,7 @@
       "category": "shoes",
       "sourceName": "lining",
       "priceVnd": 1955782,
-      "originalPriceVnd": null,
+      "originalPriceVnd": 2444727,
       "description": "Đế giữa sử dụng công nghệ LI-NING BOOM là loại chất liệu đế giữa mang tính cách mạng được chính Li-Ning nghiên cứu và phát triển. Được tạo thành thông qua quy trình tạo bọt chất lỏng siêu giới hạn, so với chất liệu truyền thống nó nhẹ hơn, giúp giảm đáng kể trong lượng đế giữa, độ đàn hồi tốt hơn, tuổi thọ cao hơn, giúp nâng cao tính năng sản phẩm.",
       "imageUrl": "https://cdn.hstatic.net/products/1000312752/dsc_2926_df7a3a6eb2ac430f9ddb85ebceac6a08.jpg",
       "images": [
@@ -19641,8 +19652,8 @@
       },
       "features": [],
       "variants": [],
-      "detailFetchedAt": "2026-12-18T23:20:42Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "detailFetchedAt": "2026-12-25T23:42:58Z",
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nam-ykfw116-3v",
@@ -19714,7 +19725,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-24T23:55:44Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nam-ykfw128-5v",
@@ -19778,7 +19789,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:21Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nam-ykfw136-1v",
@@ -19830,7 +19841,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:18Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw116-2v",
@@ -19890,7 +19901,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-24T23:55:41Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw120-2v",
@@ -19950,7 +19961,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-24T23:55:39Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw120-4v",
@@ -20010,7 +20021,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-24T23:55:36Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw126-2v",
@@ -20070,7 +20081,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:16Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw126-4v",
@@ -20130,7 +20141,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:13Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "lining-giay-chay-bo-tre-em-nu-ykfw136-6v",
@@ -20182,7 +20193,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:11:11Z",
-      "crawledAt": "2026-12-24T23:55:26Z"
+      "crawledAt": "2026-12-25T23:42:49Z"
     },
     {
       "id": "puma-312587",
@@ -20386,7 +20397,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T23:58:22Z",
-      "crawledAt": "2026-12-24T23:54:03Z"
+      "crawledAt": "2026-12-25T23:41:36Z"
     },
     {
       "id": "puma-310152",
@@ -20514,7 +20525,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:10:09Z",
-      "crawledAt": "2026-12-24T23:54:26Z"
+      "crawledAt": "2026-12-25T23:42:02Z"
     },
     {
       "id": "puma-312339",
@@ -20655,7 +20666,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-22T01:59:42Z",
-      "crawledAt": "2026-12-24T23:54:23Z"
+      "crawledAt": "2026-12-25T23:41:59Z"
     },
     {
       "id": "puma-312963",
@@ -20796,7 +20807,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-24T23:54:47Z",
-      "crawledAt": "2026-12-24T23:54:03Z"
+      "crawledAt": "2026-12-25T23:41:36Z"
     },
     {
       "id": "puma-313422",
@@ -20891,7 +20902,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:09:56Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-313423",
@@ -20974,7 +20985,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-23T00:09:58Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-309707",
@@ -21144,7 +21155,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T23:58:32Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-310474",
@@ -21253,7 +21264,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:26Z",
-      "crawledAt": "2026-12-24T23:54:26Z"
+      "crawledAt": "2026-12-25T23:42:02Z"
     },
     {
       "id": "puma-309708",
@@ -21379,7 +21390,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:41Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-310475",
@@ -21476,7 +21487,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:28Z",
-      "crawledAt": "2026-12-24T23:54:26Z"
+      "crawledAt": "2026-12-25T23:42:02Z"
     },
     {
       "id": "puma-310196",
@@ -21570,7 +21581,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:03:27Z",
-      "crawledAt": "2026-12-24T23:54:26Z"
+      "crawledAt": "2026-12-25T23:42:02Z"
     },
     {
       "id": "puma-378449",
@@ -21676,7 +21687,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:47:28Z",
-      "crawledAt": "2026-12-24T23:54:16Z"
+      "crawledAt": "2026-12-25T23:41:51Z"
     },
     {
       "id": "puma-312123",
@@ -21888,7 +21899,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:38Z",
-      "crawledAt": "2026-12-24T23:53:53Z"
+      "crawledAt": "2026-12-25T23:41:28Z"
     },
     {
       "id": "puma-312903",
@@ -21998,7 +22009,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:46Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:43Z"
     },
     {
       "id": "puma-312124",
@@ -22186,7 +22197,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:35Z",
-      "crawledAt": "2026-12-24T23:53:53Z"
+      "crawledAt": "2026-12-25T23:41:28Z"
     },
     {
       "id": "puma-312904",
@@ -22284,7 +22295,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:48Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:43Z"
     },
     {
       "id": "puma-312901",
@@ -22409,7 +22420,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:17Z",
-      "crawledAt": "2026-12-24T23:54:13Z"
+      "crawledAt": "2026-12-25T23:41:48Z"
     },
     {
       "id": "puma-312368",
@@ -22506,7 +22517,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:00Z",
-      "crawledAt": "2026-12-24T23:54:21Z"
+      "crawledAt": "2026-12-25T23:41:56Z"
     },
     {
       "id": "puma-311918",
@@ -22603,7 +22614,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:47:58Z",
-      "crawledAt": "2026-12-24T23:54:21Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-313420",
@@ -22706,7 +22717,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:47:37Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-313421",
@@ -22801,7 +22812,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:47:39Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-309809",
@@ -22920,7 +22931,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:45Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-310554",
@@ -23025,7 +23036,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:03:25Z",
-      "crawledAt": "2026-12-24T23:54:26Z"
+      "crawledAt": "2026-12-25T23:42:02Z"
     },
     {
       "id": "puma-309810",
@@ -23136,7 +23147,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:44Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-310198",
@@ -23230,7 +23241,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:23Z",
-      "crawledAt": "2026-12-24T23:54:26Z"
+      "crawledAt": "2026-12-25T23:42:02Z"
     },
     {
       "id": "puma-310555",
@@ -23327,7 +23338,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:34Z",
-      "crawledAt": "2026-12-24T23:54:26Z"
+      "crawledAt": "2026-12-25T23:42:02Z"
     },
     {
       "id": "puma-312907",
@@ -23432,7 +23443,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:43Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:43Z"
     },
     {
       "id": "puma-312908",
@@ -23524,7 +23535,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:41Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:43Z"
     },
     {
       "id": "puma-312127",
@@ -23674,7 +23685,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:56Z",
-      "crawledAt": "2026-12-24T23:53:54Z"
+      "crawledAt": "2026-12-25T23:41:30Z"
     },
     {
       "id": "puma-312128",
@@ -23817,7 +23828,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:54Z",
-      "crawledAt": "2026-12-24T23:53:54Z"
+      "crawledAt": "2026-12-25T23:41:30Z"
     },
     {
       "id": "puma-313298",
@@ -23922,7 +23933,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:37Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:43Z"
     },
     {
       "id": "puma-313904",
@@ -24113,7 +24124,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T00:09:41Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-313905",
@@ -24276,7 +24287,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-24T23:54:42Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-310789",
@@ -24410,7 +24421,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:01Z",
-      "crawledAt": "2026-12-24T23:54:11Z"
+      "crawledAt": "2026-12-25T23:41:45Z"
     },
     {
       "id": "puma-310788",
@@ -24433,51 +24444,51 @@
       "productUrl": "https://vn.puma.com/vn/en/pd/electrify-nitrotm-4-running-shoes-women/310788.html?color=20",
       "sizes": [
         {
-          "label": "35.5",
+          "label": "22",
           "available": true
         },
         {
-          "label": "36",
+          "label": "22.5",
           "available": false
         },
         {
-          "label": "37",
-          "available": true
-        },
-        {
-          "label": "37.5",
+          "label": "23",
           "available": false
         },
         {
-          "label": "38",
+          "label": "23.5",
           "available": false
         },
         {
-          "label": "38.5",
+          "label": "24",
           "available": false
         },
         {
-          "label": "39",
+          "label": "24.5",
           "available": false
         },
         {
-          "label": "40",
+          "label": "25",
           "available": false
         },
         {
-          "label": "40.5",
+          "label": "25.5",
           "available": false
         },
         {
-          "label": "41",
+          "label": "26",
           "available": false
         },
         {
-          "label": "42",
+          "label": "26.5",
           "available": false
         },
         {
-          "label": "42.5",
+          "label": "27",
+          "available": false
+        },
+        {
+          "label": "27.5",
           "available": false
         }
       ],
@@ -24499,8 +24510,7 @@
       "features": [
         "The upper of the shoes is made with at least 30% recycled materials",
         "Engineered mesh upper",
-        "PUMA branding details",
-        "64.36% Textile, 35.64% Synthetic"
+        "PUMA branding details"
       ],
       "variants": [
         {
@@ -24520,8 +24530,8 @@
           "sizes": []
         }
       ],
-      "detailFetchedAt": "2026-12-18T23:20:09Z",
-      "crawledAt": "2026-12-24T23:54:16Z"
+      "detailFetchedAt": "2026-12-25T23:42:28Z",
+      "crawledAt": "2026-12-25T23:41:51Z"
     },
     {
       "id": "puma-313488",
@@ -24638,7 +24648,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:44Z",
-      "crawledAt": "2026-12-24T23:53:54Z"
+      "crawledAt": "2026-12-25T23:41:30Z"
     },
     {
       "id": "puma-313701",
@@ -24734,7 +24744,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:06Z",
-      "crawledAt": "2026-12-24T23:54:01Z"
+      "crawledAt": "2026-12-25T23:41:36Z"
     },
     {
       "id": "puma-312060",
@@ -24906,7 +24916,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:46Z",
-      "crawledAt": "2026-12-24T23:53:54Z"
+      "crawledAt": "2026-12-25T23:41:30Z"
     },
     {
       "id": "puma-312061",
@@ -25085,7 +25095,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:51Z",
-      "crawledAt": "2026-12-24T23:53:54Z"
+      "crawledAt": "2026-12-25T23:41:30Z"
     },
     {
       "id": "puma-313616",
@@ -25182,7 +25192,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:37Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:43Z"
     },
     {
       "id": "puma-313419",
@@ -25278,7 +25288,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:47:32Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-314984",
@@ -25375,7 +25385,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:45:20Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-314985",
@@ -25464,7 +25474,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:45:18Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-314104",
@@ -25562,7 +25572,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:03:03Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-314105",
@@ -25656,7 +25666,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:03:00Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-311732",
@@ -25778,7 +25788,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:47:07Z",
-      "crawledAt": "2026-12-24T23:54:11Z"
+      "crawledAt": "2026-12-25T23:41:45Z"
     },
     {
       "id": "puma-310093",
@@ -25931,7 +25941,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T23:58:27Z",
-      "crawledAt": "2026-12-24T23:54:03Z"
+      "crawledAt": "2026-12-25T23:41:36Z"
     },
     {
       "id": "puma-313499",
@@ -26105,7 +26115,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:46:17Z",
-      "crawledAt": "2026-12-24T23:54:03Z"
+      "crawledAt": "2026-12-25T23:41:36Z"
     },
     {
       "id": "puma-310109",
@@ -26281,7 +26291,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-24T23:54:52Z",
-      "crawledAt": "2026-12-24T23:54:13Z"
+      "crawledAt": "2026-12-25T23:41:48Z"
     },
     {
       "id": "puma-310471",
@@ -26442,7 +26452,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:02Z",
-      "crawledAt": "2026-12-24T23:54:11Z"
+      "crawledAt": "2026-12-25T23:41:45Z"
     },
     {
       "id": "puma-311050",
@@ -26543,7 +26553,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:16Z",
-      "crawledAt": "2026-12-24T23:54:26Z"
+      "crawledAt": "2026-12-25T23:41:59Z"
     },
     {
       "id": "puma-312942",
@@ -26681,7 +26691,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:44Z",
-      "crawledAt": "2026-12-24T23:53:53Z"
+      "crawledAt": "2026-12-25T23:41:28Z"
     },
     {
       "id": "puma-312943",
@@ -26813,7 +26823,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:46:00Z",
-      "crawledAt": "2026-12-24T23:53:54Z"
+      "crawledAt": "2026-12-25T23:41:30Z"
     },
     {
       "id": "puma-312125",
@@ -26984,7 +26994,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:30Z",
-      "crawledAt": "2026-12-24T23:53:53Z"
+      "crawledAt": "2026-12-25T23:41:28Z"
     },
     {
       "id": "puma-312909",
@@ -27089,7 +27099,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:52Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:43Z"
     },
     {
       "id": "puma-312126",
@@ -27244,7 +27254,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:33Z",
-      "crawledAt": "2026-12-24T23:53:53Z"
+      "crawledAt": "2026-12-25T23:41:28Z"
     },
     {
       "id": "puma-312910",
@@ -27341,7 +27351,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:51Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:43Z"
     },
     {
       "id": "puma-310088",
@@ -27476,7 +27486,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:25Z",
-      "crawledAt": "2026-12-24T23:54:16Z"
+      "crawledAt": "2026-12-25T23:41:51Z"
     },
     {
       "id": "puma-310089",
@@ -27595,7 +27605,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:22Z",
-      "crawledAt": "2026-12-24T23:54:16Z"
+      "crawledAt": "2026-12-25T23:41:51Z"
     },
     {
       "id": "puma-311046",
@@ -27730,7 +27740,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:17Z",
-      "crawledAt": "2026-12-24T23:54:13Z"
+      "crawledAt": "2026-12-25T23:41:48Z"
     },
     {
       "id": "puma-314049",
@@ -27753,79 +27763,79 @@
       "productUrl": "https://vn.puma.com/vn/en/pd/maxstride-lite-ls-sliptechtm-running-shoes-unisex/314049.html?color=01",
       "sizes": [
         {
-          "label": "35.5",
+          "label": "4",
           "available": true
         },
         {
-          "label": "36",
+          "label": "4.5",
           "available": false
         },
         {
-          "label": "37",
+          "label": "5",
           "available": true
         },
         {
-          "label": "37.5",
+          "label": "5.5",
           "available": true
         },
         {
-          "label": "38",
+          "label": "6",
           "available": true
         },
         {
-          "label": "38.5",
+          "label": "6.5",
           "available": true
         },
         {
-          "label": "39",
-          "available": true
-        },
-        {
-          "label": "40",
+          "label": "7",
           "available": false
         },
         {
-          "label": "40.5",
-          "available": true
-        },
-        {
-          "label": "41",
+          "label": "7.5",
           "available": false
         },
         {
-          "label": "42",
+          "label": "8",
           "available": false
         },
         {
-          "label": "42.5",
-          "available": true
-        },
-        {
-          "label": "43",
-          "available": true
-        },
-        {
-          "label": "44",
-          "available": true
-        },
-        {
-          "label": "44.5",
-          "available": true
-        },
-        {
-          "label": "45",
+          "label": "8.5",
           "available": false
         },
         {
-          "label": "46",
-          "available": true
-        },
-        {
-          "label": "47",
+          "label": "9",
           "available": false
         },
         {
-          "label": "48",
+          "label": "9.5",
+          "available": false
+        },
+        {
+          "label": "10",
+          "available": true
+        },
+        {
+          "label": "10.5",
+          "available": true
+        },
+        {
+          "label": "11",
+          "available": true
+        },
+        {
+          "label": "11.5",
+          "available": false
+        },
+        {
+          "label": "12",
+          "available": true
+        },
+        {
+          "label": "13",
+          "available": false
+        },
+        {
+          "label": "14",
           "available": false
         }
       ],
@@ -27872,8 +27882,8 @@
           "sizes": []
         }
       ],
-      "detailFetchedAt": "2026-12-18T23:20:00Z",
-      "crawledAt": "2026-12-24T23:53:54Z"
+      "detailFetchedAt": "2026-12-25T23:42:25Z",
+      "crawledAt": "2026-12-25T23:41:30Z"
     },
     {
       "id": "puma-313497",
@@ -28031,7 +28041,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:28Z",
-      "crawledAt": "2026-12-24T23:53:53Z"
+      "crawledAt": "2026-12-25T23:41:28Z"
     },
     {
       "id": "puma-313313",
@@ -28187,7 +28197,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:46:25Z",
-      "crawledAt": "2026-12-24T23:54:06Z"
+      "crawledAt": "2026-12-25T23:41:41Z"
     },
     {
       "id": "puma-310040",
@@ -28331,7 +28341,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T23:58:34Z",
-      "crawledAt": "2026-12-24T23:54:21Z"
+      "crawledAt": "2026-12-25T23:41:56Z"
     },
     {
       "id": "puma-315048",
@@ -28441,7 +28451,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:45:13Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-315046",
@@ -28551,7 +28561,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:45:15Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-315058",
@@ -28685,116 +28695,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-20T23:02:55Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
-    },
-    {
-      "id": "puma-312293",
-      "name": "PUMA x HYROX Deviate NITRO™ 3 Running Shoes Men",
-      "brand": "Puma",
-      "category": "shoes",
-      "sourceName": "puma",
-      "priceVnd": 1975000,
-      "originalPriceVnd": 3950000,
-      "description": "Deviate 3 HYROX is a super-fast, ultra-responsive running shoe for any runner and HYROX racer. It provides best-in-class cushioning for a strong, snappy, and comfortable ride at any pace – with nitrogen-infused NITROFOAM™ for maximum energy return, PWRPLATE technology for responsiveness, and PUMAGRIP for the perfect traction to crush the sled push. This pair features oversized PUMA x HYROX branding so you can rep the sport in style.",
-      "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312293/01/sv01/fnd/VNM/fmt/png",
-      "images": [
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312293/01/sv01/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312293/01/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312293/01/bv/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312293/01/sv02/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312293/01/sv03/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312293/01/sv04/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/312293/01/dt01/fnd/VNM/fmt/png"
-      ],
-      "productUrl": "https://vn.puma.com/vn/en/pd/puma-x-hyrox-deviate-nitrotm-3-running-shoes-men/312293.html?color=01",
-      "sizes": [
-        {
-          "label": "39",
-          "available": false
-        },
-        {
-          "label": "40",
-          "available": false
-        },
-        {
-          "label": "40.5",
-          "available": false
-        },
-        {
-          "label": "41",
-          "available": false
-        },
-        {
-          "label": "42",
-          "available": false
-        },
-        {
-          "label": "42.5",
-          "available": false
-        },
-        {
-          "label": "43",
-          "available": false
-        },
-        {
-          "label": "44",
-          "available": false
-        },
-        {
-          "label": "44.5",
-          "available": false
-        },
-        {
-          "label": "45",
-          "available": false
-        },
-        {
-          "label": "46",
-          "available": true
-        },
-        {
-          "label": "46.5",
-          "available": false
-        },
-        {
-          "label": "47",
-          "available": false
-        },
-        {
-          "label": "48.5",
-          "available": false
-        },
-        {
-          "label": "49.5",
-          "available": false
-        }
-      ],
-      "inStock": true,
-      "gender": "men",
-      "sku": "312293",
-      "specs": {
-        "NITROFOAM™": "Innovative nitrogen-infused foam technology for lightweight responsiveness and cushioning",
-        "PWRPLATE": "Full-length carbon fiber plate for powerful propulsion and elite efficiency",
-        "PUMAGRIP": "Outsole is made of durable rubber compound for multi-surface traction",
-        "Fit": "Regular",
-        "Toe Type": "Rounded",
-        "Fastener": "Laces",
-        "Heel type": "Flat",
-        "Heel-to-toe drop": "10.0mm",
-        "Stack height": "39mm/29mm",
-        "Upper": "Synthetics; Lining: Textile; Sockliner: Textile; Outsole: Rubber",
-        "fabricType": "Textile",
-        "sportType": "Training",
-        "ageGroup": "Adults",
-        "articleType": "Low Boot"
-      },
-      "features": [
-        "The upper of the shoes is made with at least 20% recycled materials.",
-        "Recommended for neutral pronators"
-      ],
-      "variants": [],
-      "detailFetchedAt": "2026-12-19T22:48:13Z",
-      "crawledAt": "2026-12-24T23:54:23Z"
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-312905",
@@ -28890,7 +28791,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-24T23:54:55Z",
-      "crawledAt": "2026-12-24T23:54:16Z"
+      "crawledAt": "2026-12-25T23:41:51Z"
     },
     {
       "id": "puma-312959",
@@ -28997,7 +28898,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:04Z",
-      "crawledAt": "2026-12-24T23:54:01Z"
+      "crawledAt": "2026-12-25T23:41:36Z"
     },
     {
       "id": "puma-312960",
@@ -29095,7 +28996,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:47:10Z",
-      "crawledAt": "2026-12-24T23:54:11Z"
+      "crawledAt": "2026-12-25T23:41:45Z"
     },
     {
       "id": "puma-408494",
@@ -29188,7 +29089,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:47:29Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-314306",
@@ -29344,7 +29245,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:46:03Z",
-      "crawledAt": "2026-12-24T23:53:58Z"
+      "crawledAt": "2026-12-25T23:41:33Z"
     },
     {
       "id": "puma-313496",
@@ -29466,7 +29367,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:26Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:41Z"
     },
     {
       "id": "puma-313736",
@@ -29606,7 +29507,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-20T23:03:10Z",
-      "crawledAt": "2026-12-24T23:54:03Z"
+      "crawledAt": "2026-12-25T23:41:36Z"
     },
     {
       "id": "puma-310778",
@@ -29772,7 +29673,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T00:09:52Z",
-      "crawledAt": "2026-12-24T23:54:11Z"
+      "crawledAt": "2026-12-25T23:41:45Z"
     },
     {
       "id": "puma-379442",
@@ -29892,7 +29793,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:22Z",
-      "crawledAt": "2026-12-24T23:54:26Z"
+      "crawledAt": "2026-12-25T23:41:59Z"
     },
     {
       "id": "puma-379478",
@@ -30048,7 +29949,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T00:10:05Z",
-      "crawledAt": "2026-12-24T23:54:23Z"
+      "crawledAt": "2026-12-25T23:41:59Z"
     },
     {
       "id": "puma-310496",
@@ -30185,7 +30086,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:46:28Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:43Z"
     },
     {
       "id": "puma-311723",
@@ -30355,7 +30256,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T00:10:07Z",
-      "crawledAt": "2026-12-24T23:54:23Z"
+      "crawledAt": "2026-12-25T23:41:59Z"
     },
     {
       "id": "puma-311471",
@@ -30463,7 +30364,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:20Z",
-      "crawledAt": "2026-12-24T23:54:16Z"
+      "crawledAt": "2026-12-25T23:41:51Z"
     },
     {
       "id": "puma-313498",
@@ -30474,24 +30375,24 @@
       "priceVnd": 1360000,
       "originalPriceVnd": 1700000,
       "description": "Lightweight cushioning with a responsive ride. The Scend Pro 3 running shoes feature a PROFOAM midsole for instant cushioning and lightweight responsiveness, paired with a durable PROTREAD outsole for multi-surface traction. A premium mesh upper and TPU heel for enhanced support round out the design.",
-      "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/09/sv01/fnd/VNM/fmt/png",
+      "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/07/sv01/fnd/VNM/fmt/png",
       "images": [
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/09/sv01/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/09/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/09/bv/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/09/sv02/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/09/sv03/fnd/VNM/fmt/png",
-        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/09/sv04/fnd/VNM/fmt/png"
+        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/07/sv01/fnd/VNM/fmt/png",
+        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/07/fnd/VNM/fmt/png",
+        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/07/bv/fnd/VNM/fmt/png",
+        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/07/sv02/fnd/VNM/fmt/png",
+        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/07/sv03/fnd/VNM/fmt/png",
+        "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/313498/07/sv04/fnd/VNM/fmt/png"
       ],
-      "productUrl": "https://vn.puma.com/vn/en/pd/scend-pro-3-running-shoes-unisex/313498.html?color=09",
+      "productUrl": "https://vn.puma.com/vn/en/pd/scend-pro-3-running-shoes-unisex/313498.html?color=07",
       "sizes": [
         {
           "label": "35.5",
-          "available": true
+          "available": false
         },
         {
           "label": "36",
-          "available": false
+          "available": true
         },
         {
           "label": "37",
@@ -30547,11 +30448,11 @@
         },
         {
           "label": "45",
-          "available": false
+          "available": true
         },
         {
           "label": "46",
-          "available": true
+          "available": false
         },
         {
           "label": "47",
@@ -30644,8 +30545,8 @@
           "sizes": []
         }
       ],
-      "detailFetchedAt": "2026-12-24T23:54:44Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "detailFetchedAt": "2026-12-25T23:42:22Z",
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-311730",
@@ -30800,7 +30701,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:49Z",
-      "crawledAt": "2026-12-24T23:53:54Z"
+      "crawledAt": "2026-12-25T23:41:30Z"
     },
     {
       "id": "puma-311731",
@@ -30923,7 +30824,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-24T23:54:50Z",
-      "crawledAt": "2026-12-24T23:54:08Z"
+      "crawledAt": "2026-12-25T23:41:43Z"
     },
     {
       "id": "puma-310473",
@@ -31031,7 +30932,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:48:09Z",
-      "crawledAt": "2026-12-24T23:54:23Z"
+      "crawledAt": "2026-12-25T23:41:59Z"
     },
     {
       "id": "puma-311722",
@@ -31179,7 +31080,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:45:25Z",
-      "crawledAt": "2026-12-24T23:53:53Z"
+      "crawledAt": "2026-12-25T23:41:28Z"
     },
     {
       "id": "puma-309834",
@@ -31296,7 +31197,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T23:58:19Z",
-      "crawledAt": "2026-12-24T23:53:53Z"
+      "crawledAt": "2026-12-25T23:41:28Z"
     },
     {
       "id": "puma-377028",
@@ -31431,7 +31332,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-23T23:58:24Z",
-      "crawledAt": "2026-12-24T23:54:03Z"
+      "crawledAt": "2026-12-25T23:41:36Z"
     },
     {
       "id": "puma-312913",
@@ -31542,7 +31443,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:58Z",
-      "crawledAt": "2026-12-24T23:54:11Z"
+      "crawledAt": "2026-12-25T23:41:45Z"
     },
     {
       "id": "puma-311140",
@@ -31720,7 +31621,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:47:06Z",
-      "crawledAt": "2026-12-24T23:54:11Z"
+      "crawledAt": "2026-12-25T23:41:45Z"
     },
     {
       "id": "puma-311141",
@@ -31867,7 +31768,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:46:10Z",
-      "crawledAt": "2026-12-24T23:54:01Z"
+      "crawledAt": "2026-12-25T23:41:36Z"
     },
     {
       "id": "puma-312914",
@@ -31962,7 +31863,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:46:55Z",
-      "crawledAt": "2026-12-24T23:54:11Z"
+      "crawledAt": "2026-12-25T23:41:45Z"
     },
     {
       "id": "puma-312944",
@@ -32154,8 +32055,8 @@
           "sizes": []
         }
       ],
-      "detailFetchedAt": "2026-12-18T23:19:50Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "detailFetchedAt": "2026-12-25T23:42:20Z",
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-312945",
@@ -32315,8 +32216,8 @@
           "sizes": []
         }
       ],
-      "detailFetchedAt": "2026-12-18T23:19:46Z",
-      "crawledAt": "2026-12-24T23:53:49Z"
+      "detailFetchedAt": "2026-12-25T23:42:17Z",
+      "crawledAt": "2026-12-25T23:41:24Z"
     },
     {
       "id": "puma-311043",
@@ -32418,7 +32319,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:47:50Z",
-      "crawledAt": "2026-12-24T23:54:21Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-311044",
@@ -32512,7 +32413,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:47:48Z",
-      "crawledAt": "2026-12-24T23:54:18Z"
+      "crawledAt": "2026-12-25T23:41:53Z"
     },
     {
       "id": "puma-379495",
@@ -32634,7 +32535,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:02Z",
-      "crawledAt": "2026-12-24T23:54:21Z"
+      "crawledAt": "2026-12-25T23:41:56Z"
     },
     {
       "id": "puma-309769",
@@ -32753,7 +32654,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:03Z",
-      "crawledAt": "2026-12-24T23:54:21Z"
+      "crawledAt": "2026-12-25T23:41:56Z"
     },
     {
       "id": "puma-310306",
@@ -32861,7 +32762,7 @@
         }
       ],
       "detailFetchedAt": "2026-12-19T22:48:07Z",
-      "crawledAt": "2026-12-24T23:54:21Z"
+      "crawledAt": "2026-12-25T23:41:56Z"
     },
     {
       "id": "salomon-giay-road-running-salomon-nu-aero-glide-2-l47426800",
@@ -32934,7 +32835,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:48Z",
-      "crawledAt": "2026-12-24T23:55:16Z"
+      "crawledAt": "2026-12-25T23:42:32Z"
     },
     {
       "id": "salomon-giay-the-thao-chay-bo-salomon-s-lab-spectur-l47376000-white-fiery-red-black",
@@ -33010,7 +32911,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:50Z",
-      "crawledAt": "2026-12-24T23:55:16Z"
+      "crawledAt": "2026-12-25T23:42:32Z"
     },
     {
       "id": "salomon-giay-the-thao-nu-salomon-ultra-glide-2-l47600400-white-sonic-green-tomato-red",
@@ -33083,7 +32984,7 @@
       "features": [],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:53Z",
-      "crawledAt": "2026-12-24T23:55:16Z"
+      "crawledAt": "2026-12-25T23:42:32Z"
     },
     {
       "id": "salomon-giay-the-thao-trail-running-salomon-nam-genesis-3-l47762800",
@@ -33149,7 +33050,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:55Z",
-      "crawledAt": "2026-12-24T23:55:18Z"
+      "crawledAt": "2026-12-25T23:42:34Z"
     },
     {
       "id": "salomon-giay-the-thao-trail-running-salomon-nam-xa-pro-3d-v9-wide-l47273100",
@@ -33220,7 +33121,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:48:58Z",
-      "crawledAt": "2026-12-24T23:55:18Z"
+      "crawledAt": "2026-12-25T23:42:34Z"
     },
     {
       "id": "salomon-giay-the-thao-trail-running-salomon-nu-ultra-glides-3-l47744000",
@@ -33288,7 +33189,7 @@
       ],
       "variants": [],
       "detailFetchedAt": "2026-12-19T22:49:00Z",
-      "crawledAt": "2026-12-24T23:55:18Z"
+      "crawledAt": "2026-12-25T23:42:34Z"
     }
   ]
 }
