@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T23:27:48Z",
+  "generatedAt": "2026-12-29T02:46:41Z",
   "sources": [
     {
       "name": "vnexpress",
@@ -16,12 +16,32 @@
     },
     {
       "name": "vnrun",
-      "ok": true,
+      "ok": false,
       "count": 10,
-      "error": null
+      "error": "timed out"
     }
   ],
   "items": [
+    {
+      "id": "tuoitre-kol-han-quoc-bi-chi-trich-vi-gian-lan-chay-marathon-nhanh-hon-ki-luc-the-gioi-100261228141647782",
+      "title": "KOL Hàn Quốc bị chỉ trích vì gian lận, chạy marathon nhanh hơn kỷ lục thế giới",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/kol-han-quoc-bi-chi-trich-vi-gian-lan-chay-marathon-nhanh-hon-ki-luc-the-gioi-100261228141647782.htm",
+      "publishedAt": "2026-12-28T07:43:00Z",
+      "summary": "Cộng đồng chạy bộ tại Hàn Quốc lẫn Đài Bắc Trung Hoa mới đây dậy sóng vì một chân chạy phong trào lại có thể đạt thành tích khó tin ở cự ly marathon (42,195km).",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/28/runner-han-quoc-marathon-edit-no-text-17984440065411435523219-134-0-1734-2560-crop-1798444061441845831226.jpg",
+      "category": "event-recap"
+    },
+    {
+      "id": "tuoitre-chay-bo-556km-trong-nha-ve-sinh-may-bay-100261227235509607",
+      "title": "Chạy bộ 5,56km trong nhà vệ sinh máy bay",
+      "sourceName": "tuoitre",
+      "sourceUrl": "https://tuoitre.vn/chay-bo-556km-trong-nha-ve-sinh-may-bay-100261227235509607.htm",
+      "publishedAt": "2026-12-28T04:56:00Z",
+      "summary": "Một video ghi lại cảnh nữ influencer Chiara chạy bộ trong nhà vệ sinh máy bay suốt 1 giờ 32 phút. Cô cho biết đã chia nhỏ quãng chạy trong toàn bộ chuyến bay và khẳng định không làm ảnh hưởng nhu cầu sử dụng của hành khách khác.",
+      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/27/chay-bo-1798390458883959352864-16-0-940-1479-crop-17983904846801939806121.jpg",
+      "category": "race-news"
+    },
     {
       "id": "tuoitre-techcom-insurance-tiep-suc-giai-chay-lan-toa-tinh-than-hien-mau-cuu-nguoi-100261223135520355",
       "title": "Techcom Insurance tiếp sức giải chạy, lan tỏa tinh thần hiến máu cứu người",
@@ -230,26 +250,6 @@
       "publishedAt": "2026-12-01T04:01:00Z",
       "summary": "Sáng 1-12, ngôi sao điền kinh Nguyễn Thị Oanh hoàn thành phần thi 10.000m nữ, qua đó khép lại hành trình tại Đại hội Thể thao toàn quốc 2026 với 3 HCV.",
       "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/12/1/nguyen-thi-oanh-dien-kinh-dai-hoi-the-thao-toan-quoc-2-1796097134819864253429-102-56-1067-1601-crop-17960980900811024864440.jpeg",
-      "category": "race-news"
-    },
-    {
-      "id": "tuoitre-vi-sao-cac-giai-chay-thuong-chon-trung-tam-thanh-pho-100261130112618941",
-      "title": "Vì sao các giải chạy thường chọn trung tâm thành phố?",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/vi-sao-cac-giai-chay-thuong-chon-trung-tam-thanh-pho-100261130112618941.htm",
-      "publishedAt": "2026-11-30T11:43:00Z",
-      "summary": "Những cung đường qua địa danh nổi tiếng giúp giải chạy tăng sức hút và quảng bá hình ảnh đô thị. Nhưng khi hàng nghìn vận động viên cùng xuất phát, việc phong tỏa đường phố cũng đặt ra bài toán về quyền đi lại của người dân.",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/30/giai-chay-marathon-3-17960120925951253615581-0-30-593-979-crop-17960121776971211819006.jpg",
-      "category": "race-news"
-    },
-    {
-      "id": "tuoitre-bi-kip-duy-tri-su-ben-bi-cua-vua-marathon-hoang-nguyen-thanh-100261130130732841",
-      "title": "Bí kíp duy trì sự bền bỉ của 'vua marathon' Hoàng Nguyên Thanh",
-      "sourceName": "tuoitre",
-      "sourceUrl": "https://tuoitre.vn/bi-kip-duy-tri-su-ben-bi-cua-vua-marathon-hoang-nguyen-thanh-100261130130732841.htm",
-      "publishedAt": "2026-11-30T06:25:00Z",
-      "summary": "Tham dự Đại hội Thể thao toàn quốc 2026 ở tuổi 31, VĐV Hoàng Nguyên Thanh vẫn chứng tỏ đẳng cấp bằng việc mang về tấm huy chương vàng tại nội dung quen thuộc ở môn điền kinh.",
-      "imageUrl": "https://cdn2.tuoitre.vn/zoom/260_163/471584752817336320/2026/11/30/hoang-nguyen-thanh-marathon-dai-hoi-the-thao-toan-quoc-1796018293395951406549-0-0-1600-2560-crop-17960184056121072728604.jpg",
       "category": "race-news"
     },
     {
