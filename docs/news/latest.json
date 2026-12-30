@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T02:46:41Z",
+  "generatedAt": "2026-12-30T01:07:43Z",
   "sources": [
     {
       "name": "vnexpress",
@@ -18,7 +18,7 @@
       "name": "vnrun",
       "ok": false,
       "count": 10,
-      "error": "timed out"
+      "error": "scraper returned zero items"
     }
   ],
   "items": [
